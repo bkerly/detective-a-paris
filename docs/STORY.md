@@ -146,6 +146,30 @@ She has her ticket, but the plane leaves soon. Read the signs and find the gate!
 
 1. Find your gate.
 
+Gate 7! The man at the gate looks up.
+
+**Viv:** Bonjour, Monsieur.
+
+- If she says "Bonjour, Madame.": Gate agent says "Madame ? Moi ?" *(Ma'am? Me?)*. Oops. Look at him again.
+- If she says "Au revoir, Monsieur.": Gate agent says "Au revoir ? Mais l'avion est ici !" *(Goodbye? But the plane is here!)*. You have only just arrived!
+
+**Gate agent:** Bonjour, Madame. Votre passeport, s'il vous plaît. *(Hello, ma'am. Your passport, please.)*
+
+*She taps the right picture: passport, out of ticket, croissant, passport, loupe.*
+
+**Gate agent:** Merci. Et votre billet ? *(Thank you. And your ticket?)*
+
+*She taps the right picture: ticket, out of loupe, ticket, croissant.*
+
+**Gate agent:** Merci, Madame. Bon voyage ! *(Thank you, ma'am. Have a good trip!)*
+
+**Viv:** Merci, Monsieur. Au revoir !
+
+- If she says "Je ne comprends pas.": Gate agent says "Bon voyage ! L'avion, c'est par ici." *(Have a good trip! The plane is this way.)*. He is wishing you a good trip. Say thank you and goodbye.
+- If she says "Non.": Gate agent says "Non ? Mais si ! Allez, allez !" *(No? But yes! Go on, go on!)*. He is wishing you a good trip. Say thank you and goodbye.
+
+**Gate agent:** Au revoir, Madame ! *(Goodbye, ma'am!)*
+
 2. The door is open. Walk through to the plane!
 
 Off the path:
@@ -3160,6 +3184,20 @@ The shop is busy today. People buy jewellery for weddings, for birthdays, for Ch
 
 2. Tell the jeweller what you heard.
 
+**The jeweller:** Alors, Madame ? Mes clients… *(alors = so; mes clients = my customers)*
+
+Tell her what each shopper wants. Normal, or strange?
+
+*Viv puts a ring for a wedding under **normal**.*
+
+*Viv puts a watch for a birthday under **normal**.*
+
+*Viv puts earrings for Christmas under **normal**.*
+
+*Viv puts Where are the cameras? And the safe? under **bizarre**.*
+
+**The jeweller:** Bizarre, oui ! Le monsieur au livre… Regardez ! *(le monsieur au livre = the man with the book; regardez = look)*
+
 3. Follow him! Don't lose him.
 
    **Viv:** Monsieur ! Attendez !
@@ -4039,4 +4077,3196 @@ The panther goes back to Cartier, and Monsieur Noir shakes Viv's hand.
 Case three is closed. The Paris lights shine on the river. What will the next case be?
 
 *Case closed! The panther is safe.*
+
+# The Christmas Thief
+
+## 25. No tree at the Ritz
+
+Secret code: **NOEL**
+
+A cold, bright morning in December. Viv has a late breakfast on a bench in the Tuileries, the big park near the Ritz: a croissant and a very large hot chocolate.
+
+The hot chocolate was very, very large. Now she needs the toilet. And soon!
+
+**Viv:** C'est urgent ! *(urgent = it cannot wait)*
+
+### Notebook: In the park
+
+- **In the park.** le jardin (the garden, the park); le banc (the bench); l'arbre (the tree); la fontaine (the fountain); le manège (the merry-go-round)
+- **Out of order.** C'est urgent ! (It's urgent!)
+
+- *Tip: Le jardin des Tuileries.* The Tuileries is a very big park in the middle of Paris, close to the Ritz. It has fountains, green chairs and a merry-go-round.
+
+*Le jardin, le banc, les toilettes. Next: she asks the way.*
+
+### Talk: Ask the way
+
+The park is big. Viv does not know the way. She will ask people. Bonjour first, always!
+
+*Walk through the park. Go up to people and ask them the way.*
+
+1. Ask the lady the way.
+
+Say hello, then ask the way.
+
+**Viv:** Bonjour, Madame.
+
+- If she says "Où sont les toilettes ?": A lady on a walk says "On dit bonjour, d'abord !". In France you say Bonjour first.
+- If she says "Au revoir, Madame.": A lady on a walk says "Au revoir ?". You have only just met. Say hello.
+
+**A lady on a walk:** Bonjour, Madame.
+
+Ask the way to the toilets.
+
+**Viv** *(putting word tiles in order)*: Pour aller aux toilettes, s'il vous plaît ?
+
+**A lady on a walk:** Les toilettes ? Allez à la fontaine. Puis demandez au garçon, près du manège. *(allez = go; demandez = ask; le garçon = the boy)*
+
+*For her notebook. Where does she send you first? Choices: la fontaine, le banc, la sortie. Answer: la fontaine.*
+
+**A lady on a walk:** Bonne journée !
+
+2. Go to la fontaine.
+
+   **Viv:** Voilà la fontaine !
+
+3. Ask the boy near le manège.
+
+**A boy by the merry-go-round:** Un tour, deux tours, trois tours ! *(un tour = one turn)*
+
+Say hello.
+
+**Viv:** Bonjour !
+
+- If she says "Bonsoir !": A boy by the merry-go-round says "Bonsoir ? C'est le matin !" *(le matin = the morning)*. It is morning. Which hello do you use by day?
+- If she says "Le manège !": A boy by the merry-go-round says "Oui… Bonjour, Madame ?". Say hello first.
+
+**A boy by the merry-go-round:** Bonjour, Madame.
+
+Tell him what you need.
+
+**Viv:** Où sont les toilettes ? C'est urgent !
+
+- If she says "Où est le musée ?": A boy by the merry-go-round says "Le musée ? Là-bas. Il est très grand." *(là-bas = over there)*. You need the toilets, and quickly!
+- If she says "Je voudrais une glace.": A boy by the merry-go-round says "Une glace ? En décembre ?". No ice cream now. Ask for the toilets.
+
+**A boy by the merry-go-round:** Oh ! Derrière les arbres, à droite. Vite, vite !
+
+*For her notebook. Where are the toilets? Choices: behind the trees, on the right, under the fountain, near the bench, on the left. Answer: behind the trees, on the right.*
+
+**A boy by the merry-go-round:** Vite, Madame !
+
+4. Derrière les arbres, à droite.
+
+   **Viv:** Oh non ! En panne !
+
+   The sign on the door says EN PANNE. Out of order! There is a gardener by the trees.
+
+5. Ask the gardener.
+
+The door is locked. Say hello to the gardener.
+
+**Viv:** Bonjour, Monsieur.
+
+- If she says "C'est en panne !": The gardener says "Bonjour d'abord, Madame !". Say hello first.
+- If she says "Merci, Monsieur.": The gardener says "Merci ? Pour quoi ?". Say hello first.
+
+**The gardener:** Bonjour, Madame.
+
+Tell him what is wrong.
+
+**Viv** *(putting word tiles in order)*: Les toilettes sont en panne !
+
+**The gardener:** Oui, je suis désolé. C'est la glace dans les tuyaux. *(la glace = here: the ice; les tuyaux = the pipes)*
+
+Ask where there are other toilets.
+
+**Viv:** Pour aller à d'autres toilettes ?
+
+- If she says "C'est combien ?": The gardener says "C'est gratuit. Mais c'est en panne." *(gratuit = free; mais = but)*. Ask the way to other toilets.
+- If she says "Vous aimez le manège ?": The gardener says "Oui… Mais… C'est urgent, non ?" *(mais = but)*. It is urgent. Ask the way to other toilets.
+
+**The gardener:** Prenez la rue, tout droit, jusqu'à la Madeleine. Les toilettes sont sous la place. *(jusqu'à = as far as; la place = the square)*
+
+*For her notebook. Where are the toilets at the Madeleine? Choices: under the square, on the roof, behind the church. Answer: under the square.*
+
+**The gardener:** C'est deux euros. Bonne chance ! *(bonne chance = good luck)*
+
+Off the path:
+
+- A boy: "Le manège ! Un tour, deux tours !" *(un tour = one turn)*
+- The gardener: "Bonjour, Madame."
+- On a bump, a lady: "Pardon !"
+
+*The toilets in the park are out of order! Next: paying, and trees.*
+
+### Notebook: Paying, and trees
+
+- **Paying.** la pièce (the coin); la monnaie (change, small coins); payer (to pay); libre (free, not in use); occupé (in use, busy)
+- **A tree.** le sapin (the fir tree, the Christmas tree); J'ai entendu… (I heard…)
+
+- *Tip: Toilets in Paris.* Most public toilets in Paris are free. A few still cost money. You say Bonjour to the person at the table before anything else.
+- *Tip: The Madeleine toilets.* Under the square by the Madeleine church are toilets from 1905, with polished wood and coloured glass. They cost 2 euros.
+
+*La pièce, la monnaie, le sapin. Next: the old toilets at the Madeleine.*
+
+### Talk: At the Madeleine
+
+The gardener sent her up the street, to the Madeleine. Stairs go down under the square. At the bottom sits a woman at a small table with a dish of coins.
+
+**The attendant:** Un… deux… trois… quatre… *(One… two… three… four…)*
+
+The attendant is counting her coins, very, very slowly. It is urgent. Win her over!
+
+*A spoken battle: "La dame des toilettes vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Madame ! (Hello, ma'am!)
+- DEMANDER: S'il vous plaît, Madame ! (Please, ma'am!)
+- INSISTER: C'est très, très urgent ! (It is very, very urgent!)
+- SE PRÉSENTER: Je suis détective. Voilà une pièce ! (I am a detective. Here is a coin!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The attendant:** Oui, Madame ?
+
+Ask the price.
+
+**Viv:** C'est combien ?
+
+- If she says "C'est où ?": The attendant says "C'est ici, Madame !". You are there. Ask how much it costs.
+- If she says "C'est qui ?": The attendant says "C'est moi !" *(moi = me)*. Ask how much it costs.
+
+**The attendant:** C'est deux euros.
+
+Pay with coins.
+
+*She pays 2 euros with coins and notes of 2, 1, 1.*
+
+**The attendant:** Merci. La porte à gauche est occupée. La porte à droite est libre.
+
+*Tap the door you can go through. She marks à droite on the plan.*
+
+**The attendant:** Voilà ! Bonne journée, Madame !
+
+Ah. That is better. While Viv washes her hands, she hears a man on the telephone on the other side of the wall. She knows that voice. It is the manager of the Ritz!
+
+*On the phone: she hears the voice but sees no words until she has tried twice.*
+
+**Through the wall:** Allô ? Oui, c'est le directeur du Ritz. *(le directeur = the manager)*
+
+You cannot see him. Listen.
+
+**Through the wall:** C'est terrible ! Il n'y a pas de sapin au Ritz ! Pas de sapin ! *(terrible = awful)*
+
+*For her notebook. What is missing at the Ritz? Choices: a Christmas tree, a key, a cook. Answer: a Christmas tree.*
+
+**Through the wall:** Le camion des sapins est en panne. Noël sans sapin ! Oh, mon Dieu ! *(sans = without)*
+
+**Through the wall:** Au revoir. Je suis très triste.
+
+Up in the street, there he is: the manager of the Ritz, with his telephone in his hand and a sad face.
+
+Say hello.
+
+**Viv:** Bonjour, Monsieur.
+
+- If she says "Bonsoir, Monsieur.": The manager of the Ritz says "Bonsoir ? Non, c'est le matin…" *(le matin = the morning)*. It is still morning.
+- If she says "Joyeux… euh…": The manager of the Ritz says "Pardon ?". Start with hello.
+
+**The manager of the Ritz:** Bonjour, Madame. Je suis triste.
+
+Tell him what you heard.
+
+**Viv** *(putting word tiles in order)*: J'ai entendu : il n'y a pas de sapin au Ritz.
+
+**The manager of the Ritz:** Oui ! Et Noël, c'est dans trois semaines ! *(dans trois semaines = in three weeks)*
+
+Offer to help.
+
+**Viv:** Je vais acheter un sapin !
+
+- If she says "Je vais acheter une glace !": The manager of the Ritz says "Une glace ? Non, un sapin !". He needs a tree: un sapin.
+- If she says "Je vais manger un sapin !": The manager of the Ritz says "Manger un sapin ?". Buy, not eat!
+
+**The manager of the Ritz:** Vous ? C'est vrai ? Oh, merci, Madame ! *(c'est vrai = is it true)*
+
+**The manager of the Ritz:** Voilà cinquante euros. Un sapin pas trop grand, pas trop petit !
+
+*There is no tree at the Ritz! She will buy one.*
+
+### Go!: Carry the tree
+
+On the next square a man sells fir trees. They smell of the forest.
+
+Say hello and say what you want.
+
+**Viv:** Bonjour, Monsieur. Je voudrais un sapin.
+
+- If she says "Je voudrais un sapin.": The tree seller says "Bonjour, Madame. Bonjour !". Say Bonjour first.
+- If she says "Bonjour. Je voudrais un banc.": The tree seller says "Un banc ? Ici, ce sont des sapins !". You want a tree: un sapin.
+
+**The tree seller:** Celui-ci ? Il a cinq mètres ! *(celui-ci = this one)*
+
+Look at the tree. Then tell him.
+
+**Viv:** Non, il est trop grand.
+
+- If she says "Non, il est trop petit.": The tree seller says "Petit ? Il est énorme !" *(énorme = huge)*. This tree would not fit through the door of the Ritz.
+- If she says "Parfait !": The tree seller says "Et la porte du Ritz ? Elle est petite !". It is far too big. Say so.
+
+**The tree seller:** Et celui-là ? Il a trente centimètres. *(celui-là = that one)*
+
+And this one?
+
+**Viv:** Non, il est trop petit.
+
+- If she says "Non, il est trop grand.": The tree seller says "Grand ? C'est un sapin pour une souris !". It is tiny. Say it is too small.
+- If she says "C'est délicieux !": The tree seller says "On ne mange pas les sapins !" *(on ne mange pas = we don't eat)*. It is tiny. Say it is too small.
+
+**The tree seller:** Et ce sapin ? Il est grand comme vous. *(grand comme vous = as tall as you)*
+
+And this one?
+
+**Viv:** Oui, il est parfait !
+
+- If she says "Non, il est fermé.": The tree seller says "Fermé ? Un sapin ?". This one is just right.
+- If she says "Non, il est en panne.": The tree seller says "Un sapin en panne ? Ha, ha !". This one is just right.
+
+**The tree seller:** Quarante-cinq euros, s'il vous plaît. *(quarante-cinq = 45)*
+
+*She pays 45 euros with coins and notes of 20, 20, 5, 5, 2.*
+
+**The tree seller:** Merci ! Attention aux tables !
+
+Viv picks up her tree. It is longer than she is! She needs room to turn, and the pavement is full of tables.
+
+*You and the tree take two squares. Hold an arrow to walk. Tap Tourner to turn. If people are in the way, say Pardon !*
+
+- When it goes wrong: "Il n'y a pas de place !" *(There is no room!)*
+
+**Viv:** Et voilà le sapin !
+
+Through the door of the Ritz!
+
+The tree is up in the hall of the Ritz. Viv climbs the ladder and puts a star on top.
+
+**The manager of the Ritz:** Il est parfait ! Merci, Madame !
+
+The next morning, the manager runs to her door.
+
+**The manager of the Ritz:** Madame ! L'étoile ! Il n'y a plus d'étoile ! *(l'étoile = the star; il n'y a plus = there is no more)*
+
+The star is gone. In its place hangs a shiny button, wrapped in a small gold paper. The paper is blank. Who takes a star and leaves a button?
+
+Then something falls out of the branches. It is a very small mouse, with a green cap.
+
+*(A picture of the people to look at closely.)*
+
+**Noisette:** Bonjour ! Je m'appelle Noisette.
+
+*The star is gone. A new case! Next: a letter to Père Noël.*
+
+## 26. A letter to Père Noël
+
+Secret code: **SAPIN**
+
+Noisette came to Paris inside the tree, all the way from the forest. She has never written to Père Noël, and she wants to.
+
+**Noisette:** Je veux écrire une lettre ! *(je veux = I want)*
+
+A letter needs its own words. Viv opens her notebook.
+
+### Notebook: Writing a letter
+
+- **The letter.** la lettre (the letter); l'enveloppe (the envelope); le timbre (the stamp); l'adresse (the address)
+- **Dear Père Noël.** Cher Père Noël (Dear Father Christmas); J'ai été sage. (I have been good.); le jouet (the toy)
+
+- *Tip: Letters to Père Noël.* Children in France write to Père Noël and get an answer. More than a million letters go to his office in the town of Libourne each season.
+
+*La lettre, l'enveloppe, le timbre. Next: Noisette's letter.*
+
+### Talk: Noisette writes
+
+Noisette sits on the inkpot. Viv holds the pen. Together they will write the letter.
+
+**Noisette:** Bonjour ! Je veux écrire au Père Noël. Vous aidez ? *(je veux = I want)*
+
+How does the letter begin?
+
+**Viv** *(putting word tiles in order)*: Cher Père Noël,
+
+**Noisette:** Ooh ! Et après ?
+
+What comes next? Children tell him this first.
+
+**Viv:** J'ai été sage.
+
+- If she says "J'ai perdu.": Noisette says "Non ! Je n'ai pas perdu !" *(je n'ai pas perdu = I did not lose)*. She wants to say she has been good.
+- If she says "J'ai très faim.": Noisette says "Un peu… Mais pas dans la lettre !" *(mais = but)*. She wants to say she has been good.
+
+**Noisette:** J'ai été sage ! Oui ! Et maintenant, un jouet ?
+
+What should Noisette ask for? You choose.
+
+**Viv:** Je voudrais une écharpe rouge.
+
+**Noisette:** Une écharpe rouge ! Oh oui ! J'ai froid ! *(j'ai froid = I am cold)*
+
+Finish the letter politely.
+
+**Viv** *(putting word tiles in order)*: Merci, Père Noël !
+
+**Noisette:** Voilà la lettre ! Et maintenant ?
+
+The letter is done. What does it go into?
+
+*She taps the right picture: envelope, out of envelope, stamp, walnut.*
+
+**Noisette:** L'enveloppe ! Et il manque… ?
+
+And what goes on the envelope?
+
+*She taps the right picture: stamp, out of loupe, stamp, key.*
+
+**Noisette:** Le timbre ! Merci ! À la poste, vite !
+
+*A fine letter. Next: words for the post office.*
+
+### Notebook: The post office
+
+- **At the post office.** la poste (the post office); la factrice (the postwoman); la boîte aux lettres (the letterbox); envoyer (to send)
+- **Something is missing.** Il manque… (… is missing); la noix (the walnut); J'ai perdu… (I lost…)
+
+- *Tip: Les lutins.* About sixty helpers, called lutins, open the letters in Libourne. Un lutin is an elf.
+- *Tip: Counting floors.* In France the floor at street level is le rez-de-chaussée. The first floor, le premier étage, is one flight up.
+
+*La poste, envoyer, il manque. Next: the post office.*
+
+### Talk: The lost sack
+
+At the post office nobody is waiting, but the clerk does not look up. He is counting stamps, and his hands shake.
+
+**The clerk:** Cent un timbres… cent deux timbres… Chut ! *(A hundred and one stamps… a hundred and two… Shh!)*
+
+The clerk will not stop counting his stamps. Win him over!
+
+*A spoken battle: "Le postier vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Je voudrais envoyer une lettre ! (I would like to send a letter!)
+- INSISTER: C'est pour le Père Noël ! (It is for Père Noël!)
+- SE PRÉSENTER: Je suis détective. Il y a un problème ? (I am a detective. Is there a problem?)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The clerk:** Le Père Noël ? Oh, Madame… J'ai perdu un sac ! Un sac de lettres pour le Père Noël !
+
+*For her notebook. What did the clerk lose? Choices: a sack of letters, his stamps, a walnut. Answer: a sack of letters.*
+
+**The clerk:** Ici, il y a une petite chose… *(une chose = a thing)*
+
+Ask what that is on the counter.
+
+**Viv:** Qu'est-ce que c'est ?
+
+- If she says "C'est combien ?": The clerk says "La noix ? Elle n'est pas à moi !" *(pas à moi = not mine)*. Ask what it is.
+- If she says "Qui est-ce ?": The clerk says "Ce n'est pas une personne…". It is a thing. Ask what it is.
+
+**The clerk:** C'est une noix. Avec un papier en or. Mais il n'y a pas de mots… *(en or = gold; mais = but; les mots = the words)*
+
+A gold paper with no words on it, just like the one on the tree.
+
+Ask who was here.
+
+**Viv:** Qui était ici ?
+
+- If she says "Où était le chat ?": The clerk says "Le chat ? Quel chat ?". Ask who was here.
+- If she says "Pourquoi une noix ?": The clerk says "Je ne sais pas !" *(je ne sais pas = I don't know)*. Good question. But first ask who was here.
+
+**The clerk:** Un homme en rouge, avec une barbe blanche ! *(une barbe = a beard)*
+
+*For her notebook. Who did he see? Choices: a man in red with a white beard, a woman in blue, a boy with a walnut. Answer: a man in red with a white beard.*
+
+**The clerk:** Et il y a six lettres ici. Et il manque une factrice !
+
+The post is late. Offer to help.
+
+**Viv:** Je peux aider ?
+
+- If she says "Je peux dormir ici ?": The clerk says "Dormir ? Non ! Il y a trop de lettres !". Offer to help him.
+- If she says "Je peux manger la noix ?": The clerk says "Non ! C'est important !". Do not eat the clue! Offer to help.
+
+**The clerk:** Oh oui, merci ! Voilà six lettres !
+
+*A whole sack of letters is gone! She will help with the post.*
+
+### Go!: Six letters
+
+The post office is short of hands. Viv takes six letters and a big yellow bag. It has begun to snow.
+
+**The postwoman:** Merci, Madame ! Lisez bien l'adresse ! *(lisez bien = read carefully)*
+
+*Read the address on each letter. Find the street, then the number, then the floor.*
+
+> Madame Petit  
+> 12, rue de la Paix  
+> 1er étage
+
+**Viv:** Madame Petit, douze, rue de la Paix, premier étage.
+
+**Madame Petit:** Une lettre ! Merci, Madame !
+
+> Monsieur Max  
+> 6, rue du Chat  
+> 3e étage
+
+**Viv:** Monsieur Max, six, rue du Chat, troisième étage.
+
+**Monsieur Max:** Pour moi ? Merci beaucoup ! *(pour moi = for me; beaucoup = here: very much)*
+
+> Monsieur Blanc  
+> 15, quai du Louvre  
+> rez-de-chaussée
+
+**Viv:** Monsieur Blanc, quinze, quai du Louvre, rez-de-chaussée.
+
+**Monsieur Blanc:** Ah ! Enfin ! Bonne journée ! *(enfin = at last)*
+
+> Léa Moreau  
+> 42, rue des Bons-Enfants
+
+**Viv:** Léa Moreau, quarante-deux, rue des Bons-Enfants.
+
+**Monsieur Blanc:** Léa ? Elle est au quatrième étage ! *(quatrième = fourth)*
+
+**Léa Moreau:** C'est du Père Noël ? Oh, merci !
+
+> Madame Duval  
+> 31, rue Saint-Honoré
+
+**Viv:** Madame Duval, trente et un, rue Saint-Honoré.
+
+**Monsieur Max:** Madame Duval ? Au deuxième étage. Elle danse !
+
+**Madame Duval:** Plié ! Une lettre ! Merci !
+
+- When it goes wrong: "Non, ce n'est pas ici."
+
+**Viv:** Cinq lettres ! Et la sixième ? *(la sixième = the sixth)*
+
+Five people are happy. But what about the last letter?
+
+One letter is left. On the front: “Le roi, sous les toits, Paris.” The king, under the roofs? There is a small red seal on the back.
+
+**Viv:** Il n'y a pas de roi à Paris…
+
+Viv keeps the letter safe. Then she thinks about the other letters. Who takes a sack of letters to Père Noël? A man in red, with a white beard?
+
+And who leaves a walnut?
+
+*Five letters found their doors. One did not. Next: the man in red.*
+
+## 27. The man in red
+
+Secret code: **FACTEUR**
+
+Viv has a good description of the man at the post office: a red coat, a white beard, black boots, a big sack. Easy!
+
+But it is December. Half of Paris looks like that.
+
+**Viv:** Oh là là…
+
+### Notebook: A man in red
+
+- **What he wears.** la barbe (the beard); la hotte (the sack on his back); les bottes (the boots); la ceinture (the belt)
+- **I saw him.** le bonnet (the woolly hat); les gants (the gloves); J'ai vu… (I saw…)
+
+- *Tip: La hotte.* In France Père Noël carries la hotte, a big basket or sack on his back. Farm workers once used one to carry grapes.
+
+*La barbe, les bottes, la ceinture. Next: three people saw him.*
+
+### Talk: Three witnesses
+
+In front of the big store people look at the Christmas windows. Three of them were at the post office yesterday. Viv takes out her pencil.
+
+*Three people saw the man. Listen, then draw what each one says.*
+
+**A man with a dog:** J'ai vu un homme en rouge !
+
+**Viv:** Il porte un manteau rouge. *(not bleu, vert)*
+
+**Viv:** Il a une barbe blanche. *(not noire, rousse)*
+
+**Viv:** Il porte un bonnet rouge. *(not jaune, noir)*
+
+**The officer:** Oui ! C'est lui ! *(lui = him)*
+
+**A lady:** J'ai vu un homme en rouge aussi ! *(aussi = too)*
+
+**Viv:** Il porte un manteau rouge. *(not bleu, vert)*
+
+**Viv:** Il a une barbe blanche. *(not noire, rousse)*
+
+**Viv:** Il porte un bonnet rouge. *(not jaune, noir)*
+
+**The officer:** Oui ! C'est lui ! *(lui = him)*
+
+**A boy:** Il porte des gants verts !
+
+**Viv:** Il porte un manteau rouge. *(not bleu, vert)*
+
+**Viv:** Il a une barbe blanche. *(not noire, rousse)*
+
+**Viv:** Il porte un bonnet rouge. *(not jaune, noir)*
+
+**Viv:** Il porte des gants verts ! *(not blancs, jaunes)*
+
+**The officer:** Oui ! C'est lui ! *(lui = him)*
+
+*Green gloves! Next: the big store.*
+
+### Notebook: The big store
+
+- **The big store.** le grand magasin (the department store); la vitrine (the shop window); le rayon des jouets (the toy department); l'escalier roulant (the escalator); le troisième étage (the third floor)
+- **Yesterday.** hier (yesterday); J'étais à… (I was at…)
+
+- *Tip: Christmas windows.* The big Paris stores put moving toys in their windows at Christmas, and crowds come to look. Le Bon Marché made the first one in 1909, about a trip to the North Pole.
+- *Tip: Many men in red.* Père Noël cannot be in every shop at once. The other men in red are his helpers.
+
+*Le rayon, l'escalier roulant, hier. Next: where was everyone?*
+
+### Talk: Where were you?
+
+Inside, the store is full of men in red. They help Père Noël in December. And the store manager looks as if he has not slept.
+
+**The store manager:** Où est mon gant ? Où est le petit garçon ? *(mon gant = my glove; le petit garçon = the little boy)*
+
+The store manager has lost a glove, a child and his temper. Win him over!
+
+*A spoken battle: "Le directeur vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: S'il vous plaît, j'ai une question ! (Please, I have a question!)
+- INSISTER: Je cherche un homme en rouge ! (I am looking for a man in red!)
+- SE PRÉSENTER: Je suis détective ! (I am a detective!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The store manager:** Un homme en rouge ? Il y a dix hommes en rouge ici ! Ce sont des lutins du Père Noël. *(les lutins = the helpers)*
+
+*For her notebook. How many men in red are there? Choices: 10, 2, 12. Answer: 10.*
+
+Ask if you may talk to them.
+
+**Viv:** Je peux parler aux lutins ?
+
+- If she says "Je peux manger les lutins ?": The store manager says "Manger ? Oh, mon Dieu !". Parler: to talk.
+- If she says "Je peux essayer la robe ?": The store manager says "Quelle robe ?". You want to talk to the helpers.
+
+**The store manager:** Oui, oui. Mais vite ! C'est Noël !
+
+**A man in red:** Ho, ho, ho !
+
+Ask him where he was yesterday.
+
+**Viv:** Bonjour. Où étiez-vous hier ?
+
+- If she says "Bonjour. Où êtes-vous demain ?": A man in red says "Demain ? Je ne sais pas encore !" *(je ne sais pas encore = I don't know yet)*. You want to know about yesterday: hier.
+- If she says "Où étiez-vous hier ?": A man in red says "Bonjour d'abord ! Ho, ho !". Hello first, even in a hurry.
+
+**A man in red:** Hier ? J'étais ici, au rayon des jouets.
+
+*For her notebook. Where was he yesterday? Choices: here, with the toys, at the post office, at the Ritz. Answer: here, with the toys.*
+
+**A man in red:** Joyeux Noël ! Ho, ho ! *(joyeux = merry)*
+
+**Another man in red:** Bonjour, Madame !
+
+Ask him, too.
+
+**Viv** *(putting word tiles in order)*: Où étiez-vous hier ?
+
+**Another man in red:** J'étais ici aussi. Au premier étage, avec les livres. *(aussi = too)*
+
+*For her notebook. Where was he? Choices: on the first floor, with the books, on the third floor, with the toys, in the street. Answer: on the first floor, with the books.*
+
+Look at his hands. Say what you see.
+
+**Viv:** Vous portez des gants blancs.
+
+- If she says "Vous portez des gants verts.": Another man in red says "Verts ? Non. Regardez !" *(regardez = look)*. His gloves are white: blancs.
+- If she says "Vous portez une robe.": Another man in red says "Une robe ? C'est un manteau !". Look at his hands.
+
+**Another man in red:** Oui ! Des gants verts ? Demandez là-bas ! *(demandez = ask; là-bas = over there)*
+
+**The man with green gloves:** Bonjour, Madame.
+
+Green gloves! Ask him.
+
+**Viv:** Bonjour, Monsieur. Où étiez-vous hier ?
+
+- If she says "Bonjour. C'est combien, les gants ?": The man with green gloves says "Ils ne sont pas à vendre !" *(à vendre = for sale)*. Ask where he was yesterday.
+- If she says "Au voleur !": The man with green gloves says "Moi ? Oh non, Madame.". You do not know that yet. Ask where he was.
+
+**The man with green gloves:** Hier ? J'étais à la poste.
+
+*For her notebook. Where was he yesterday? Choices: at the post office, here, at the market. Answer: at the post office.*
+
+Ask him why.
+
+**Viv:** Pourquoi étiez-vous à la poste ?
+
+- If she says "Quand est-ce, Noël ?": The man with green gloves says "Le vingt-cinq décembre ! Tout le monde sait ça !" *(sait ça = knows that)*. Ask why he was there.
+- If she says "Comment allez-vous ?": The man with green gloves says "Bien, merci. Très occupé !" *(très occupé = very busy)*. Ask why he was there.
+
+**The man with green gloves:** Pour… Pardon, Madame. Je suis en retard ! *(en retard = late)*
+
+He pulls up his sack and walks off, very fast, into the crowd.
+
+**Viv:** Attendez, Monsieur !
+
+*“J'étais à la poste !” And off he goes. Follow him!*
+
+### Go!: Green gloves
+
+*Follow the man with green gloves through the store. Tap him in the crowd. Then listen, and tap the floor he went to.*
+
+**Viv:** Où est l'homme aux gants verts ? *(aux = with the)*
+
+**A boy:** Il est au premier étage, au rayon des livres !
+
+*Viv taps the man with green gloves, then: 1er étage : les livres.*
+
+**Viv:** Des gants verts ! Pas une écharpe verte !
+
+**A lady:** Il est au deuxième étage. Vite, l'escalier roulant !
+
+*Viv taps the man with green gloves, then: 2e étage : les vêtements.*
+
+**Viv:** Des gants verts ! Pas des bottes vertes, pas un bonnet vert !
+
+**A man in red:** Il est au troisième étage, avec les jouets !
+
+*Viv taps the man with green gloves, then: 3e étage : les jouets.*
+
+- When it goes wrong: "Ho, ho ! Ce n'est pas moi !" *(moi = me)*
+
+**Viv:** Le voilà ! Attendez, Monsieur ! *(le voilà = there he is)*
+
+On the top floor, the man with the green gloves stops.
+
+On the top floor he stops and turns round.
+
+**Père Noël:** Bonjour, Viv.
+
+She never told him her name! Viv looks at the white beard and the kind eyes. This is no helper. This is the real Père Noël.
+
+*(A picture of the people to look at closely.)*
+
+**Père Noël:** J'étais à la poste pour mes lettres. Mais il manque un sac ! *(mes = my; mais = but)*
+
+He shows her his sack. There is a small hole in it, with tooth marks. Something small has been riding inside!
+
+“Without my letters, I do not know what the children wish for,” he says. “Please find them before Christmas Eve.”
+
+**Viv:** Je vais trouver les lettres ! *(trouver = to find)*
+
+*He is the real Père Noël. Next: the Christmas market.*
+
+## 28. The Christmas market
+
+Secret code: **BARBE**
+
+The tree at the Ritz has no star now, and nothing else on it either.
+
+**The manager of the Ritz:** Il faut une étoile, des boules, des bougies !
+
+The manager gives Viv a list and sends her to the Christmas market. In the night it has snowed.
+
+### Notebook: For the tree
+
+- **On the tree.** la boule (the ball for the tree); la guirlande (the garland); l'étoile (the star); la bougie (the candle); le ruban (the ribbon)
+- **Hang it up.** accrocher (to hang up)
+
+- *Tip: The market in the park.* There is a real Christmas market in the Tuileries, with wooden huts and a Christmas merry-go-round.
+
+*La boule, l'étoile, la guirlande. Next: the first stall.*
+
+### Talk: Dress the tree
+
+The park is white. Little wooden huts stand in rows. At the first hut a woman has a tiny tree on her counter.
+
+**The decoration seller:** Entrez, entrez !
+
+Say hello.
+
+**Viv:** Bonjour, Madame ! Je voudrais des boules.
+
+- If she says "Des boules !": The decoration seller says "On dit bonjour, Madame.". Bonjour first.
+- If she says "Bonjour ! Je voudrais des bus.": The decoration seller says "Des bus ? Au marché ?". Boules, with an l!
+
+**The decoration seller:** Bonjour ! Combien ? De quelle couleur ? *(de quelle couleur = what colour)*
+
+The list says: three red ones.
+
+**Viv:** Trois boules rouges.
+
+- If she says "Treize boules rouges.": The decoration seller says "Treize ? Oh là là ! Pour un petit sapin ?". Three: trois.
+- If she says "Trois boules bleues.": The decoration seller says "Les bleues ? Et la liste ?". The list says red.
+
+**The decoration seller:** Et maintenant, le petit sapin ! L'étoile ? En haut !
+
+Show her where it goes on the tiny tree.
+
+*Tap the place on the tree. She marks étoile on the plan.*
+
+**The decoration seller:** La guirlande ? Au milieu ! *(au milieu = in the middle)*
+
+*Tap the place on the tree. She marks guirlande on the plan.*
+
+**The decoration seller:** Et les boules ? En bas !
+
+*Tap the place on the tree. She marks boules on the plan.*
+
+**The decoration seller:** Et ça ? C'est un cadeau. *(ça = this)*
+
+She holds out a candle.
+
+**Viv:** Une bougie ? Oui, merci !
+
+- If she says "Un ruban ? Oui, merci !": The decoration seller says "Non, ce n'est pas un ruban !". What is she holding?
+- If she says "Un poisson ? Non, merci !": The decoration seller says "Un poisson ? Ha, ha !". What is she holding?
+
+**The decoration seller:** Revenez avec la liste ! Bonne journée ! *(revenez = come back)*
+
+*En haut, au milieu, en bas. Next: more things to buy.*
+
+### Notebook: At the market
+
+- **Buying.** la liste (the list); moins cher (cheaper); Je prends… (I'll take…); J'ai acheté… (I bought…)
+- **At the stalls.** le pain d'épices (gingerbread); les marrons chauds (hot chestnuts); le santon (the small painted figure); la lanterne (the lantern); On a volé… (Someone stole…)
+
+- *Tip: The oldest market.* Strasbourg, in the east, has the oldest Christmas market in France. It began in 1570.
+- *Tip: Les santons.* Santons are small painted figures from Provence. They stand in a crib scene at Christmas, often with a whole village around them.
+
+*La liste, moins cher, la lanterne. Next: prices, and news.*
+
+### Talk: Prices and news
+
+It smells of hot chestnuts and spices. But some of the sellers look unhappy.
+
+**The chestnut seller:** Marrons chauds ! Pas de questions ! Marrons chauds ! *(Hot chestnuts! No questions! Hot chestnuts!)*
+
+He talks only to people who buy. Win him over!
+
+*A spoken battle: "Le marchand de marrons vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Des marrons, s'il vous plaît ! (Some chestnuts, please!)
+- INSISTER: Je prends les marrons ! (I'll take the chestnuts!)
+- SE PRÉSENTER: Je cherche un voleur ! (I am looking for a thief!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The chestnut seller:** Ah, une cliente ! Quatre euros. *(une cliente = a customer)*
+
+*She pays 4 euros with coins and notes of 2, 2, 1, 5.*
+
+**The chestnut seller:** Un voleur ? Oui, oui. Parlez à la dame des santons. On a volé un santon ! *(parlez à = talk to)*
+
+*For her notebook. What did someone steal from her? Choices: a santon, a chestnut, a tree. Answer: a santon.*
+
+**The chestnut seller:** Attention, les marrons sont chauds !
+
+**The first gingerbread stall:** Goûtez ! Goûtez ! *(goûtez = taste)*
+
+Ask the price of the gingerbread.
+
+**Viv:** Bonjour ! C'est combien, le pain d'épices ?
+
+- If she says "Bonjour ! C'est où, le pain ?": The first gingerbread stall says "Ici ! Devant vous !". Ask how much it is.
+- If she says "Bonjour ! J'ai acheté le pain d'épices.": The first gingerbread stall says "Ah non, pas encore !" *(pas encore = not yet)*. Not yet! Ask how much it is.
+
+**The first gingerbread stall:** Dix euros, Madame !
+
+*For her notebook. How much is it here? Choices: 10 €, 6 €, 12 €. Answer: 10 €.*
+
+**The second gingerbread seller:** Ici, c'est six euros !
+
+A girl calls from the next hut.
+
+**The second gingerbread seller:** Le petit pain d'épices, six euros.
+
+Which one do you take?
+
+**Viv:** Six euros ? C'est moins cher ! Je prends ça.
+
+- If she says "Dix euros ? C'est moins cher ! Je prends ça.": The first gingerbread stall says "Euh… Dix, c'est plus que six." *(plus que = more than)*. Six is less than ten.
+- If she says "C'est très cher. Je pars.": The first gingerbread stall says "Oh… Et mon pain d'épices ?". One of them is cheap. Take it.
+
+**The second gingerbread seller:** Merci, Madame ! Il est délicieux !
+
+He looks sad. Ask him why.
+
+**Viv:** Bonjour. Pourquoi êtes-vous triste ?
+
+- If she says "Bonjour. Pourquoi êtes-vous petit ?": The lantern seller says "Je ne suis pas petit !". Triste: sad.
+- If she says "Bonjour. Je prends la lanterne !": The lantern seller says "Quelle lanterne ? Il n'y a plus de lanterne !". Ask him why he is sad.
+
+**The lantern seller:** On a volé ma lanterne ! Ma belle lanterne rouge ! *(belle = beautiful)*
+
+*For her notebook. What was stolen? Choices: his lantern, his hat, his dog. Answer: his lantern.*
+
+Ask if the thief left something.
+
+**Viv:** Il y a un petit cadeau ?
+
+- If she says "Il y a un petit gâteau ?": The lantern seller says "Un gâteau ? Non !". A present: un cadeau.
+- If she says "Il y a un grand sapin ?": The lantern seller says "Oui, là-bas. Pourquoi ?" *(là-bas = over there)*. This thief always leaves a small present.
+
+**The lantern seller:** Oui ! Un ruban, dans un papier en or. C'est bizarre ! *(bizarre = strange)*
+
+**The santon seller:** Moi aussi ! On a volé mon santon ! Et voilà : une pièce. *(moi aussi = me too)*
+
+The santon seller leans out of the next hut.
+
+Ask for the gold papers.
+
+**Viv:** Je peux avoir les papiers, s'il vous plaît ?
+
+- If she says "Je peux avoir la barbe, s'il vous plaît ?": The lantern seller says "Ma barbe ? Non !". You want the papers.
+- If she says "Je peux avoir froid ?": The lantern seller says "Euh… Il fait froid, oui." *(il fait froid = it's cold)*. Ask for the papers.
+
+**The lantern seller:** Les papiers ? Oui, voilà. Trouvez ma lanterne ! *(trouvez = find)*
+
+*A lantern and a santon are gone. Four gold papers now!*
+
+### Go!: Six things
+
+Now the shopping! Viv has the list, 60 euros and two arms. She has left a sledge by the fountain.
+
+*Buy the six things on the list. You have 60 euros. Carry three things at a time to the sledge. The same thing can cost less at another stall!*
+
+*On the list: trois boules rouges, une guirlande, une étoile, des bougies, un ruban bleu, un pain d'épices. She has 60 euros.*
+
+- Tout pour Noël: trois boules rouges (12 euros), trois boules bleues (8 euros), une étoile (16 euros)
+- Chez Lulu: une guirlande (11 euros), trois boules rouges (9 euros), un bonnet (7 euros)
+- Les bougies: des bougies (8 euros), une lampe (15 euros), une étoile (12 euros)
+- Les rubans: un ruban rouge (4 euros), un ruban bleu (5 euros), une guirlande (18 euros)
+- Pain d'épices: un pain d'épices (10 euros), des marrons chauds (4 euros), un chocolat chaud (5 euros)
+- Miel et épices: un pain d'épices (6 euros), une orange (3 euros), des bougies (14 euros)
+
+- When it goes wrong: "Ce n'est pas sur la liste !"
+- When it goes wrong: "Je n'ai pas assez d'argent !"
+- When it goes wrong: "J'ai les bras pleins !" *(les bras = the arms; pleins = full)*
+
+**The chestnut seller:** La liste est finie ! Bravo, Madame ! *(finie = done)*
+
+Six things, one sledge, and money left over.
+
+Everyone helps. Noisette hangs the last ball.
+
+**Viv:** J'ai acheté les boules, l'étoile, la guirlande… C'est fini ! *(c'est fini = it's done)*
+
+In her room Viv lays four small gold papers in a row. From the star, the letters, the lantern and the santon. Nothing on any of them. Or is there?
+
+*The tree is dressed. Next: a gift for Monsieur Noir.*
+
+## 29. A gift for Monsieur Noir
+
+Secret code: **GUIRLANDE**
+
+Christmas is close, and Viv still has a present to buy. It is for Monsieur Noir.
+
+What do you give a man who already has a hat, a scarf and a moustache? Something for a spy!
+
+*(A picture of the people to look at closely.)*
+
+### Notebook: Spy gear
+
+- **For a spy.** l'espion / l'espionne (the spy); la loupe (the magnifying glass); les jumelles (the binoculars); l'appareil photo (the camera); le déguisement (the disguise)
+- **In a shop.** Vous avez… ? (Do you have…?)
+
+- *Tip: Two meanings.* Les jumelles are binoculars. Des jumelles can also be twin sisters. Both come in twos.
+
+*L'espion, les jumelles, l'appareil photo. Next: three shops.*
+
+### Talk: Three shops
+
+Three shops in one street. Viv tries them all.
+
+**The toy shop:** Pouet, pouet ! *(pouet = honk)*
+
+Say what you are looking for.
+
+**Viv:** Bonjour ! Je cherche un cadeau pour un espion.
+
+- If she says "Bonjour ! Je cherche un poisson.": The toy shop says "Un poisson ? Ici, ce sont des jouets !". You want a present for a spy.
+- If she says "Je cherche un cadeau.": The toy shop says "Bonjour, Madame !". Bonjour first.
+
+**The toy shop:** Un espion ? J'ai une loupe ! Regardez !
+
+**The toy shop:** Oh… Avec cette loupe, tout est plus petit. *(cette = this; tout = everything)*
+
+*For her notebook. What is wrong with it? Choices: it makes things smaller, it is too dear, it is broken. Answer: it makes things smaller.*
+
+Say no, politely.
+
+**Viv:** Non, merci. Au revoir !
+
+- If she says "Je prends la loupe !": The toy shop says "C'est vrai ? Mais elle ne marche pas !" *(elle ne marche pas = it doesn't work)*. It makes things smaller! Say no thank you.
+- If she says "Au voleur !": The toy shop says "Quoi ? Où ?". Just say no thank you.
+
+**The toy shop:** Au revoir ! Pouet !
+
+**The optician:** Oui ? Je vous vois très bien. *(je vous vois = I see you)*
+
+Ask if he has binoculars.
+
+**Viv** *(putting word tiles in order)*: Bonjour, Monsieur. Vous avez des jumelles ?
+
+**The optician:** Des jumelles ? Bien sûr ! Voilà. C'est cinq cents euros. *(cinq cents = 500)*
+
+*For her notebook. How much are they? Choices: 500 €, 50 €, 5 €. Answer: 500 €.*
+
+You have 40 euros. What do you say?
+
+**Viv:** Oh ! C'est très cher !
+
+- If she says "Oh ! C'est moins cher !": The optician says "Moins cher ? Non, non…". Five hundred is a lot!
+- If she says "Oh ! C'est délicieux !": The optician says "On ne mange pas les jumelles.". Say it costs too much.
+
+**The optician:** Oui. Mais on voit la lune ! *(on voit = you can see; la lune = the moon)*
+
+**The costume shop:** Bienvenue ! Roi ? Reine ? Fromage ? *(bienvenue = welcome)*
+
+Ask if he has a disguise.
+
+**Viv:** Bonjour ! Vous avez un déguisement d'espion ?
+
+- If she says "Bonjour ! Vous avez un chat ?": The costume shop says "Oui, il dort. Mais il n'est pas à vendre !" *(à vendre = for sale)*. You want a disguise.
+- If she says "Bonsoir ! Vous êtes un espion ?": The costume shop says "Moi ? Chut !". Ask for a disguise.
+
+**The costume shop:** Oui ! J'ai une belle moustache ! *(belle = beautiful)*
+
+Think of Monsieur Noir's face.
+
+**Viv:** Non, merci. Il a une moustache !
+
+- If she says "Oui ! Il n'a pas de moustache !": The costume shop says "Ah bon ? Vous êtes sûre ?" *(ah bon = really)*. Think. What does Monsieur Noir have under his nose?
+- If she says "Non, merci. Il a une barbe !": The costume shop says "Une barbe ? Vous êtes sûre ?". Think of his face again.
+
+**The costume shop:** Alors, deux moustaches ? Non ? Au revoir ! *(alors = then)*
+
+*Not one good present in three shops. Next: paper and ink.*
+
+### Notebook: Paper and ink
+
+- **The stationer's shop.** la papeterie (the stationer's shop); le papier à lettres (writing paper); le stylo (the pen); l'encre invisible (invisible ink); la lumière (the light)
+- **I took, I chose.** C'est pour offrir ? (Is it a present?); J'ai pris… (I took…); J'ai choisi… (I chose…)
+
+- *Tip: Papeterie or librairie?.* La papeterie sells paper, pens and notebooks. It is easy to mix up with la librairie, the bookshop.
+- *Tip: C'est pour offrir ?.* When you buy a present in France, the shop asks “C'est pour offrir ?” Say yes and they wrap it for you, often at no charge.
+
+*La papeterie, le stylo, l'encre. Next: a quiet little shop.*
+
+### Talk: The stationer
+
+At the end of the street is a quiet little shop that smells of paper. A woman in green looks at Viv over her glasses.
+
+**The stationer:** Ici, je n'ai pas de secrets. Au revoir. *(I have no secrets here. Goodbye.)*
+
+She does not sell secrets to just anyone. Win her over!
+
+*A spoken battle: "La papetière vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Madame ! (Hello, ma'am!)
+- DEMANDER: Vous avez un cadeau pour un espion ? (Do you have a present for a spy?)
+- INSISTER: C'est pour un très bon espion ! (It is for a very good spy!)
+- SE PRÉSENTER: Je suis détective à Paris ! (I am a detective in Paris!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The stationer:** Pour un espion ? Ah ! Voilà : du papier à lettres et deux stylos.
+
+**The stationer:** Ces stylos ont une encre invisible. Avec cette lampe, on voit les mots. *(ces = these; ont = have; on voit = you can see; les mots = the words)*
+
+*For her notebook. What shows the words? Choices: the small lamp, the sun, water. Answer: the small lamp.*
+
+Ask if you can try it.
+
+**Viv:** Je peux essayer la lampe ?
+
+- If she says "Je peux manger la lampe ?": The stationer says "Non, Madame.". Essayer: to try.
+- If she says "Je peux perdre la lampe ?": The stationer says "Non ! Il n'y a qu'une lampe !" *(il n'y a qu'une = there is only one)*. Ask to try it.
+
+**The stationer:** Bien sûr. Vous avez un papier ?
+
+To try the lamp, Viv takes a gold paper out of her pocket and shines the light on it. Slowly, words appear!
+
+The papers were never blank.
+
+**Viv:** De l'encre invisible !
+
+**The stationer:** Regardez, des mots ! Lisez ! *(les mots = the words; lisez = read)*
+
+Read the first paper.
+
+> J'ai pris l'étoile.  
+> Pardon !  
+> L.
+
+*For her notebook. What did the thief take? Choices: the star, the button, the tree. Answer: the star.*
+
+**The stationer:** Et le deuxième papier ? *(le deuxième = the second)*
+
+> J'ai pris les lettres.  
+> Merci !  
+> L.
+
+*For her notebook. And here? Choices: the letters, the walnut, the clerk. Answer: the letters.*
+
+**The stationer:** Et les deux autres ? *(les autres = the others)*
+
+> J'ai pris la lanterne. Pardon ! L.  
+> J'ai pris le santon. Merci ! L.
+
+*For her notebook. What do they say? Choices: I took the lantern and the santon. Sorry!, I bought the lantern and the santon., I saw the lantern and the santon.. Answer: I took the lantern and the santon. Sorry!.*
+
+All four have the same letter at the end.
+
+**Viv:** Qui est L ?
+
+- If she says "Qui est M ?": The stationer says "M ? Non. Regardez la lettre.". Look at the last letter on each paper.
+- If she says "Où est L ?": The stationer says "Sur le papier ! Mais qui est-ce ?". Ask who L is.
+
+**The stationer:** Je ne sais pas. Un voleur très poli ! *(je ne sais pas = I don't know; poli = polite)*
+
+**The stationer:** Alors, Madame ? *(alors = so)*
+
+Tell her you have made your choice.
+
+**Viv** *(putting word tiles in order)*: J'ai choisi le papier et les stylos.
+
+**The stationer:** Très bien. Trente-huit euros. *(trente-huit = 38)*
+
+*She pays 38 euros with coins and notes of 20, 10, 5, 2, 1, 10.*
+
+**The stationer:** C'est pour offrir ?
+
+She asks if it is a present.
+
+**Viv:** Oui, c'est pour offrir.
+
+- If she says "Non, c'est pour manger.": The stationer says "Du papier ? Bon appétit !". It is for Monsieur Noir. So it is a present.
+- If she says "Oui, c'est pour dormir.": The stationer says "Pour dormir ? Un stylo ?". It is a present: offrir.
+
+**The stationer:** Voilà, un beau paquet ! Oh… Mon encre ! Où est mon encre ? *(un paquet = a parcel)*
+
+*The gold papers were full of secret notes!*
+
+### Go!: Drops on the snow
+
+The stationer looks at her shelf and turns pale.
+
+**The stationer:** On a volé une bouteille d'encre ! Et la bouteille coule ! *(une bouteille = a bottle; coule = is leaking)*
+
+It is dark now. Viv turns on the little lamp. On the snow, small drops begin to glow. A trail!
+
+*Follow the glowing drops. On snow you take one step. On ice you slide until something stops you. Think before you push!*
+
+- When it goes wrong: "Non, c'est un chat !"
+- When it goes wrong: "Non, c'est un pigeon !"
+
+**Viv:** La porte de la boulangerie ! *(la boulangerie = the bakery)*
+
+The drops go under the door.
+
+The glowing drops stop at a door. It is the back door of a bakery. On the step lies a crumb of brie.
+
+Cheese again. And a thief small enough to ride in a sack. Viv has an idea who eats that much brie…
+
+*The trail stops at a bakery. Next: the cake and the roofs.*
+
+## 30. The cake and the roofs
+
+Secret code: **ENCRE**
+
+Viv pushes open the door of the bakery. The baker stands in front of an empty plate.
+
+**The baker:** Ma bûche ! Ma plus belle bûche ! *(ma plus belle = my most beautiful)*
+
+On the plate sits something very small: a tiny gold crown.
+
+### Notebook: Cake and trap
+
+- **The cake.** le gâteau (the cake); la bûche de Noël (the Christmas log cake); le chocolat (chocolate); la crème (cream)
+- **The trap.** la clochette (the small bell); le piège (the trap); Il a pris… (He took…)
+
+- *Tip: La bûche de Noël.* This rolled cake is made to look like a log. It recalls the winter fires people lit long ago, around the shortest day of the year.
+- *Tip: Before now.* You have seen it many times: J'ai vu, J'ai pris, Il a pris. French uses a small word, ai or a, and then the action. That tells what happened before now.
+
+*La bûche, la clochette, le piège. Next: the baker.*
+
+### Talk: A plan
+
+The baker sits down on a sack of flour. Viv takes out her notebook. It is time to put the clues together.
+
+Say hello and ask what happened.
+
+**Viv:** Bonjour, Monsieur. Qu'est-ce qu'il a pris ?
+
+- If she says "Bonjour, Monsieur. Je voudrais du pain.": The baker says "Du pain ? Maintenant ? Oh, Madame…". He has lost something. Ask what the thief took.
+- If she says "Bonsoir ! Où est la poste ?": The baker says "La poste ? Et ma bûche ?". Ask what the thief took.
+
+**The baker:** Il a pris ma bûche de Noël ! Au chocolat, avec de la crème ! *(au chocolat = with chocolate)*
+
+*For her notebook. What did he take? Choices: a chocolate log cake, a strawberry cake, the bread. Answer: a chocolate log cake.*
+
+**The baker:** Vous avez des indices ? Regardez bien ! *(des indices = clues)*
+
+Which things did the thief take? Which did he leave?
+
+**The baker:** L'étoile ?
+
+*Viv puts l'étoile under **Il a pris**.*
+
+**The baker:** La noix ?
+
+*Viv puts la noix under **un petit cadeau**.*
+
+**The baker:** Les lettres ?
+
+*Viv puts les lettres under **Il a pris**.*
+
+**The baker:** Le ruban ?
+
+*Viv puts le ruban under **un petit cadeau**.*
+
+**The baker:** La lanterne ?
+
+*Viv puts la lanterne under **Il a pris**.*
+
+**The baker:** La bûche ?
+
+*Viv puts la bûche under **Il a pris**.*
+
+**The baker:** Une étoile, des lettres, une lanterne, un gâteau… Pourquoi ?
+
+A star, letters, a lantern, a cake. What is it all for?
+
+**Viv:** Quelqu'un prépare Noël !
+
+- If she says "Quelqu'un prépare une voiture !": The baker says "Avec une étoile et une bûche ?". Think: a star, a candlelit lantern, a cake… in December.
+- If she says "Quelqu'un a froid aux pieds !": The baker says "Aux pieds ? Et l'étoile ?". What day needs all of these things?
+
+**The baker:** Noël ! Bien sûr ! Et votre plan ?
+
+Tell him your plan, in the right order.
+
+*Viv puts the steps in order:*
+
+1. D'abord: On met un gâteau à la fenêtre.
+2. Puis: On accroche une clochette.
+3. Après: On attend. Chut !
+
+**The baker:** Un piège ! J'ai une autre bûche. Vite ! *(une autre = another)*
+
+*Someone is making a Christmas! The trap is ready.*
+
+### Notebook: On the roof
+
+- **On the roof.** le toit (the roof); la cheminée (the chimney); la fenêtre (the window); l'échelle (the ladder)
+- **That way!.** J'entends… (I hear…); Il est parti par là. (He went that way.)
+
+- *Tip: The roofs of Paris.* Most Paris roofs are grey zinc. Under them are tiny attic rooms, and on top stand rows of small clay chimney pots.
+
+*Le toit, la cheminée, l'échelle. Next: a cat who saw it all.*
+
+### Talk: The black cat
+
+Night. The second cake is in the window, with a small bell tied to it. Viv hides and waits.
+
+Ding, ding!
+
+**Viv:** J'entends la clochette !
+
+The cake is walking away over the roofs! Viv runs up the stairs and climbs out. On the first roof sits a very large black cat.
+
+**The cat on the roof:** Miaou. Je dors. Revenez demain. *(Miaow. I am asleep. Come back tomorrow.)*
+
+The cat has seen everything. But he does not work for free. Win him over!
+
+*A spoken battle: "Le chat du toit vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonsoir, Monsieur le chat ! (Good evening, Mister Cat!)
+- DEMANDER: Aidez-moi, s'il vous plaît ! (Help me, please!)
+- INSISTER: J'ai de la crème pour vous ! (I have cream for you!)
+- SE PRÉSENTER: Je suis détective. Je cherche un gâteau ! (I am a detective. I am looking for a cake!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The cat on the roof:** De la crème ? Ah. Bonsoir, Madame.
+
+He holds out a paw. What did you promise him?
+
+*She taps the right picture: cream, out of cream, small bell, key.*
+
+**The cat on the roof:** J'ai vu un gâteau. Il est parti par là, vers la lumière. *(vers = towards)*
+
+*For her notebook. Where did the cake go? Choices: towards the light, down the stairs, into the river. Answer: towards the light.*
+
+**The cat on the roof:** D'abord, passez deux cheminées. Puis montez l'échelle. Après, allez à la petite fenêtre. *(passez = go past; allez = go)*
+
+Put the way in order.
+
+*Viv puts the steps in order:*
+
+1. D'abord: les deux cheminées
+2. Puis: l'échelle
+3. Après: la petite fenêtre
+
+**The cat on the roof:** Bonne nuit, Madame. Mmm… la crème… *(bonne nuit = good night)*
+
+*Two chimneys, a ladder, then the light.*
+
+### Go!: Over the roofs
+
+Viv listens. The bell rings somewhere in the dark. When it is loud, she is on the right way. When it is soft, she is not.
+
+*Two roofs, one bell. Tap the ear beside each roof to listen. Go where the bell is loud. Then tap Je saute ! when the marker is in the green.*
+
+**The black cat:** Montez l'échelle !
+
+**The black cat:** La petite fenêtre, avec la lumière !
+
+- When it goes wrong: "Non, elle est loin !" *(elle = here: the bell)*
+- When it goes wrong: "Oups ! Doucement !" *(doucement = gently)*
+
+**Viv:** J'entends une voix… *(une voix = a voice)*
+
+The bell stops. She is at the window.
+
+A small window is full of warm light. Viv looks in.
+
+There is a branch in a pot, with the star on top. The lantern is lit. Twenty small mice sit in a ring, and a large mouse in a paper crown reads them a letter.
+
+She knows him! It is King Loir XVI.
+
+*(A picture of the people to look at closely.)*
+
+**King Loir XVI:** « Cher Père Noël, j'ai été sage… »
+
+*It is King Loir XVI, with twenty small mice! Next: Christmas Eve.*
+
+## 31. Christmas Eve
+
+Secret code: **CLOCHETTE**
+
+Viv climbs in through the window. Twenty small mice hide behind their king. Loir lost his real crown in the revolution, but these mice still call him king.
+
+They have never had a Christmas. He is a thief, a good storyteller, a bit vain and very kind, all at once.
+
+### Notebook: The family
+
+- **Who is who.** la famille (the family); la mère (the mother); le père (the father); le frère (the brother); la sœur (the sister); les enfants (the children)
+- **Together.** ensemble (together); le premier Noël (the first Christmas)
+
+- *Tip: Shoes, not stockings.* In France children put out their shoes by the tree, not stockings.
+
+*La mère, le père, les enfants. Next: Loir tells his story.*
+
+### Talk: Loir's family
+
+Loir takes off his paper crown and turns it round in his paws. Viv sits down on a box.
+
+Say good evening to the king.
+
+**Viv:** Bonsoir, Monsieur Loir.
+
+- If she says "Bonjour, Monsieur Loir.": King Loir XVI says "Bonjour ? Il fait nuit !" *(il fait nuit = it is night)*. It is night: bonsoir.
+- If she says "Au voleur !": King Loir XVI says "Chut ! Les petits ont peur !". Do not frighten the little ones. Say good evening.
+
+**King Loir XVI:** Bonsoir, Madame la détective. Oh là là…
+
+Ask him why he did it.
+
+**Viv:** Pourquoi avez-vous pris l'étoile ?
+
+- If she says "Quand avez-vous pris le métro ?": King Loir XVI says "Le métro ? Jamais !" *(jamais = never)*. Ask about the star.
+- If she says "Où est le musée ?": King Loir XVI says "Le musée ? À cette heure ?" *(cette = this)*. Ask him why he took the star.
+
+**King Loir XVI:** Pour les enfants. C'est leur premier Noël. *(leur = their)*
+
+*For her notebook. Who did he do it for? Choices: for the children, for himself, for the cat. Answer: for the children.*
+
+**King Loir XVI:** Voilà ma famille ! Écoutez bien. *(ma = my; écoutez = listen)*
+
+Listen. Who is grown up, and who is a child?
+
+**King Loir XVI:** Voilà Mimi. C'est la mère.
+
+*Viv puts Mimi under **les parents**.*
+
+**King Loir XVI:** Voilà Titi. C'est le petit frère.
+
+*Viv puts Titi under **les enfants**.*
+
+**King Loir XVI:** Voilà Gaston. C'est le père.
+
+*Viv puts Gaston under **les parents**.*
+
+**King Loir XVI:** Voilà Lili. C'est la petite sœur.
+
+*Viv puts Lili under **les enfants**.*
+
+**King Loir XVI:** Et j'ai pris la lanterne, parce qu'ils ont peur la nuit.
+
+*For her notebook. Why did he take the lantern? Choices: they are afraid at night, they are hungry, they like red. Answer: they are afraid at night.*
+
+**King Loir XVI:** Et les lettres ? Ce sont des histoires. Une par nuit. *(des histoires = stories; une par nuit = one each night)*
+
+**King Loir XVI:** Vous êtes fâchée ?
+
+Tell him what he must do.
+
+**Viv** *(putting word tiles in order)*: Il faut rendre la lanterne.
+
+**King Loir XVI:** Oui… Vous avez raison. *(vous avez raison = you are right)*
+
+*He wanted a first Christmas for twenty small mice.*
+
+### Notebook: Putting it right
+
+- **Give back.** rendre (to give back); J'ai rendu… (I gave back…); partager (to share)
+- **The feast.** le réveillon (the Christmas Eve feast); la figue (the fig); la datte (the date); l'orange (the orange); le nougat (nougat)
+
+- *Tip: Le réveillon.* The big meal on Christmas Eve is le réveillon. People eat late and stay at the table for hours.
+- *Tip: Thirteen desserts.* In Provence there are thirteen desserts at Christmas, such as nuts, dried fruit and nougat. Everyone tastes them all.
+
+*Rendre, partager, le réveillon. Next: a king says sorry.*
+
+### Talk: A king says sorry
+
+Taking things is still wrong, even for a kind reason. Everything must go back tonight. And Loir must say he is sorry.
+
+He finds this hard. Kings do not say sorry. They will have to practise.
+
+**King Loir XVI:** Désolé ? Moi ? Jamais ! Un roi n'est pas désolé ! *(Sorry? Me? Never! A king is not sorry!)*
+
+Loir will not say sorry. Help him find his courage!
+
+*A spoken battle: "Le roi Loir vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- DEMANDER: S'il vous plaît, Monsieur Loir ! (Please, Mister Loir!)
+- INSISTER: Il faut dire : je suis désolé ! (You must say: I am sorry!)
+- SE PRÉSENTER: Je suis votre amie ! (I am your friend!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER.*
+
+**King Loir XVI:** Bon. Qu'est-ce que je dis ? *(je dis = I say)*
+
+He is ready to try. Give him the first line.
+
+**Viv:** J'ai pris votre lanterne.
+
+- If she says "J'ai vu votre lanterne.": King Loir XVI says "J'ai vu… Non. Je l'ai prise." *(je l'ai prise = I took it)*. He did not only see it. He took it.
+- If she says "J'ai mangé votre lanterne.": King Loir XVI says "Mangé ? Une lanterne ?". He took it: j'ai pris.
+
+**King Loir XVI:** J'ai pris votre lanterne. Oui. Et après ?
+
+And then?
+
+**Viv:** Je suis désolé.
+
+- If she says "Je suis délicieux.": King Loir XVI says "Délicieux ? Oui, un peu…". Désolé: sorry.
+- If she says "Je suis le roi.": King Loir XVI says "Oui ! Je suis le roi !". Not now! He must say sorry.
+
+**King Loir XVI:** J'ai pris votre lanterne. Je suis… je suis… désolé !
+
+How did he do?
+
+**Viv:** Bravo ! C'est parfait !
+
+- If she says "Zut ! C'est mauvais !": King Loir XVI says "Oh… C'est trop difficile !" *(trop difficile = too hard)*. He did it! Be kind.
+- If she says "Chut ! C'est la nuit !": King Loir XVI says "Pardon… désolé… Oh ! Encore !" *(encore = again)*. He did it! Tell him so.
+
+**King Loir XVI:** Ce n'est pas si difficile ! Allons-y ! *(pas si difficile = not so hard; allons-y = let's go)*
+
+*“Je suis désolé.” There! That was not so hard.*
+
+### Go!: Give it all back
+
+Snow is falling. Viv and Loir go from door to door with the sack. It is Christmas Eve.
+
+*Listen to each person. What did they lose? Give it back from the sack. Then count the desserts out loud, in French.*
+
+**Le directeur**
+
+**The manager of the Ritz:** Mon sapin est triste. Il n'y a pas d'étoile en haut.
+
+**King Loir XVI:** J'ai pris votre étoile. Je suis désolé.
+
+**The manager of the Ritz:** L'étoile ! Merci ! Voilà une orange et des dattes.
+
+**Le postier**
+
+**The post office clerk:** Un sac de lettres ! J'ai perdu un sac de lettres !
+
+**King Loir XVI:** J'ai pris vos lettres. Je suis désolé.
+
+**The post office clerk:** Mes lettres ! Voilà des noix et des figues ! *(mes = my)*
+
+**Les lanternes**
+
+**The lantern seller:** La nuit est noire. Où est ma lumière ?
+
+**King Loir XVI:** J'ai pris votre lanterne. Je suis désolé.
+
+**The lantern seller:** Ma lanterne ! Tenez : du nougat et du chocolat. *(tenez = here you are)*
+
+**Les santons**
+
+**The santon seller:** Il manque un petit santon dans mon village. *(mon village = my village)*
+
+**King Loir XVI:** J'ai pris votre santon. Je suis désolé.
+
+**The santon seller:** C'est gentil ! Voilà une pomme et une poire. *(une pomme = an apple; une poire = a pear)*
+
+**La papetière**
+
+**The stationer:** Je ne peux plus écrire mes secrets ! *(je ne peux plus = I can no longer)*
+
+**King Loir XVI:** J'ai pris votre encre. Je suis désolé.
+
+**The stationer:** Merci ! Voilà du pain d'épices et des marrons.
+
+**Le boulanger**
+
+**The baker:** Il a pris deux bûches ! Deux !
+
+**King Loir XVI:** J'ai pris votre bûche. Et… l'autre est mangée. Désolé ! *(l'autre est mangée = the other one is eaten)*
+
+**The baker:** Ha ! Alors, on partage ! Et voilà des croissants. *(alors = then)*
+
+- When it goes wrong: "Non, ce n'est pas ça !"
+
+**King Loir XVI:** Et treize : mon meilleur brie ! *(mon meilleur = my best)*
+
+Loir puts down his own best cheese. Thirteen desserts!
+
+Everyone eats together under the tree at the Ritz. Viv gives Monsieur Noir his present.
+
+**Monsieur Noir:** De l'encre invisible ! Oh, Madame… Merci !
+
+Then the door opens. A man in red, with green gloves.
+
+*(A picture of the people to look at closely.)*
+
+**Père Noël:** Bonsoir ! J'entends que mes lettres sont ici ! *(mes = my)*
+
+Viv remembers the letter with no address: “Le roi, sous les toits.” It was for Loir! He opens it, and his whiskers shake.
+
+> Cher Loir,  
+> J'ai vu ce que vous faites pour les petits.  
+> Merci.  
+> Père Noël
+
+*“Dear Loir, I have seen what you do for the little ones. Thank you.”*
+
+In the morning there is something in every shoe under the tree. And twenty of the shoes are very, very small.
+
+**Noisette:** Joyeux Noël ! *(joyeux = merry)*
+
+*The case is closed. Next: the cake of kings.*
+
+## 32. The cake of kings
+
+Secret code: **MINUIT**
+
+It is 6 January. The mice have asked everyone to share a cake: a galette des rois. A small charm hides inside it.
+
+A new year needs new words. Viv opens her notebook.
+
+### Notebook: Good wishes
+
+- **Good wishes.** Joyeux Noël ! (Merry Christmas!); Bonne année ! (Happy New Year!); Bonne santé ! (Good health!); À vous aussi ! (The same to you!)
+- **December, January.** janvier (January); décembre (December); le jour de l'An (New Year's Day)
+
+- *Tip: The cake of equality.* During the Revolution some people did not want a cake of kings. They called it la galette de l'égalité, the cake of equality.
+
+*Bonne année, bonne santé, janvier. Next: the guests arrive.*
+
+### Talk: At the door
+
+Viv stands at the door and greets the guests. It is January now. Which wish is the right one?
+
+**Georges Raton:** Toc, toc, toc ! *(toc = knock)*
+
+Greet him. Remember, it is January!
+
+**Viv:** Bonjour, Georges ! Bonne année !
+
+- If she says "Bonjour, Georges ! Joyeux Noël !": Georges Raton says "Joyeux Noël ? C'est trop tard !" *(trop tard = too late)*. Christmas is over. It is the new year.
+- If she says "Bonne année, Georges !": Georges Raton says "Bonjour d'abord, Madame !". Bonjour first, then the wish.
+
+**Georges Raton:** À vous aussi ! Et bonne santé !
+
+**Georges Raton:** Voilà un petit brie. Pour vous !
+
+He holds out a parcel. Thank him.
+
+**Viv:** Merci ! À vous aussi, bonne santé !
+
+- If she says "Non merci. Au revoir !": Georges Raton says "Au revoir ? Mais j'ai faim !". He has only just come. Wish him good health.
+- If she says "C'est combien ?": Georges Raton says "Rien ! C'est un cadeau !" *(rien = nothing)*. It is a present. Thank him.
+
+**Georges Raton:** Où est la galette ? Mmm !
+
+**Madame Martin:** Bonjour, Madame !
+
+Wish her a happy new year.
+
+**Viv** *(putting word tiles in order)*: Bonjour ! Bonne année et bonne santé !
+
+**Madame Martin:** À vous aussi ! Mon anniversaire est en janvier aussi : le douze. *(mon = my)*
+
+*For her notebook. When is her birthday? Choices: 12 January, 2 January, 12 December. Answer: 12 January.*
+
+**Madame Martin:** On joue à la pétanque après ? *(on joue = we play)*
+
+**Noisette:** Madame ! Madame ! Le Père Noël a lu ma lettre ! *(a lu = has read)*
+
+*For her notebook. What is her news? Choices: Père Noël read her letter, she lost her letter, she found the charm. Answer: Père Noël read her letter.*
+
+Ask her about the present.
+
+**Viv:** Tu as le cadeau ?
+
+- If she says "Tu as la galette ?": Noisette says "Non ! Elle est sur la table !". Ask about the present.
+- If she says "Tu as le train ?": Noisette says "Un train ? Non, j'ai une couronne… demain !". Ask about the present.
+
+**Noisette:** Oui ! Dans ma chaussure ! Il est parfait ! *(ma chaussure = my shoe)*
+
+Now give her the right wish.
+
+**Viv:** Bonne année, Noisette !
+
+- If she says "Bon appétit, Noisette !": Noisette says "Pas encore ! Après !" *(pas encore = not yet)*. Soon! But first: happy new year.
+- If she says "Bonne nuit, Noisette !": Noisette says "La nuit ? Non, je veux la galette !" *(je veux = I want)*. Happy new year: bonne année.
+
+**Noisette:** À vous aussi, Madame !
+
+*Joyeux Noël is too late. Bonne année is right!*
+
+### Notebook: The cake
+
+- **The cake.** la galette des rois (the cake of kings); la part (the slice); la fève (the charm in the cake); la couronne (the crown)
+- **Who is it for?.** C'est pour qui ? (Who is it for?); J'ai trouvé… (I found…); J'ai gagné ! (I won!)
+
+- *Tip: La galette des rois.* The youngest person sits under the table and calls out who gets each slice. Whoever finds la fève wears the paper crown.
+- *Tip: No king for the president.* The French president gets a very big galette each January. It has no charm in it, because France has no king.
+
+*La galette, la fève, la couronne. Next: somebody objects.*
+
+### Talk: No kings!
+
+Suddenly someone bangs on the table. It is Rongespierre, in his red cap.
+
+*(A picture of the people to look at closely.)*
+
+**Rongespierre:** Un roi ? Dans un gâteau ? Non, non et non !
+
+**Rongespierre:** Pas de roi ! C'est la galette de l'égalité ! *(No king! It is the cake of equality!)*
+
+Rongespierre wants no kings, not even in a cake. Win him over!
+
+*A spoken battle: "Rongespierre vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour ! Bonne année ! (Hello! Happy New Year!)
+- DEMANDER: Une petite part, s'il vous plaît ? (A small slice, please?)
+- INSISTER: C'est pour tout le monde ! (It is for everyone!)
+- SE PRÉSENTER: Je suis une amie des souris ! (I am a friend of the mice!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**Rongespierre:** Et le roi, alors ? *(alors = then)*
+
+He is listening. What do you tell him?
+
+**Viv:** Tout le monde peut trouver la fève !
+
+- If she says "Le roi mange toute la galette !": Rongespierre says "Quoi ? À bas le roi !" *(à bas = down with)*. That will not calm him! Everyone has the same chance.
+- If she says "Il n'y a pas de fève !": Rongespierre says "Pas de fève ? Alors, pourquoi une galette ?". There is one. And anyone can find it.
+
+**Rongespierre:** Tout le monde ? Même moi ? *(même moi = even me)*
+
+Go on.
+
+**Viv:** Tout le monde peut être roi ou reine !
+
+- If she says "Seulement les chats peuvent être rois !": Rongespierre says "Les chats ?! Au secours !" *(au secours = help)*. Not only cats! Everyone.
+- If she says "Personne ne peut être roi !": Rongespierre says "Oui ! Mais… et la couronne ?". Everyone can. That is the fun of it.
+
+**Rongespierre:** Et… pour combien de jours ?
+
+For how long?
+
+**Viv:** Pour un jour seulement.
+
+- If she says "Pour cent ans !": Rongespierre says "Cent ans ? La révolution !". Much shorter than that!
+- If she says "Pour deux euros !": Rongespierre says "On ne paie pas ! C'est l'égalité !" *(on ne paie pas = nobody pays)*. For how long? One day only.
+
+**Rongespierre:** Un jour… Bon. D'accord. Une grande part, s'il vous plaît ! *(d'accord = all right)*
+
+*Anyone can be king, for one day. Even he agrees.*
+
+### Go!: Under the table
+
+The youngest person sits under the table and says who gets each slice. Noisette is too small to be heard, so Viv crawls under. She sees only shoes and tails!
+
+*You are under the table. You can see only shoes and tails! Look at the feet, read the cards, and say who each slice is for.*
+
+**The baker:** C'est pour qui ?
+
+**Viv:** C'est pour Madame Martin !
+
+**The baker:** Et cette part, c'est pour qui ? *(cette = this)*
+
+**Viv:** C'est pour Noisette !
+
+**The baker:** C'est pour qui ?
+
+**Viv:** C'est pour Monsieur Noir !
+
+**Georges Raton:** Moi ! J'ai des chaussures bleues !
+
+**Viv:** C'est pour Georges !
+
+**The baker:** Et cette part ? *(cette = this)*
+
+**Viv:** C'est pour Rongespierre !
+
+**Paul:** Et moi ? J'ai des chaussures grises.
+
+**Viv:** C'est pour Paul !
+
+**The baker:** Une grande part ! C'est pour qui ?
+
+**Viv:** C'est pour le boulanger !
+
+**King Loir XVI:** La plus grande part ! J'ai des chaussures jaunes ! *(la plus grande = the biggest)*
+
+**Viv:** C'est pour le roi Loir !
+
+- When it goes wrong: "Non ! Regardez les chaussures !"
+
+**The baker:** Tout le monde a une part ! Bon appétit !
+
+Somewhere in one of the slices is la fève.
+
+Everyone bites, slowly and with care. Then a shout!
+
+**King Loir XVI:** J'ai trouvé la fève ! J'ai gagné !
+
+Loir puts on the paper crown. He is king again, until bedtime. His one order: everyone must have a second slice.
+
+**Everyone:** Vive le roi !
+
+The Christmas tree goes to a park. Gardeners will turn it into food for the plants.
+
+On her table at the Ritz lies a white card with nothing on it. Viv smiles and turns on the lamp.
+
+> Petit déjeuner demain ?  
+> À la crêperie.  
+> M. Noir
+
+*“Breakfast tomorrow? At the crêperie.”*
+
+*Case four is done. Next: breakfast at the crêperie.*
+
+# The Man in the Blue Hat
+
+## 33. Breakfast at the crêperie
+
+Secret code: **GALETTE**
+
+Monsieur Noir's invisible note asked her to breakfast. He sits at a corner table and stirs his coffee. He looks worried.
+
+But first: breakfast!
+
+**Viv:** J'ai faim !
+
+### Notebook: Fruit and crêpes
+
+- **Fruit.** la banane (the banana); la fraise (the strawberry); la pomme (the apple); la poire (the pear); le citron (the lemon); la cerise (the cherry)
+- **Ordering.** la pâte à tartiner (chocolate spread); Je vais prendre… (I'm going to have…)
+
+- *Tip: Sweet and salty.* A sweet pancake is une crêpe. A salty one is often brown, made with buckwheat, and in Brittany it is called une galette.
+
+*La banane, la fraise, le citron. Next: she orders.*
+
+### Talk: At the counter
+
+The cook makes every crêpe himself. Nobody else may touch his pan.
+
+**The crêpe cook:** Ma poêle ! Ne touchez pas ma poêle ! *(My pan! Do not touch my pan!)*
+
+The cook guards his pan like a dragon. Win him over!
+
+*A spoken battle: "Le crêpier vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Je voudrais une crêpe, s'il vous plaît ! (I would like a crêpe, please!)
+- INSISTER: J'ai très, très faim ! (I am very, very hungry!)
+- SE PRÉSENTER: Je suis une amie de Monsieur Noir ! (I am a friend of Monsieur Noir!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The crêpe cook:** Ah ! Bon. Ce matin, j'ai des bananes, des fraises et des citrons. *(ce matin = this morning)*
+
+*For her notebook. Which fruit does he have? Choices: bananas, strawberries, lemons, apples, pears, cherries, bananas, pears, lemons. Answer: bananas, strawberries, lemons.*
+
+**The crêpe cook:** Et pour vous ?
+
+Order a banana crêpe with chocolate spread.
+
+**Viv:** Je vais prendre une crêpe à la banane.
+
+- If she says "Je vais prendre une crêpe au citron.": The crêpe cook says "Au citron ? Voilà !". Oh! Lemon! What a sour face. You wanted banana.
+- If she says "Je vais prendre une crêpe au poisson.": The crêpe cook says "Au poisson ?! Ici, c'est sucré, Madame.". No fish! You wanted banana.
+
+**The crêpe cook:** À la banane. Et avec ça ? *(avec ça = with that)*
+
+And with chocolate spread.
+
+**Viv** *(putting word tiles in order)*: Avec de la pâte à tartiner, s'il vous plaît.
+
+**The crêpe cook:** Très bien ! Ça coûte six euros.
+
+*She pays 6 euros with coins and notes of 5, 2, 2, 1, 1.*
+
+**The crêpe cook:** Voilà ! Attention, c'est chaud !
+
+*One crêpe with banana! Next: money and work.*
+
+### Notebook: Money and work
+
+- **Money.** coûter (to cost); trop cher (too expensive); gratuit (free, no money); la facture (the bill)
+- **Work.** travailler (to work); une enquête (an investigation, a case); chercher (to look for)
+
+- *Tip: La Chandeleur.* On 2 February people in France make crêpes. They toss the first one with a coin in the other hand, for luck all year.
+- *Tip: About to happen.* Je vais prendre, je vais tourner, on va danser. Say je vais or on va, then add the action. It tells what comes next.
+
+*Coûter, la facture, une enquête. Next: Monsieur Noir's bad news.*
+
+### Talk: The bill
+
+Viv carries her plate to the corner table. Monsieur Noir puts a long, long piece of paper in front of her.
+
+Say hello and ask what is wrong.
+
+**Viv:** Bonjour, Monsieur Noir. Vous êtes triste ?
+
+- If she says "Bonjour, Monsieur Noir. Vous êtes petit ?": Monsieur Noir says "Petit ? Non ! Triste !". He looks sad: triste.
+- If she says "Bonsoir, Monsieur Noir. Au revoir !": Monsieur Noir says "Au revoir ? Attendez, attendez !". It is morning, and he needs to talk.
+
+**Monsieur Noir:** Oui. Regardez : la facture du Ritz !
+
+Ask how much it is.
+
+**Viv:** Ça coûte combien ?
+
+- If she says "C'est quel jour ?": Monsieur Noir says "Lundi. Mais regardez la facture !". Look at that long bill! Ask how much.
+- If she says "C'est délicieux ?": Monsieur Noir says "La facture ? Non !". Do not eat it! Ask how much.
+
+**Monsieur Noir:** Mille euros ! C'est trop cher pour moi. *(pour moi = for me)*
+
+*For her notebook. How much is the bill? Choices: 1,000 €, 100 €, 10 €. Answer: 1,000 €.*
+
+**Monsieur Noir:** Et le directeur dit : pas d'enquête, pas de chambre ! *(dit = says)*
+
+What does that mean for you?
+
+**Viv:** Je vais chercher une enquête !
+
+- If she says "Je vais chercher une cerise !": Monsieur Noir says "Une cerise ? Maintenant ?". You need a case: une enquête.
+- If she says "Je vais dormir !": Monsieur Noir says "Dormir ? Où ? Il n'y a plus de chambre !". Without a case there is no room! Look for one.
+
+**Monsieur Noir:** Oui ! Mais vite. Vous avez une semaine. *(une semaine = a week)*
+
+*For her notebook. How long does she have? Choices: one week, one day, one month. Answer: one week.*
+
+**Monsieur Noir:** Mangez votre crêpe. Ça, c'est gratuit !
+
+*No case, no room! She must find one soon.*
+
+### Go!: Toss the crêpes
+
+Now the crêperie is packed, and the cook is all alone.
+
+**The crêpe cook:** Au secours ! Madame, vous pouvez m'aider ? *(au secours = help; m'aider = help me)*
+
+Under the counter waits a small brown dog. He hopes that somebody will drop something.
+
+*Listen to each order. Tap the right fillings. Then toss the crêpe, and slide the pan under it with your finger.*
+
+**A customer:** Je vais prendre une crêpe au citron.
+
+**A customer:** Merci ! J'aime le citron !
+
+**A customer:** Pour moi, une crêpe à la fraise. *(pour moi = for me)*
+
+**A customer:** Mmm ! Délicieux !
+
+**A customer:** Une crêpe à la banane, avec de la pâte à tartiner !
+
+**A customer:** Oh, merci, Madame !
+
+**A customer:** Je n'aime pas la banane. Je vais prendre une crêpe à la pomme.
+
+**A customer:** Parfait ! C'est très bon.
+
+**A customer:** Une crêpe à la poire, avec de la pâte à tartiner, s'il vous plaît.
+
+**A customer:** C'est chic ! Merci !
+
+- When it goes wrong: "Non, ce n'est pas ça !"
+- When it goes wrong: "Le chien est content !"
+
+**The crêpe cook:** Bravo ! Vous pouvez toucher ma poêle ! *(toucher = touch)*
+
+From this cook, that is the highest praise.
+
+At last Viv sits down to her own crêpe. But somebody has written on her plate, in chocolate!
+
+**Viv:** « Cherchez-moi ! » *(cherchez-moi = look for me)*
+
+The cook shakes his head.
+
+**The crêpe cook:** Ce n'est pas moi ! *(moi = me)*
+
+By the door, a man in a blue hat and a black coat is just leaving. When she gets to the street, he is gone.
+
+*“Cherchez-moi !” A case at last? Next: the missing Renoir.*
+
+## 34. The missing Renoir
+
+Secret code: **BANANE**
+
+A new morning, and big black letters on the front page of the newspaper. A statue by Renoir has been stolen!
+
+A case at last! Viv needs the facts: where, when and what.
+
+### Notebook: The newspaper
+
+- **In the paper.** le journal (the newspaper); le titre (the headline); la une (the front page); la statue (the statue)
+- **Gone!.** disparu (vanished, gone); hier soir (last night)
+
+- *Tip: Renoir in Montmartre.* The painter Renoir worked in a house in Montmartre from 1875 to 1877. Its gardens are named after him and look out over a vineyard.
+
+*Le journal, le titre, disparu. Next: the front page.*
+
+### Talk: At the kiosk
+
+At the corner is a kiosk, a small shop on the pavement that sells newspapers.
+
+**The newspaper seller:** Le journal ! Le journal !
+
+Buy a newspaper.
+
+**Viv:** Bonjour ! Le journal, s'il vous plaît.
+
+- If she says "Bonjour ! Le jambon, s'il vous plaît.": The newspaper seller says "Du jambon ? Ici, c'est un kiosque !" *(du jambon = ham)*. Ham? You want the newspaper: le journal.
+- If she says "Le journal !": The newspaper seller says "Bonjour, Madame. Bonjour !". Bonjour first, and s'il vous plaît.
+
+**The newspaper seller:** Voilà ! Oh là là, regardez le titre !
+
+**The newspaper seller:** On a volé quoi ? Lisez ! *(lisez = read)*
+
+> ON A VOLÉ UN RENOIR !  
+> Une petite statue a disparu  
+> à Montmartre, hier soir.
+
+*For her notebook. What was stolen? Choices: a statue, a painting, a bike. Answer: a statue.*
+
+**The newspaper seller:** Et où ?
+
+> ON A VOLÉ UN RENOIR !  
+> Une petite statue a disparu  
+> à Montmartre, hier soir.
+
+*For her notebook. Where did it happen? Choices: in Montmartre, in Versailles, at the Louvre. Answer: in Montmartre.*
+
+**The newspaper seller:** Et quand ?
+
+> ON A VOLÉ UN RENOIR !  
+> Une petite statue a disparu  
+> à Montmartre, hier soir.
+
+*For her notebook. When did it happen? Choices: last night, this morning, last week. Answer: last night.*
+
+**The newspaper seller:** Pauvre statue ! *(pauvre = poor)*
+
+Tell her what you will do.
+
+**Viv:** Je vais aller à Montmartre !
+
+- If she says "Je vais manger le journal !": The newspaper seller says "Non ! Lisez le journal !". Go where it happened.
+- If she says "Je vais aller au lit !": The newspaper seller says "Au lit ? Et la statue ?". A case is waiting. Go where it happened.
+
+**The newspaper seller:** À vélo, c'est plus vite ! Bonne chance ! *(bonne chance = good luck)*
+
+*A statue has vanished in Montmartre! Next: riding a bike.*
+
+### Notebook: Riding a bike
+
+- **On the road.** le casque (the helmet); la sonnette (the bell); la piste cyclable (the bike lane); le trottoir (the pavement, the sidewalk)
+- **Stop and go.** le feu rouge (the red light); le feu vert (the green light); freiner (to brake); Je vais tourner à droite. (I'm going to turn right.)
+
+- *Tip: Bike rules.* On a bike you may not ride on the pavement, unless you are under 8. People on foot always go first.
+- *Tip: The yellow bike.* At some red lights a small sign with a yellow bike lets you go on. Look out for people first.
+
+*Le casque, la piste, freiner. Next: the man with the bikes.*
+
+### Talk: The rules
+
+Montmartre is on the other side of Paris, up a hill. A bike is the fastest way. A man in an orange helmet hires them out.
+
+**The bike man:** Un vélo ? Vous ? Oh non, non, non ! *(A bike? You? Oh no, no, no!)*
+
+He is sure that she will crash. Win him over!
+
+*A spoken battle: "Le loueur de vélos vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Un vélo, s'il vous plaît ! (A bike, please!)
+- INSISTER: Je freine très bien ! (I brake very well!)
+- SE PRÉSENTER: Je suis détective. C'est urgent ! (I am a detective. It is urgent!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The bike man:** Bon. D'abord, la tête ! *(la tête = the head)*
+
+First things first. What do you put on your head?
+
+*She taps the right picture: helmet, out of helmet, santa hat, paper crown.*
+
+**The bike man:** Et les règles ? Oui ou non ?
+
+Is it allowed on a bike? Sort the rules.
+
+**The bike man:** Rouler sur la piste cyclable ? *(rouler = to ride)*
+
+*Viv puts la piste under **oui**.*
+
+**The bike man:** Rouler sur le trottoir ? *(rouler = to ride)*
+
+*Viv puts le trottoir under **non**.*
+
+**The bike man:** Freiner au feu rouge ?
+
+*Viv puts le feu rouge under **oui**.*
+
+**The bike man:** Aller plus vite au feu rouge ?
+
+*Viv puts plus vite under **non**.*
+
+**The bike man:** Sonner pour dire attention ? *(sonner = to ring; dire = to say)*
+
+*Viv puts la sonnette under **oui**.*
+
+**The bike man:** Très bien ! Et pour tourner ?
+
+Show him how you tell others that you will turn.
+
+**Viv** *(putting word tiles in order)*: Je vais tourner à droite.
+
+**The bike man:** Parfait ! Et attention aux touristes ! *(aux touristes = for the tourists)*
+
+*Red light: stop. Pavement: no! She has her helmet.*
+
+### Go!: Ride to Montmartre
+
+*Your bike rolls by itself. When something comes up, tap the right button. Listen and look! If you do nothing, the bike stops and waits.*
+
+**A voice in the street:** La piste cyclable est à droite !
+
+**Viv:** À droite !
+
+**A voice in the street:** Attention, le feu est rouge !
+
+**Viv:** Je freine !
+
+**Passer-by:** Oh, la belle tour ! *(belle = beautiful)*
+
+**Viv:** Dring !
+
+**A voice in the street:** Tournez à droite, rue Lepic.
+
+**Viv:** À droite !
+
+**A voice in the street:** Regardez : un petit vélo jaune ! Allez à droite.
+
+**Viv:** À droite !
+
+**A voice in the street:** La piste est à gauche maintenant !
+
+**Viv:** À gauche !
+
+**Passer-by:** On prend une photo ? Souriez ! *(souriez = smile)*
+
+**Viv:** Dring !
+
+**A voice in the street:** Attention, des enfants traversent ! *(traversent = are crossing)*
+
+**Viv:** Je freine !
+
+**A voice in the street:** Tournez à gauche. Le musée est en haut !
+
+**Viv:** À gauche !
+
+- When it goes wrong: "Non, pas ça !"
+
+**Viv:** Voilà Montmartre ! Je suis fatiguée. *(fatiguée = tired)*
+
+What a hill! But there is the museum.
+
+The little museum stands in a garden on the hill. The guards at the door are red in the face.
+
+Say hello and ask about the statue.
+
+**Viv:** Bonjour. Où est la statue ?
+
+- If she says "Bonjour. Où est mon vélo ?": The museum guard says "Devant vous, Madame.". Ask about the statue.
+- If she says "Au revoir. Merci !": The museum guard says "Euh… Au revoir ?". You have only just come. Ask about the statue.
+
+**The museum guard:** La statue ? Euh… Quelle statue ?
+
+He looks at his shoes. Ask again.
+
+**Viv:** On a volé la statue ?
+
+- If she says "On a volé vos chaussures ?": The museum guard says "Mes chaussures ? Non, elles sont là." *(mes = my)*. Ask about the statue again.
+- If she says "Vous aimez la statue ?": The museum guard says "Oui, oui, elle est belle…" *(belle = beautiful)*. Ask if someone stole it.
+
+**The museum guard:** Non… J'ai trouvé la statue… dans le placard. *(le placard = the closet)*
+
+*For her notebook. Where is the statue? Choices: in the closet, in the garden, in the river. Answer: in the closet.*
+
+Ask if he saw somebody.
+
+**Viv:** Vous avez vu quelqu'un hier soir ?
+
+- If she says "Vous avez vu le film hier soir ?": The museum guard says "Quel film ? Je travaille, moi !". Ask if he saw someone.
+- If she says "Vous avez mangé une crêpe ?": The museum guard says "Oui, à la fraise. Pourquoi ?". Ask if he saw someone.
+
+**The museum guard:** Oui ! Un homme avec un chapeau bleu !
+
+And there, between the brooms, stands the statue. Somebody moved it in the night.
+
+> Huit jours encore.
+
+*A note is taped to the statue. “One more week.” One more week until what?*
+
+The guard did see someone last night, going out of the garden. A man in a blue hat.
+
+*“Huit jours encore.” Next: the mirrors of Versailles.*
+
+## 35. The mirrors of Versailles
+
+Secret code: **SONNETTE**
+
+The next paper is worse.
+
+**The newspaper seller:** « Les miroirs de Versailles sont perdus ! » *(perdus = here: ruined)*
+
+King Loir XVI is so upset that his whiskers shake. He insists on coming along.
+
+*(A picture of the people to look at closely.)*
+
+**King Loir XVI:** Versailles ? C'est ma maison ! *(ma maison = my house)*
+
+### Notebook: A palace
+
+- **In the palace.** le château (the palace, the castle); le miroir (the mirror); la salle (the hall, the big room); le plafond (the ceiling); les jardins (the gardens)
+- **Broken?.** cassé (broken)
+
+- *Tip: The Sun King.* Louis XIV called himself the Sun King. He made Versailles his palace, and it is full of golden suns.
+- *Tip: The last king here.* Louis XVI and Marie-Antoinette were the last king and queen to live at Versailles. They left in October 1789, in the Revolution.
+
+*Le château, le miroir, le plafond. Next: a tour with Loir.*
+
+### Talk: Loir's tour
+
+Versailles is a palace just outside Paris, with gardens as big as a town. Loir walks in as if he owned it.
+
+**King Loir XVI:** Regardez en haut ! Qu'est-ce que c'est ?
+
+Tell him what it is.
+
+**Viv:** C'est le plafond.
+
+- If she says "C'est le trottoir.": King Loir XVI says "Le trottoir ? En haut ?". Look where he points: up!
+- If she says "C'est la fontaine.": King Loir XVI says "Une fontaine ? Dans la salle ?". Look where he points: up!
+
+**King Loir XVI:** Oui ! J'ai peint le plafond, moi ! *(j'ai peint = I painted)*
+
+**A guard:** Euh… Non, Monsieur. C'est un grand artiste. *(un artiste = an artist)*
+
+A guard coughs politely.
+
+**King Loir XVI:** Et ça ? Qui est ce beau roi ? *(ça = that; beau = handsome)*
+
+And this?
+
+**Viv:** C'est un miroir.
+
+- If she says "C'est une fenêtre.": King Loir XVI says "Une fenêtre ? Mais je vois un beau roi !" *(je vois = I see)*. He sees himself in it!
+- If she says "C'est une porte.": King Loir XVI says "Aïe ! Non, ce n'est pas une porte." *(aïe = ouch)*. He walked into it. He sees himself in it!
+
+**King Loir XVI:** Un miroir ! J'ai acheté tous les miroirs ! *(tous = all)*
+
+**A guard:** Non, Monsieur. C'est le roi Louis XIV.
+
+**King Loir XVI:** Et là, dehors ? *(dehors = outside)*
+
+He points out of the window.
+
+**Viv:** Ce sont les jardins.
+
+- If she says "Ce sont les cuisines.": King Loir XVI says "Des cuisines avec des arbres ?". Look outside: trees, paths, fountains.
+- If she says "C'est la gare.": King Loir XVI says "La gare ? Il n'y a pas de train !" *(un train = a train)*. Look outside: trees, paths, fountains.
+
+**King Loir XVI:** Mes jardins ! Avec ma fontaine ! *(mes = my; ma = my)*
+
+**King Loir XVI:** Oh ! Et ça, c'est ma chaise ! *(ma chaise = my chair)*
+
+*For her notebook. What does Loir think is his? Choices: the chair, the door, the guard. Answer: the chair.*
+
+**A guard:** Non, Monsieur ! Ne touchez pas ! C'est la chaise de la reine ! *(ne touchez pas = don't touch)*
+
+**King Loir XVI:** Pff. C'était ma chaise. *(c'était = it was)*
+
+*He was wrong about nearly everything. Next: clean and dirty.*
+
+### Notebook: Clean and dirty
+
+- **Dirty and clean.** sale (dirty); propre (clean); le savon (the soap); l'éponge (the sponge)
+- **Wipe it away.** nettoyer (to clean); effacer (to wipe away); à l'envers (backwards, the wrong way round); On va nettoyer. (We're going to clean.)
+
+- *Tip: The Hall of Mirrors.* La galerie des Glaces is 73 metres long and has 357 mirrors. Here une glace is not ice cream: it is an old word for a mirror.
+
+*Sale, propre, l'éponge, à l'envers. Next: the hall is closed.*
+
+### Talk: Soap!
+
+The Hall of Mirrors is closed. A rope hangs across the door, and in front of it stands the head of the guards.
+
+**The head of the guards:** La salle est fermée ! Revenez demain ! *(The hall is closed! Come back tomorrow!)*
+
+He has closed the hall, and he will not open it. Win him over!
+
+*A spoken battle: "Le chef des gardiens vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Je peux entrer, s'il vous plaît ? (May I go in, please?)
+- INSISTER: Je veux voir les miroirs ! (I want to see the mirrors!)
+- SE PRÉSENTER: Je suis la détective du journal ! (I am the detective from the paper!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The head of the guards:** Entrez, Madame. Les miroirs sont blancs ! Ils ne sont pas cassés. Ils sont sales !
+
+*For her notebook. What is wrong with the mirrors? Choices: they are dirty, they are broken, they are gone. Answer: they are dirty.*
+
+**The head of the guards:** On va nettoyer. Voilà la dame avec l'éponge.
+
+**The cleaner:** Bon ! On va nettoyer. Un, deux…
+
+The cleaner lifts her sponge. Touch the white marks first. What is it?
+
+**Viv:** C'est du savon !
+
+- If she says "C'est du chocolat !": The cleaner says "Du chocolat blanc ? Hmm, non.". It is white, and it smells clean.
+- If she says "C'est de la neige !": The cleaner says "De la neige ? Dans la salle ?". It is white, and it smells clean.
+
+**The cleaner:** Du savon ? Alors, c'est facile. Trois ! *(alors = then; facile = easy)*
+
+Stop her, quickly!
+
+**Viv** *(putting word tiles in order)*: Attendez ! C'est un message !
+
+**The cleaner:** Un message ? Je ne peux pas lire ça ! *(je ne peux pas = I cannot)*
+
+She cannot read it. Tell her why.
+
+**Viv:** Les lettres sont à l'envers.
+
+- If she says "Les lettres sont en anglais.": The cleaner says "En anglais ? Non, regardez !". Look: every letter faces the wrong way.
+- If she says "Les lettres sont en or.": The cleaner says "En or ? Non, en savon !". Look: every letter faces the wrong way.
+
+**The cleaner:** Ah oui ! Lisez vite. Après, on nettoie ! *(lisez = read; on nettoie = we clean)*
+
+*Not broken, only soapy. And it is a message!*
+
+### Go!: Read the mirrors
+
+Big white letters run over mirror after mirror. And they are all the wrong way round!
+
+Opposite each mirror hangs another one. In that one, backwards letters turn the right way.
+
+*Walk along the hall with the arrows. The words are backwards! Look in the opposite mirror to turn them round.*
+
+*Backwards on five mirrors: APPOR / TEZ / UN / CHA / PEAU*
+
+**Viv:** « Apportez un chapeau. » *(apportez = bring)*
+
+Bring a hat? Now the mirror can be cleaned.
+
+- When it goes wrong: "Non, ce n'est pas l'ordre." *(l'ordre = the order)*
+
+**Viv:** Un chapeau bleu ! Derrière moi ! *(moi = me)*
+
+She turns round. Nobody is there.
+
+The mirrors shine again. The guards clap.
+
+**The head of the guards:** Merci, Madame ! Bravo !
+
+Only one thing is left to do. Loir has climbed over a rope to sit on a very old chair.
+
+**King Loir XVI:** Mais c'est ma chaise ! *(mais = but; ma chaise = my chair)*
+
+And the man in the blue hat? Three messages now: “Look for me!” “One more week.” “Bring a hat.” What does he want?
+
+*“Apportez un chapeau.” Next: the Pont du Gard.*
+
+## 36. The Pont du Gard
+
+Secret code: **MIROIR**
+
+Three messages, and no idea where the next one will be. If you want to know what there is to see in France, ask at the tourist office.
+
+France is big. Viv learns how to find her way on the map.
+
+### Notebook: The map of France
+
+- **North, south, east, west.** le nord (the north); le sud (the south); l'est (the east); l'ouest (the west)
+- **Places to see.** la mer (the sea); la montagne (the mountain); la ville (the town, the city); le village (the village); Je vais visiter… (I'm going to visit…)
+
+- *Tip: L'office de tourisme.* Nearly every town in France has a tourist office. Ask there for a map. It is free.
+
+*Le nord, le sud, la mer, la montagne. Next: the tourist office.*
+
+### Talk: The tourist office
+
+Behind the counter stands a man who loves France, and who loves to talk about it.
+
+**The tourist office:** Et le fromage du nord… Et le fromage du sud… *(And the cheese of the north… And the cheese of the south…)*
+
+He wants to finish his story about cheese first. Win him over!
+
+*A spoken battle: "Le roi des touristes vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Je peux avoir une carte de France ? (May I have a map of France?)
+- INSISTER: Je vais visiter la France ! (I am going to visit France!)
+- SE PRÉSENTER: Je suis détective. Aidez-moi ! (I am a detective. Help me!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The tourist office:** Une carte ? Avec plaisir ! D'abord, une belle cathédrale, près de Paris, à Chartres. *(avec plaisir = with pleasure)*
+
+*Tap the place on the map of France. She marks la cathédrale on the plan.*
+
+**The tourist office:** Puis la montagne ! Le mont Blanc, à l'est. Il est très haut ! *(haut = high)*
+
+*Tap the place on the map of France. She marks la montagne on the plan.*
+
+**The tourist office:** Au sud, le pont du Gard ! Les Romains, Madame !
+
+*Tap the place on the map of France. She marks le pont on the plan.*
+
+**The tourist office:** Et à l'ouest, une île… mais pas toujours une île ! *(mais = but; pas toujours = not always)*
+
+*Tap the place on the map of France. She marks l'île on the plan.*
+
+**The tourist office:** Alors ? C'est beau, la France ? *(alors = so; beau = beautiful)*
+
+What a lot to see! What do you tell him?
+
+**Viv:** Je vais visiter tout ça !
+
+- If she says "Je vais manger tout ça !": The tourist office says "Manger une montagne ?". Visiter: to visit.
+- If she says "Je vais acheter tout ça !": The tourist office says "La France ? C'est trop cher !". Visiter: to visit.
+
+**The tourist office:** Bravo ! Voilà votre carte. C'est gratuit !
+
+*A cathedral, a mountain, a bridge, an island. Next: the Romans.*
+
+### Notebook: Romans and rivers
+
+- **The Romans.** les Romains (the Romans); la pierre (the stone); construire (to build); vieux / vieille (old); solide (strong, solid); il y a deux mille ans (two thousand years ago)
+- **On the river.** le canoë (the canoe); la rive (the river bank)
+
+- *Tip: Le pont du Gard.* The Romans built it about 2,000 years ago. It is 49 metres high, the tallest bridge they ever made for water.
+- *Tip: A bridge for water.* It carried water to the city of Nîmes from a spring about 50 kilometres away. Water ran in it for five hundred years.
+
+*Les Romains, la pierre, le canoë. Next: the phone rings.*
+
+### Talk: The phone rings
+
+**The tourist office:** Un instant… Allô ? Oui, l'office de tourisme.
+
+The telephone rings. You can hear only his side.
+
+**The tourist office:** Quoi ? Des pierres ? Quelles pierres ? *(quelles = which)*
+
+**The tourist office:** Au pont du Gard ?! Oh non ! Il est si vieux ! *(si = so)*
+
+*For her notebook. Where is the trouble? Choices: at the Pont du Gard, in Chartres, in Paris. Answer: at the Pont du Gard.*
+
+**The tourist office:** Un homme prend les pierres ? Il fait des tas sur la rive ? *(fait des tas = makes piles)*
+
+*For her notebook. What is the man doing? Choices: moving stones on the river bank, building a house, swimming. Answer: moving stones on the river bank.*
+
+**The tourist office:** Un chapeau ? Bleu ? Merci. Au revoir !
+
+You have heard enough. What do you do?
+
+**Viv:** Je vais au pont du Gard !
+
+- If she says "Je vais au cinéma !": The tourist office says "Maintenant ? Et le pont ?". A blue hat! Go to the bridge.
+- If she says "Je vais à la montagne !": The tourist office says "Non, le pont est au sud !". A blue hat! Go to the bridge.
+
+**The tourist office:** Vite ! Les Romains ont construit ce pont il y a deux mille ans ! *(ont construit = built)*
+
+*For her notebook. How old is the bridge? Choices: 2,000 years, 200 years, 20 years. Answer: 2,000 years.*
+
+**The tourist office:** Il est vieux, mais il est solide. Bonne chance ! *(mais = but; bonne chance = good luck)*
+
+Monsieur Noir's green car drives south, all through the night.
+
+**Monsieur Noir:** On va dans le sud ! C'est loin !
+
+*Someone is moving stones at the Roman bridge! Go!*
+
+### Go!: Under the bridge
+
+In the morning sun stands the Pont du Gard. It is huge, and golden, and quite all right.
+
+The “stones” are only pebbles on the river bank. Someone has laid them out as giant letters. You can read them only from the water. So Viv hires a canoe.
+
+*Hold your finger where the canoe should go. Keep away from the rocks. At each bend, read the word on the bank.*
+
+**Viv:** « Mettez… » *(mettez = put on)*
+
+**Viv:** « …vos… » *(vos = your)*
+
+**Viv:** « …belles… » *(belles = beautiful)*
+
+**Viv:** « …chaussures. »
+
+- When it goes wrong: "Attention à la pierre !"
+- When it goes wrong: "Coin, coin !"
+
+**Viv:** « Mettez vos belles chaussures. » *(mettez = put on; belles = beautiful)*
+
+Put on your good shoes? With a hat?
+
+On the far bank a blue hat goes behind a tree. A scooter starts. He is gone again!
+
+But he has dropped something: a train timetable. One name is underlined in red.
+
+**Viv:** Chartres ! Je vais prendre le train ! *(le train = the train)*
+
+*“Mettez vos belles chaussures.” Next: the train to Chartres.*
+
+## 37. The train to Chartres
+
+Secret code: **CANOE**
+
+For once Viv knows where he is going. If she takes the fastest train, she can be there first!
+
+A railway station has its own words. Learn them quickly!
+
+### Notebook: The station
+
+- **At the station.** le train (the train); la voie (the track, the platform); le prochain train (the next train); direct (direct, with no stops); en retard (late)
+- **A ticket.** un aller simple (a one-way ticket); un aller-retour (a return ticket); Le train va partir. (The train is about to leave.)
+
+- *Tip: At the station.* A big board shows every train, its time and its voie. The voie often comes up only a few minutes before the train leaves.
+
+*La gare, la voie, direct, en retard. Next: the ticket window.*
+
+### Talk: Which train?
+
+The big station is full of people and bags. A voice calls out trains.
+
+**The announcer:** Le prochain train pour Chartres…
+
+**The ticket window:** Bonjour, Madame !
+
+Say hello and say where you want to go.
+
+**Viv:** Bonjour. Je voudrais aller à Chartres.
+
+- If she says "Bonjour. Je voudrais aller au lit.": The ticket window says "Au lit ? Vous êtes fatiguée ?" *(fatiguée = tired)*. You want to go to Chartres.
+- If she says "Bonsoir. Je suis le train.": The ticket window says "Vous êtes… un train ?". You want to go to Chartres.
+
+**The ticket window:** Il y a un train à huit heures. Mais il s'arrête partout. *(mais = but; il s'arrête partout = it stops everywhere)*
+
+*For her notebook. When does the first train leave? Choices: at 8, at 9, at 10. Answer: at 8.*
+
+Ask when it gets there.
+
+**Viv:** Il arrive à quelle heure ?
+
+- If she says "Il mange à quelle heure ?": The ticket window says "Le train ? Il ne mange pas !". Arriver: to arrive.
+- If she says "Il coûte à quelle heure ?": The ticket window says "Pardon ?". Ask when it arrives.
+
+**The ticket window:** Il arrive à onze heures.
+
+*For her notebook. When does it arrive? Choices: at 11, at 8, at 10. Answer: at 11.*
+
+**The ticket window:** Il y a un autre train. Mais il est en retard. *(un autre = another)*
+
+**The ticket window:** Et il y a un train direct, à neuf heures. Il arrive à dix heures.
+
+*For her notebook. When does the direct train arrive? Choices: at 10, at 9, at 11. Answer: at 10.*
+
+**The ticket window:** Alors, quel train ? *(alors = so)*
+
+Which one gets there first?
+
+**Viv:** Le train direct, s'il vous plaît.
+
+- If she says "Le train de huit heures, s'il vous plaît.": The ticket window says "Il arrive à onze heures !". It leaves first, but it is slow. Look when each one arrives.
+- If she says "Le train en retard, s'il vous plaît.": The ticket window says "En retard ? Vous êtes sûre ?". Nobody knows when that one will come!
+
+**The ticket window:** Un aller simple ou un aller-retour ?
+
+One way, or there and back?
+
+**Viv:** Un aller simple.
+
+- If she says "Un aller très simple.": The ticket window says "Simple, oui. Très simple, non !". A one-way ticket: un aller simple.
+- If she says "Un petit déjeuner.": The ticket window says "Le café est là-bas." *(là-bas = over there)*. One way, or there and back?
+
+**The ticket window:** Dix-huit euros, s'il vous plaît.
+
+*She pays 18 euros with coins and notes of 10, 5, 2, 1, 5, 20.*
+
+**The ticket window:** Voie trois. Vite ! Le train va partir !
+
+*The direct train gets there first. Next: a cathedral.*
+
+### Notebook: In the cathedral
+
+- **The cathedral.** le vitrail (the stained-glass window); la main (the hand); le labyrinthe (the labyrinth); le mot (the word)
+- **Keep watch.** surveiller (to keep watch); Faites attention ! (Be careful!)
+
+- *Tip: Chartres.* Chartres is a little over an hour by train from Paris. Its cathedral has 172 stained-glass windows, famous for their blue.
+- *Tip: The labyrinth.* On the floor is a labyrinth from the 13th century, one long path that winds to the middle. People have walked it in prayer for hundreds of years.
+
+*Le vitrail, la main, surveiller. Next: warn the guards.*
+
+### Talk: Warn the guards
+
+The train flies past fields. And there, far away over the flat land, stand two tall towers.
+
+Inside the cathedral it is cool and quiet. Blue light falls on the stone floor. Three guards stand by the door.
+
+**The oldest guard:** Un voleur ? Ici ? Il ne se passe rien ici. *(A thief? Here? Nothing ever happens here.)*
+
+He says that nothing ever happens in Chartres. Win him over!
+
+*A spoken battle: "Le vieux gardien vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Faites attention, s'il vous plaît ! (Please be careful!)
+- INSISTER: Il va venir ici aujourd'hui ! (He is going to come here today!)
+- SE PRÉSENTER: Je suis détective à Paris ! (I am a detective in Paris!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The oldest guard:** Bon. Il est comment, cet homme ? *(cet homme = this man)*
+
+Tell him what the man wears.
+
+**Viv** *(putting word tiles in order)*: Il porte un chapeau bleu et un manteau noir.
+
+**The oldest guard:** Je vais surveiller la porte. Elle est en bas, au milieu. *(au milieu = in the middle)*
+
+Put each guard in the right place.
+
+*Tap where this guard will stand. She marks la porte on the plan.*
+
+**Another guard:** Et moi, le grand vitrail bleu, à gauche ! *(moi = me)*
+
+*Tap where this guard will stand. She marks le vitrail on the plan.*
+
+**The oldest guard:** Voilà. Il ne se passe rien ici, Madame. *(il ne se passe rien = nothing happens)*
+
+Wait. Who is that behind him, by the statue?
+
+**Viv:** Regardez ! Derrière vous !
+
+- If she says "Regardez ! Le plafond !": The oldest guard says "Il est beau, oui." *(beau = beautiful)*. Not the ceiling! Behind him!
+- If she says "Regardez ! Il pleut !": The oldest guard says "Dans la cathédrale ?". Behind him, by the statue!
+
+**The oldest guard:** Quoi ? Où ? Un chapeau bleu !
+
+Then, over the guard's shoulder, she sees somebody put a paper in the hand of a statue.
+
+**Viv:** Le voilà ! *(le voilà = there he is)*
+
+He sees her too. He runs straight across the labyrinth, and things fall out of his pockets.
+
+*There he is! And he runs right across the labyrinth.*
+
+### Go!: The labyrinth
+
+People are walking the labyrinth in silence. Nobody crosses their path, and Viv will not do it either. She follows the long path, all the way round.
+
+**A walker:** Chut… Doucement. *(doucement = gently)*
+
+*Put your finger on the path, a little ahead, and walk. It is one long path to the middle. If somebody comes, tap Pardon and they step aside.*
+
+**Viv:** Une page de musique ?
+
+**Viv:** Une corde de guitare ! *(une corde = a string)*
+
+**Viv:** Un coquillage gris… *(un coquillage = a shell)*
+
+**Viv:** Me voilà au milieu. *(me voilà = here I am; au milieu = in the middle)*
+
+The way out is straight. The man is gone, but she has three clues.
+
+He has got away. But his paper is still in the statue's hand.
+
+> Pas un mot à la police !
+
+*“Not a word to the police!” Now that does sound like a thief.*
+
+There is sand in the fold of the paper. And a grey shell. So where is he going now?
+
+**Viv:** À la mer !
+
+*“Pas un mot à la police !” Next: Mont-Saint-Michel.*
+
+## 38. Mont-Saint-Michel
+
+Secret code: **LABYRINTHE**
+
+A grey shell and some sand. He must be going to the sea. But France has a great deal of sea!
+
+Viv needs words for the seaside. And she needs a very good idea.
+
+### Notebook: The seaside
+
+- **At the beach.** la plage (the beach); le sable (the sand); la vague (the wave); le coquillage (the shell)
+- **The tide.** la marée haute (high tide); la marée basse (low tide); La mer va monter. (The sea is going to rise.); pieds nus (barefoot)
+
+- *Tip: As fast as a horse.* People say the sea comes in here as fast as a galloping horse. It does not quite, but it is faster than you think.
+
+*La plage, le sable, la marée. Next: which sea?*
+
+### Talk: Which sea?
+
+Viv spreads out the map from the tourist office. Then she calls Monsieur Noir. Together they will work it out.
+
+*On the phone: she hears the voice but sees no words until she has tried twice.*
+
+Say hello.
+
+**Viv:** Allô ? Monsieur Noir ?
+
+- If she says "Au revoir, Monsieur Noir.": Monsieur Noir says "Déjà ?" *(déjà = already)*. On the phone, start with allô.
+- If she says "Bon appétit, Monsieur Noir.": Monsieur Noir says "Merci… C'est Madame ?". Start with allô.
+
+**Monsieur Noir:** Allô, Madame ! Alors, le sable ? Il est de quelle couleur ? *(alors = so; de quelle couleur = what colour)*
+
+*For her notebook. What does he ask about? Choices: the colour of the sand, the time of the train, the size of the shell. Answer: the colour of the sand.*
+
+Look at the shell and the sand.
+
+**Viv:** Le sable est gris.
+
+- If she says "Le sable est rouge.": Monsieur Noir says "Rouge ? Sur la lune ?" *(la lune = the moon)*. Look again. Like the shell: grey.
+- If she says "Le sable est gentil.": Monsieur Noir says "Gentil ? Pardon ?". What colour? Like the shell: grey.
+
+**Monsieur Noir:** Gris ? Alors, ce n'est pas le sud. Dans le sud, le sable est jaune. *(alors = then)*
+
+*For her notebook. Where is he not going? Choices: the south, the west, the north. Answer: the south.*
+
+**Monsieur Noir:** Hmm… À l'ouest, il y a une île. Mais pas toujours ! *(mais = but; pas toujours = not always)*
+
+*For her notebook. What is in the west? Choices: an island, but not always, a mountain, a very old bridge. Answer: an island, but not always.*
+
+Now you have it!
+
+**Viv:** C'est le Mont-Saint-Michel !
+
+- If she says "C'est la tour Eiffel !": Monsieur Noir says "Dans la mer ? Non !". An island, but not always. Where the tide goes out…
+- If she says "C'est le Ritz !": Monsieur Noir says "Le Ritz n'est pas une île !". An island, but not always. Where the tide goes out…
+
+**Monsieur Noir:** Bravo ! Prenez des bottes ! *(prenez = take)*
+
+*An island, but not always. Mont-Saint-Michel!*
+
+### Notebook: Crossing the bay
+
+- **Follow the guide.** le guide (the guide); suivre (to follow); Suivez-moi ! (Follow me!); le danger (the danger)
+- **Slowly.** les sables mouvants (quicksand); lentement (slowly); traverser (to cross)
+
+- *Tip: Mont-Saint-Michel.* It is a small island with an abbey on top. At high tide there is water all round it. At low tide there is sand.
+- *Tip: Never alone.* You cross the bay only with a guide. The guide knows the tides and the soft sand.
+
+*Suivre, lentement, les sables mouvants. Next: the guide.*
+
+### Talk: The guide
+
+There it is: a small mountain in the sea, with a church on top. A man with bare feet and a long stick stands in her way.
+
+**The bay guide:** Non. Trop de vent. Revenez dimanche. *(No. Too much wind. Come back on Sunday.)*
+
+The guide thinks that today is too windy. Win him over!
+
+*A spoken battle: "Le guide de la baie vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- SALUER: Bonjour, Monsieur ! (Hello, sir!)
+- DEMANDER: Je voudrais traverser, s'il vous plaît ! (I would like to cross, please!)
+- INSISTER: C'est important ! C'est pour une enquête ! (It is important! It is for a case!)
+- SE PRÉSENTER: Je suis détective. Je cherche un homme ! (I am a detective. I am looking for a man!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER. Saying hello first matters: before it, every phrase does half.*
+
+**The bay guide:** Bon. Mais il y a des règles. D'abord, vos chaussures ? *(vos = your)*
+
+What must you do first?
+
+**Viv:** Pieds nus !
+
+- If she says "Avec des bottes !": The bay guide says "Non ! L'eau va dans les bottes !". Look at the guide's feet.
+- If she says "Avec un vélo !": The bay guide says "Un vélo dans le sable ?". Look at the guide's feet.
+
+**The bay guide:** Dans la baie : oui ou non ? *(la baie = the bay)*
+
+Which rules are right? Sort them.
+
+**The bay guide:** Suivre le guide ?
+
+*Viv puts suivre under **oui**.*
+
+**The bay guide:** Aller toute seule ? *(toute seule = all alone)*
+
+*Viv puts seule under **non**.*
+
+**The bay guide:** Marcher sur le sable brillant ? *(marcher = to walk)*
+
+*Viv puts brillant under **non**.*
+
+**The bay guide:** Marcher lentement ? *(marcher = to walk)*
+
+*Viv puts lentement under **oui**.*
+
+**The bay guide:** Et la mer va monter à cinq heures. Quand je dis « on va », on va ! *(quand je dis = when I say)*
+
+*For her notebook. When will the sea rise? Choices: at 5, at 8, at 15. Answer: at 5.*
+
+Are you ready?
+
+**Viv:** Je suis prête !
+
+- If she says "Je suis perdue !": The bay guide says "Déjà ?" *(déjà = already)*. Say that you are ready: prête.
+- If she says "Je suis une vague !": The bay guide says "Ha, ha ! Non.". Say that you are ready: prête.
+
+**The bay guide:** Suivez-moi !
+
+*She knows the rules. Shoes off!*
+
+### Go!: Over the sand
+
+*Follow the guide's footprints from flag to flag. Hold your finger where you want to walk. Keep off the shiny sand!*
+
+**The bay guide:** Suivez-moi ! Tout droit.
+
+**The bay guide:** À gauche. Attention au sable brillant !
+
+**The bay guide:** À droite maintenant. Lentement !
+
+**The bay guide:** Encore à gauche. Oh ! Regardez le sable ! *(encore = again)*
+
+**The bay guide:** Des lettres ! Lisez, lisez ! *(lisez = read)*
+
+**The bay guide:** Plus vite ! La mer va monter !
+
+**The bay guide:** Tout droit !
+
+**The bay guide:** Voilà la rive !
+
+- When it goes wrong: "Attention ! Les sables mouvants !"
+- When it goes wrong: "Oh ! J'ai les pieds dans l'eau !" *(les pieds = my feet)*
+
+**The bay guide:** On est arrivés ! Bravo, Madame ! *(on est arrivés = we made it)*
+
+Behind them the water closes over the sand.
+
+The letters are as long as a street. Viv walks beside them and reads.
+
+**Viv:** « Samedi, à vingt heures. »
+
+Then a wave comes and takes the last word away.
+
+On the far shore a small blue dot goes up the beach. He is gone again. And today is Friday.
+
+**Viv:** Demain, c'est samedi !
+
+*“Samedi, à vingt heures.” And today is Friday. Next: the messages.*
+
+## 39. The messages laid out
+
+Secret code: **MAREE**
+
+Saturday afternoon at the Ritz. There is sand in Viv's shoes, and her suitcase is packed. No case, no room.
+
+**Viv:** Je suis fatiguée. Et déçue. *(fatiguée = tired; déçue = disappointed)*
+
+Monsieur Noir brings hot chocolate. Then he clears the table.
+
+**Monsieur Noir:** Encore une fois, Madame ! *(encore une fois = one more time)*
+
+### Notebook: Words and letters
+
+- **Letters.** la phrase (the sentence); l'alphabet (the alphabet); la première lettre (the first letter); la dernière lettre (the last letter); l'ordre (the order)
+- **A bad day.** fatigué / fatiguée (tired); déçu / déçue (disappointed)
+
+- *Tip: Champ or chant?.* Un champ is a field, un chant is a song. They sound just the same!
+
+*La phrase, la première lettre. Next: six messages.*
+
+### Talk: Six messages
+
+They write the six messages on six cards, in the order she found them.
+
+**Monsieur Noir:** Voilà les six messages. Quel jour, et à quelle heure ? *(quel = which)*
+
+> Cherchez-moi !  
+> Huit jours encore.  
+> Apportez un chapeau.  
+> Mettez vos belles chaussures.  
+> Pas un mot à la police !  
+> Samedi, à vingt heures.
+
+*For her notebook. When? Choices: Saturday at 8 in the evening, Friday at 8 in the morning, Sunday at noon. Answer: Saturday at 8 in the evening.*
+
+**Monsieur Noir:** Et qu'est-ce qu'il faut ? *(il faut = we need)*
+
+> Cherchez-moi !  
+> Huit jours encore.  
+> Apportez un chapeau.  
+> Mettez vos belles chaussures.  
+> Pas un mot à la police !  
+> Samedi, à vingt heures.
+
+*For her notebook. What do the messages ask for? Choices: a hat and good shoes, a cake and a bell, a bike and a map. Answer: a hat and good shoes.*
+
+**Monsieur Noir:** Regardez la première lettre… puis la deuxième phrase…
+
+Read the first letter of each message, from top to bottom.
+
+**Viv** *(putting word tiles in order)*: C H A M P S
+
+**Monsieur Noir:** C, H, A, M, P, S… Ça fait quel mot ? *(ça fait = that makes)*
+
+What does it spell?
+
+**Viv:** « Champs » !
+
+- If she says "« Chat » !": Monsieur Noir says "Il y a six lettres, Madame.". C-H-A-M-P-S. The p and the s are silent.
+- If she says "« Chaussures » !": Monsieur Noir says "Non, seulement six lettres.". C-H-A-M-P-S. The p and the s are silent.
+
+**Monsieur Noir:** Des champs ? Avec des vaches et de l'herbe ?
+
+France is full of fields! What do you say?
+
+**Viv:** Mais quel champ ?
+
+- If she says "Je n'aime pas les vaches.": Monsieur Noir says "Les vaches sont gentilles !". Ask which field.
+- If she says "C'est délicieux !": Monsieur Noir says "L'herbe ? Non.". Ask which field.
+
+**Monsieur Noir:** Il y a mille champs en France. Zut !
+
+*C, H, A, M, P, S. A field? Which field? Next: the radio.*
+
+### Notebook: The radio
+
+- **On the radio.** la radio (the radio); la chanson (the song); le chanteur / la chanteuse (the singer); chanter (to sing); écouter (to listen); plus fort (louder)
+- **Got it!.** l'avenue (the avenue); J'ai compris ! (I've got it!); On va trouver ! (We're going to find it!)
+
+- *Tip: A famous song.* “Les Champs-Élysées” is a song from 1969, sung by Joe Dassin, an American who loved Paris. Nearly everyone in France knows it.
+- *Tip: Why Élysées?.* The avenue is named after a place in old Greek stories, the Elysian Fields, where heroes went to rest.
+
+*La chanson, écouter, plus fort. Next: Georges turns it on.*
+
+### Talk: The song
+
+Georges Raton comes in with a small red radio. He cannot bear to see Viv sad.
+
+**Georges Raton:** De la musique !
+
+**Monsieur Noir:** C'est fini, Madame. On n'a pas trouvé. *(It is over, Madame. We did not find it.)*
+
+Even Monsieur Noir says that it is time to give up. Win him over!
+
+*A spoken battle: "Monsieur Noir vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- DEMANDER: Encore un peu, s'il vous plaît ! (A little longer, please!)
+- INSISTER: On va trouver ! (We're going to find it!)
+- SE PRÉSENTER: Je suis une bonne détective ! (I am a good detective!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER.*
+
+**Monsieur Noir:** Bon. Vous avez raison. On va trouver ! *(vous avez raison = you are right)*
+
+**Georges Raton:** Voilà la radio. Vous aimez la chanson ?
+
+The radio is only a whisper. Tell him.
+
+**Viv:** Plus fort, s'il vous plaît !
+
+- If she says "Moins fort, s'il vous plaît !": Georges Raton says "Moins fort ? Mais on n'entend rien !" *(on n'entend rien = we can't hear anything)*. You want it louder.
+- If she says "Plus vite, s'il vous plaît !": Georges Raton says "La radio ne court pas !" *(ne court pas = does not run)*. You want it louder: plus fort.
+
+**The radio host:** Crrr… samedi soir… crrr… une vieille chanson de 1969… crrr…
+
+*For her notebook. What is the host talking about? Choices: an old song, a new car, the weather. Answer: an old song.*
+
+**The radio host:** Et maintenant… « Les Champs-Élysées » !
+
+*For her notebook. What is the song called? Choices: Les Champs-Élysées, Les chats gris, Le champ de fleurs. Answer: Les Champs-Élysées.*
+
+**Georges Raton:** Madame ? Ça va ? *(ça va = are you all right)*
+
+She jumps up. What does she shout?
+
+**Viv:** J'ai compris ! C'est l'avenue !
+
+- If she says "J'ai faim ! C'est le dîner !": Georges Raton says "Déjà ?" *(déjà = already)*. Champs… Champs-Élysées… An avenue!
+- If she says "J'ai peur ! C'est un fantôme !": Georges Raton says "Un fantôme ? Où ?!" *(un fantôme = a ghost)*. Champs… Champs-Élysées… An avenue!
+
+**Georges Raton:** L'avenue ? Dites-nous tout ! *(dites-nous tout = tell us everything)*
+
+Tell them how it all fits.
+
+*Viv puts the steps in order:*
+
+1. Où ?: Sur les Champs-Élysées !
+2. Quand ?: Ce soir, à vingt heures !
+3. Avec quoi ?: Un chapeau et des chaussures !
+
+**Georges Raton:** Ce soir ?! Vite, vite, vite !
+
+*J'ai compris ! Not a field. An avenue!*
+
+### Go!: Go, go, go!
+
+It is half past seven. Paul's taxi is stuck. Nothing moves.
+
+**Paul:** Prenez le métro ! Vite ! *(prenez = take)*
+
+Down the stairs! Line 8 to Concorde, then line 1.
+
+*You know this one! Tap the reader, read the direction signs, and count the stops.*
+
+- Line 8, direction Balard: from Opéra to Concorde, 2 stops.
+- Line 1, direction La Défense: from Concorde to Champs-Élysées – Clemenceau, 1 stops.
+
+**Viv:** Oh non ! Ce n'est pas la bonne direction. *(la bonne direction = the right direction)*
+
+**Viv:** Pas encore ! Ce n'est pas la bonne station. *(pas encore = not yet)*
+
+**Viv:** Oh non, trop loin ! Je change de quai. *(trop loin = too far)*
+
+**The announcer:** Correspondance : ligne 1.
+
+**Viv:** Voilà la sortie !
+
+Up the steps and into the evening.
+
+The metro train stops, and everybody must get out: too many people at the next station! By the steps stand bikes to hire. Helmet on!
+
+*Keep to the green lane, stop at red, and ring for people. You know the rules!*
+
+**A man in a hat:** Vous avez votre chapeau ? *(votre = your)*
+
+**Viv:** Dring !
+
+**A voice in the street:** La piste cyclable est à gauche !
+
+**Viv:** À gauche !
+
+**A voice in the street:** Le feu est rouge !
+
+**Viv:** Je freine !
+
+**A woman in a pink hat:** J'ai mes belles chaussures ! *(mes = my)*
+
+**Viv:** Dring !
+
+**A voice in the street:** Tournez à droite : l'avenue des Champs-Élysées !
+
+**Viv:** À droite !
+
+- When it goes wrong: "Non, pas ça !"
+
+**Viv:** Voilà l'avenue !
+
+So many people! And all of them in hats.
+
+The avenue is full of people. From here on, she must walk.
+
+*Go up the avenue. Look for something very big.*
+
+1. Go up the avenue.
+
+   **Viv:** Tout le monde porte un chapeau !
+
+2. Traversez l'avenue !
+
+   **Viv:** Il est vingt heures. Chut !
+
+Off the path:
+
+- Viv: "Qu'est-ce que c'est ? C'est très grand !"
+- A woman in a pink hat: "J'ai lu un message !" *(j'ai lu = I read)*
+- A man in a hat: "Vous aimez ma cravate ?" *(ma cravate = my tie)*
+- A woman in a pink hat: "Vingt heures ! C'est l'heure !" *(c'est l'heure = it's time)*
+
+In the middle of the avenue something very large is hidden under a sheet. Beside it stands a man in a blue hat and a black coat.
+
+**Viv:** Le voilà ! *(le voilà = there he is)*
+
+*There he is, beside something under a sheet. Next: the trap.*
+
+## 40. The trap
+
+Secret code: **ALPHABET**
+
+He is here. And this time he will not get away. Viv calls all her friends.
+
+**Viv:** J'ai besoin de vous !
+
+And she calls the fish seller at the market. She needs to borrow the big net once more.
+
+### Notebook: A plan
+
+- **The plan.** le plan (the plan); se cacher (to hide); attendre (to wait for); en face de (across from, opposite)
+- **Ready?.** prêt / prête (ready); je vais, tu vas (I'm going to, you're going to)
+
+- *Tip: The avenue.* The Champs-Élysées runs from the Place de la Concorde up to the Arc de Triomphe. People go there for the big moments: 14 July, the end of the Tour de France, and New Year's Eve.
+- *Tip: Tu or vous?.* Say vous to grown-ups you do not know, and to more than one person. Say tu to friends, family, children and animals.
+
+*Le plan, se cacher, en face de. Next: everyone in place.*
+
+### Talk: Everyone in place
+
+Behind a tree Monsieur Noir unrolls a map of the avenue. One by one, her friends come running.
+
+**The plan:** Tout le monde est là, Madame !
+
+Monsieur Noir holds the map. Begin.
+
+**Viv:** Voilà le plan. Vous êtes prêts ?
+
+- If she says "Voilà le brie. Vous avez faim ?": The plan says "Oui ! Mais… après, Madame.". First the plan!
+- If she says "Voilà la pluie. Vous êtes tristes ?": The plan says "Il ne pleut pas !". Show them the plan.
+
+**Paul:** Moi, je vais attendre au coin de la rue, avec mon taxi. *(moi = me; mon = my)*
+
+Each friend says where to wait. Tap the place.
+
+*Tap where this friend will wait. She marks au coin on the plan.*
+
+**The inspector:** Je vais attendre à côté du métro.
+
+*Tap where this friend will wait. She marks le métro on the plan.*
+
+**Madame Martin:** Et moi, devant le café, avec mes amis ! *(mes amis = my friends)*
+
+*Tap where this friend will wait. She marks le café on the plan.*
+
+**Georges Raton:** Les souris vont se cacher dans l'égout !
+
+*Tap where this friend will wait. She marks l'égout on the plan.*
+
+**The plan:** Et moi, Madame ? Où est-ce que je vais ?
+
+And Monsieur Noir? Tell him.
+
+**Viv:** Vous allez surveiller le magasin.
+
+- If she says "Vous allez manger le magasin.": The plan says "Le magasin ? Tout entier ?" *(tout entier = all of it)*. He should keep watch: surveiller.
+- If she says "Vous allez dormir.": The plan says "Dormir ? Maintenant ?". He should keep watch: surveiller.
+
+**The plan:** Très bien ! Tout le monde est prêt.
+
+*Paul, the inspector, Madame Martin, the mice. All ready!*
+
+### Notebook: A concert
+
+- **Music.** le concert (the concert); la guitare (the guitar); le micro (the microphone); le public (the audience)
+- **Too shy.** timide (shy); inviter (to invite); la surprise (the surprise); Il va chanter ! (He's going to sing!)
+
+- *Tip: La Fête de la musique.* Every 21 June people play music in the streets all over France, for free. It began in 1982.
+
+*La guitare, le micro, timide. Next: the crowd.*
+
+### Talk: The crowd
+
+People keep arriving, hundreds of them, all in hats and very good shoes. Why have they come?
+
+**A woman in a pink hat:** La la la…
+
+Say good evening, and ask why she has come.
+
+**Viv:** Bonsoir ! Pourquoi êtes-vous ici ?
+
+- If she says "Bonjour ! Pourquoi êtes-vous ici ?": A woman in a pink hat says "Bonjour ? Il est vingt heures !". It is evening: bonsoir.
+- If she says "Bonsoir ! Vous êtes le voleur ?": A woman in a pink hat says "Moi ? Non !". Ask her why she has come.
+
+**A woman in a pink hat:** J'ai lu un message, dans un livre de la bibliothèque ! *(j'ai lu = I read)*
+
+*For her notebook. Why did she come? Choices: she read a message, she lost her hat, she lives here. Answer: she read a message.*
+
+**A woman in a pink hat:** Et regardez : ils ont tous un message ! *(ils ont tous = they all have)*
+
+Ask what is going to happen.
+
+**Viv:** Qu'est-ce qu'il va faire ?
+
+- If she says "Qu'est-ce qu'il a mangé ?": A woman in a pink hat says "Mangé ? Je ne sais pas !" *(je ne sais pas = I don't know)*. Ask what he is going to do.
+- If she says "Qu'est-ce que c'est, un chapeau ?": A woman in a pink hat says "Mais… vous avez un chapeau !". Ask what he is going to do.
+
+**A woman in a pink hat:** C'est une surprise ! Il y a une guitare et un micro !
+
+**A woman in a pink hat:** Un voleur ? Avec une guitare ?
+
+A guitar and a microphone. Is he a thief?
+
+**Viv:** Ce n'est pas un voleur !
+
+- If she says "C'est un poisson !": A woman in a pink hat says "Un poisson avec une guitare ?". Think: messages, a guitar, a microphone…
+- If she says "C'est la police !": A woman in a pink hat says "La police ? Avec un micro ?". Think: messages, a guitar, a microphone…
+
+**A woman in a pink hat:** Non ! Mais il est très timide. Regardez !
+
+*“J'ai lu un message !” This does not sound like a crime.*
+
+### Go!: The big net
+
+Then the man in the blue hat looks up and sees her. He runs!
+
+**Viv:** Arrêtez-vous ! *(arrêtez-vous = stop)*
+
+Now for the plan. Her friends must close the way, so that he can only run back to the avenue.
+
+*The man in the blue hat runs round and round the block. Tap a yellow street and send your friends there. Then he has only one way to go: back to the avenue.*
+
+**Madame Martin:** On est là ! *(on est là = here we are)*
+
+**Paul:** Par ici, les amis ! *(par ici = this way)*
+
+**Jo Dessin:** Oh non ! Une souris !
+
+**Jo Dessin:** Zut ! Il y a des gens partout ! *(partout = everywhere)*
+
+He has nowhere to go but back into the crowd.
+
+He runs into the crowd. And half the crowd is wearing blue hats! Viv takes the big net. Which one is he? The one in the black coat.
+
+*Many people wear blue hats tonight. Find the one with the black coat, and walk up to him with the net.*
+
+1. Catch the man with the blue hat and the black coat!
+
+   Got him!
+
+Off the path:
+
+- Monsieur Noir: "Ce n'est pas moi ! J'ai un manteau rouge." *(moi = me)*
+- Paul: "Moi ? Mon manteau est vert !" *(mon = my)*
+- A woman in a pink hat: "Il est parti par là !"
+- A woman in a pink hat: "Le chapeau bleu ! Le manteau noir !"
+- On a bump, monsieur noir: "Pardon, Madame !"
+- On a bump, paul: "Pardon !"
+
+The big net comes down.
+
+**Jo Dessin:** Aïe ! Pardon ! Pardon ! *(aïe = ouch)*
+
+He takes off his hat. He is young, and he is as red as a tomato.
+
+*(A picture of the people to look at closely.)*
+
+Ask him who he is.
+
+**Viv:** Bonsoir. Qui êtes-vous ?
+
+- If she says "Bonsoir. Où êtes-vous ?": Jo Dessin says "Euh… Dans un filet.". He is in your net! Ask who he is.
+- If she says "Bonsoir. Combien êtes-vous ?": Jo Dessin says "Un… seulement un.". Ask who he is.
+
+**Jo Dessin:** Je m'appelle Jo Dessin. Je suis chanteur.
+
+**Jo Dessin:** Je voulais inviter tout Paris à un concert gratuit. Mais je suis trop timide ! *(je voulais = I wanted)*
+
+*For her notebook. What did he want? Choices: to invite everyone to a free concert, to steal the statue, to buy a hat. Answer: to invite everyone to a free concert.*
+
+**Jo Dessin:** Chanter ? Maintenant ? Oh non… J'ai peur ! *(Sing? Now? Oh no… I am scared!)*
+
+He is too shy to sing. Give him courage!
+
+*A spoken battle: "Jo Dessin vous défie !" Viv wins the speaker over by saying phrases aloud. How well she says them, and whether they suit the speaker's mood, sets how much doubt each one takes away. She cannot lose.*
+
+- DEMANDER: Chantez, s'il vous plaît ! (Sing, please!)
+- INSISTER: Le public vous attend ! (The audience is waiting for you!)
+- SE PRÉSENTER: Je suis votre amie, Jo ! (I am your friend, Jo!)
+
+*Moods: in a hurry (pressé), INSISTER works best; kind (gentil), DEMANDER; suspicious (méfiant), SE PRÉSENTER.*
+
+**Jo Dessin:** Bon… Je vais chanter ! *(All right… I'm going to sing!)*
+
+**Jo Dessin:** Oui. Pour vous, Madame.
+
+Say it to the crowd!
+
+**Viv:** Il va chanter !
+
+- If she says "Il va dormir !": Jo Dessin says "Dormir ? Non, non !". Tell them the good news!
+- If she says "Il a chanté hier !": Jo Dessin says "Hier ? Non, ce soir !". Not yesterday. About to happen: il va…
+
+**Jo Dessin:** Merci, Madame. Où est ma guitare ? *(ma = my)*
+
+The sheet comes off. It is a stage! Jo takes his guitar, shuts his eyes, and sings. By the second song everyone is dancing.
+
+**The crowd:** Bravo ! Encore ! Encore ! *(encore = again)*
+
+Paul dances with Madame Martin. The baker dances with the cat. King Loir dances with himself.
+
+**King Loir XVI:** Vive la musique !
+
+Later that night, the Ritz is full of people who came for the concert. The manager is so happy that he can hardly speak.
+
+**The manager of the Ritz:** Madame ! Voulez-vous être la détective de l'hôtel ? *(voulez-vous être = would you like to be)*
+
+A room, breakfast every day, and all the cases she can solve.
+
+**Viv:** Oui ! Avec plaisir ! *(avec plaisir = with pleasure)*
+
+Case five is closed. Good night, Paris. Good night, detective.
+
+**Monsieur Noir:** Bonne nuit, Madame. *(bonne nuit = good night)*
+
+*Case closed! And the Ritz has a detective of its own.*
 

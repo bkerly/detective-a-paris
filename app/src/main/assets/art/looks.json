@@ -338,5 +338,93 @@
   "celeste": {
     "base": "npcf",
     "swaps": {"r": "22223b", "c": "7a1f2b", "C": "5c141e", "y": "f2b233"}
+  },
+  "santa_man": {
+    "base": "npc",
+    "swaps": {"r": "d9534f", "c": "d9534f", "C": "a83a37", "y": "ffffff", "t": "a83a37"}
+  },
+  "gardener": {
+    "base": "npc",
+    "swaps": {"r": "8a5a2b", "c": "3a9e6a", "C": "27774c", "y": "f2b233", "t": "5b3a1e"}
+  },
+  "attendant": {
+    "base": "npcf",
+    "swaps": {"r": "8a8a8a", "c": "3f6db5", "C": "2f548f", "y": "ffffff"}
+  },
+  "postwoman": {
+    "base": "npcf",
+    "swaps": {"r": "7a3e1d", "c": "1d2b53", "C": "141b33", "y": "f7c531"}
+  },
+  "post_clerk": {
+    "base": "npc",
+    "swaps": {"r": "b5484d", "c": "f7c531", "C": "d9a41f", "y": "1d2b53", "t": "1d2b53"}
+  },
+  "boy": {
+    "base": "npc",
+    "swaps": {"r": "e8c55a", "c": "3f6db5", "C": "2f548f", "y": "d9534f", "t": "22223b"}
+  },
+  "baker": {
+    "base": "npccap",
+    "swaps": {"h": "ffffff", "H": "d8dbe6", "r": "33302e", "c": "ffffff", "C": "d8dbe6", "y": "d9534f", "t": "7c89a8"}
+  },
+  "santon_seller": {
+    "base": "npcf",
+    "swaps": {"r": "5b3a1e", "c": "d9534f", "C": "a83a37", "y": "f2b233"}
+  },
+  "lantern_seller": {
+    "base": "npc",
+    "swaps": {"r": "33302e", "c": "7c3f8c", "C": "5c2d69", "y": "f2b233", "t": "22223b"}
+  },
+  "chestnut_seller": {
+    "base": "npccap",
+    "swaps": {"h": "6b4a2f", "H": "4a3728", "r": "8a8a8a", "c": "a9854e", "C": "8d6a45", "y": "d9534f", "t": "4a3728"}
+  },
+  "stationer": {
+    "base": "npcf",
+    "swaps": {"r": "22223b", "c": "27774c", "C": "1c5a39", "y": "f2b233"}
+  },
+  "noisette": {
+    "base": "mousestand",
+    "swaps": {"c": "7c89a8", "C": "5d6670", "y": "ffffff"}
+  },
+  "blue_hat": {
+    "base": "npccap",
+    "swaps": {"h": "5f8fd6", "H": "3f6db5", "r": "33302e", "c": "22223b", "C": "14142b", "y": "22223b", "t": "22223b"}
+  },
+  "blue_hat2": {
+    "base": "npccap",
+    "swaps": {"h": "5f8fd6", "H": "3f6db5", "r": "e8c55a", "c": "d9534f", "C": "a83a37", "y": "ffffff", "t": "3b4a7a"}
+  },
+  "blue_hat3": {
+    "base": "npccap",
+    "swaps": {"h": "5f8fd6", "H": "3f6db5", "r": "8a5a2b", "c": "3a9e6a", "C": "27774c", "y": "ffffff", "t": "4a3728"}
+  },
+  "jo": {
+    "base": "npc",
+    "swaps": {"r": "33302e", "c": "22223b", "C": "14142b", "y": "3f6db5", "t": "22223b"}
+  },
+  "waitress": {
+    "base": "npcf",
+    "swaps": {"r": "b5484d", "c": "22223b", "C": "14142b", "y": "ffffff"}
+  },
+  "news_f": {
+    "base": "npcf",
+    "swaps": {"r": "e8c55a", "c": "7c3f8c", "C": "5c2d69", "y": "ffffff"}
+  },
+  "bike_seller": {
+    "base": "npc",
+    "swaps": {"r": "5b3a1e", "c": "f08a3c", "C": "c96a2a", "y": "ffffff", "t": "3b4a7a"}
+  },
+  "bay_guide": {
+    "base": "npccap",
+    "swaps": {"h": "d9534f", "H": "a83a37", "r": "8a8a8a", "c": "f2b233", "C": "c98a14", "y": "ffffff", "t": "d9a77a"}
+  },
+  "florence": {
+    "base": "npcf",
+    "swaps": {"r": "7a3e1d", "c": "f2b233", "C": "c98a14", "y": "d9534f"}
+  },
+  "fan_f": {
+    "base": "npcf",
+    "swaps": {"r": "33302e", "c": "f59bbb", "C": "d9738f", "y": "ffffff"}
   }
 }

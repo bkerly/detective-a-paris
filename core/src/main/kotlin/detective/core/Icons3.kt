@@ -62,13 +62,14 @@ object Icons3 {
         val out = ArrayList<String>(NAMES.sorted())
         out.addAll(listOf("dress:d9534f:long", "dress:3f6db5:short", "dress:bw:long", "shoes:22223b", "shoes:d9534f",
             "bubble:scared", "bubble:curious", "bubble:angry", "bubble:smile", "bubble:gift", "bubble:stars", "bubble:oldbook"))
+        out.addAll(Icons4.samples())
         return out
     }
 
     fun knows(name: String): Boolean {
         if (NAMES.contains(name)) return true
         for (pf in PREFIXES) if (name.startsWith(pf) && name.length > pf.length) return true
-        return false
+        return Icons4.knows(name)
     }
 
     private fun color(hex: String): Int = try { Art.parseColor(hex) } catch (e: Exception) { C.GREY }
@@ -327,7 +328,7 @@ object Icons3 {
                 }
                 "shoes" -> shoes(k, color(arg))
                 "bubble" -> bubble(k, arg)
-                else -> return false
+                else -> return Icons4.draw(k, name)
             }
             return true
         }
@@ -540,7 +541,7 @@ object Icons3 {
             "golden_keys" -> { for (s2 in listOf(-1f, 1f)) { val x0 = 0.5f - s2 * 0.30f; val x1 = 0.5f + s2 * 0.30f; k.line(x0, 0.20f, x1, 0.80f, 0.07f, GOLD); k.ring(x0 - 0.10f, 0.10f, 0.20f, 0.20f, 0.10f, 0.05f, GOLD); k.rect(x1 - 0.08f, 0.76f, 0.16f, 0.06f, GOLD_D) } }
             "full_skirt" -> dress(k, 0xFF22223B.toInt(), true, true)
             "trouser_suit" -> suit(k, 0xFF22223B.toInt())
-            else -> return false
+            else -> return Icons4.draw(k, name)
         }
         return true
     }

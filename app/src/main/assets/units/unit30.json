@@ -1,0 +1,518 @@
+{
+  "id": "unit30",
+  "number": 30,
+  "title": "The cake and the roofs",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "ENCRE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "baker": "tom_low",
+    "cat": "tom_low",
+    "noisette": "siwis_high",
+    "loir": "tom_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Cake and trap",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La bûche, la clochette, le piège. Next: the baker."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "A plan",
+      "icon": "trap",
+      "steps": [{"story": "toBaker"}, {"talk": "baker"}],
+      "done": "Someone is making a Christmas! The trap is ready."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "On the roof",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Le toit, la cheminée, l'échelle. Next: a cat who saw it all."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The black cat",
+      "icon": "cat",
+      "steps": [{"story": "toCat"}, {"talk": "cat"}],
+      "done": "Two chimneys, a ladder, then the light."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Over the roofs",
+      "icon": "roof",
+      "steps": [{"story": "toJump"}, {"game": "roofs"}, {"story": "outro"}],
+      "done": "It is King Loir XVI, with twenty small mice! Next: Christmas Eve."
+    }
+  ],
+  "case": [
+    "A star, letters, a lantern, a santon, a cake: someone is making a Christmas.",
+    "{name} set a trap with a second cake and a small bell, and followed the bell over the roofs.",
+    "The thief is King Loir XVI. He lives in an attic with twenty small mice."
+  ],
+  "words": [
+    {"id": "gateau", "fr": "le gâteau", "en": "the cake", "icon": "cake", "note": ""},
+    {
+      "id": "buche",
+      "fr": "la bûche de Noël",
+      "en": "the Christmas log cake",
+      "icon": "log_cake",
+      "note": "Une bûche is a log."
+    },
+    {"id": "du_chocolat", "fr": "le chocolat", "en": "chocolate", "icon": "chocolate", "note": ""},
+    {"id": "creme", "fr": "la crème", "en": "cream", "icon": "cream", "note": ""},
+    {"id": "clochette", "fr": "la clochette", "en": "the small bell", "icon": "small_bell", "note": ""},
+    {"id": "piege", "fr": "le piège", "en": "the trap", "icon": "trap", "note": ""},
+    {
+      "id": "il_a_pris",
+      "fr": "Il a pris…",
+      "en": "He took…",
+      "icon": "he_took",
+      "note": "J'ai pris: I took. Il a pris: he took.",
+      "say": "Il a pris"
+    },
+    {"id": "toit", "fr": "le toit", "en": "the roof", "icon": "roof", "note": ""},
+    {"id": "cheminee", "fr": "la cheminée", "en": "the chimney", "icon": "chimney", "note": ""},
+    {"id": "fenetre", "fr": "la fenêtre", "en": "the window", "icon": "window_pane", "note": ""},
+    {"id": "echelle", "fr": "l'échelle", "en": "the ladder", "icon": "ladder", "note": ""},
+    {
+      "id": "jentends",
+      "fr": "J'entends…",
+      "en": "I hear…",
+      "icon": "hear",
+      "note": "Now. J'ai entendu is for before.",
+      "say": "J'entends"
+    },
+    {
+      "id": "parti",
+      "fr": "Il est parti par là.",
+      "en": "He went that way.",
+      "icon": "went_there",
+      "note": "Learn it whole."
+    }
+  ],
+  "bonus": [
+    {"id": "lune", "fr": "la lune", "en": "the moon", "icon": "moon", "note": ""},
+    {"id": "grenier", "fr": "le grenier", "en": "the attic", "icon": "roof", "note": "The room right under the roof."}
+  ],
+  "tips": [
+    {
+      "id": "buche",
+      "title": "La bûche de Noël",
+      "text": "This rolled cake is made to look like a log. It recalls the winter fires people lit long ago, around the shortest day of the year."
+    },
+    {
+      "id": "zinc",
+      "title": "The roofs of Paris",
+      "text": "Most Paris roofs are grey zinc. Under them are tiny attic rooms, and on top stand rows of small clay chimney pots."
+    },
+    {
+      "id": "passe",
+      "title": "Before now",
+      "text": "You have seen it many times: J'ai vu, J'ai pris, Il a pris. French uses a small word, ai or a, and then the action. That tells what happened before now."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "The cake",
+        "words": ["gateau", "buche", "du_chocolat", "creme"],
+        "tip": "buche",
+        "bringBack": ["delicieux"],
+        "builds": [
+          {
+            "en": "The log cake is delicious.",
+            "tiles": ["La bûche", "est", "délicieuse."],
+            "extra": ["sont", "Le toit"],
+            "say": "La bûche est délicieuse."
+          }
+        ],
+        "quiz": {"en": "La bûche looks like…", "options": ["a log", "a star", "a mouse"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "The trap",
+        "words": ["clochette", "piege", "il_a_pris"],
+        "tip": "passe",
+        "bringBack": ["jai_pris", "dabord", "puis", "apres"],
+        "builds": [
+          {
+            "en": "He took my cake!",
+            "tiles": ["Il a pris", "mon gâteau !"],
+            "extra": ["J'ai pris", "ma clochette !"],
+            "say": "Il a pris mon gâteau !"
+          },
+          {
+            "en": "First the cake, then the bell.",
+            "tiles": ["D'abord le gâteau,", "puis la clochette."],
+            "extra": ["Après le piège,", "je vais"],
+            "say": "D'abord le gâteau, puis la clochette."
+          }
+        ],
+        "quiz": {"en": "Il a pris means…", "options": ["he took", "I took", "he lost"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "On the roof",
+        "words": ["toit", "cheminee", "fenetre", "echelle"],
+        "tip": "zinc",
+        "bringBack": ["chat", "pres", "loin"],
+        "builds": [
+          {
+            "en": "The cat is near the chimney.",
+            "tiles": ["Le chat", "est près de", "la cheminée."],
+            "extra": ["est sous", "l'échelle."],
+            "say": "Le chat est près de la cheminée."
+          }
+        ],
+        "quiz": {"en": "What do you climb?", "options": ["l'échelle", "la fenêtre", "la crème"], "answer": 0, "speak": true}
+      },
+      {
+        "title": "That way!",
+        "words": ["jentends", "parti"],
+        "bringBack": ["jai_entendu", "nuit", "chut"],
+        "builds": [
+          {
+            "en": "I hear a bell.",
+            "tiles": ["J'entends", "une clochette."],
+            "extra": ["J'ai vu", "un toit."],
+            "say": "J'entends une clochette."
+          },
+          {
+            "en": "He went that way.",
+            "tiles": ["Il est parti", "par là."],
+            "extra": ["par ici.", "J'entends"],
+            "say": "Il est parti par là."
+          }
+        ],
+        "quiz": {
+          "en": "Now, at this moment, you hear a bell. You say…",
+          "options": ["J'entends une clochette.", "J'ai entendu une clochette."],
+          "answer": 0,
+          "speak": true
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "bakery": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", "...CCCCCC...", "............", "............", "............"],
+      "signs": [{"x": 3.6, "y": 0.35, "text": "BOULANGERIE", "dir": ""}],
+      "sprites": [{"look": "baker", "x": 5.4, "y": 1.5, "scale": 1.2}, {"look": "hero", "x": 5.4, "y": 3.4, "scale": 1.2}],
+      "icons": [
+        {"name": "croissant", "x": 3.4, "y": 1.8, "size": 18},
+        {"name": "log_cake", "x": 7.6, "y": 1.7, "size": 24},
+        {"name": "chocolate", "x": 1.0, "y": 0.9, "size": 22},
+        {"name": "cake", "x": 9.6, "y": 0.9, "size": 24}
+      ]
+    },
+    "roof": {
+      "tileset": "roofs",
+      "rows": ["            ", "            ", "............", "............", "............", "............"],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 3.0, "y": 1.5, "scale": 1.2}, {"look": "cat", "x": 8.6, "y": 2.4, "scale": 1.4}],
+      "icons": [{"name": "moon", "x": 9.6, "y": 0.1, "size": 30}, {"name": "chimney", "x": 5.4, "y": 0.6, "size": 40}]
+    },
+    "walk": {
+      "tileset": "roofs",
+      "rows": ["            ", "            ", "............", "............", "............", "............"],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 1.4, "y": 2.6, "scale": 1.2}],
+      "icons": [
+        {"name": "log_cake", "x": 8.6, "y": 1.2, "size": 30},
+        {"name": "small_bell", "x": 10.1, "y": 1.0, "size": 14},
+        {"name": "moon", "x": 0.6, "y": 0.1, "size": 28}
+      ]
+    },
+    "attic": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "............", "............", "............"],
+      "sprites": [
+        {"look": "king", "x": 5.6, "y": 2.3, "scale": 1.3},
+        {"look": "mouse_grey", "x": 2.2, "y": 3.0, "scale": 0.8},
+        {"look": "mouse_red", "x": 3.2, "y": 4.0, "scale": 0.8},
+        {"look": "mouse_blue", "x": 4.6, "y": 4.4, "scale": 0.8},
+        {"look": "mouse_green", "x": 6.6, "y": 4.4, "scale": 0.8},
+        {"look": "mouse_red", "x": 8.0, "y": 4.0, "scale": 0.8},
+        {"look": "mouse_grey", "x": 9.0, "y": 3.0, "scale": 0.8},
+        {"look": "mouse_blue", "x": 1.0, "y": 4.2, "scale": 0.8},
+        {"look": "mouse_green", "x": 10.2, "y": 4.2, "scale": 0.8}
+      ],
+      "icons": [
+        {"name": "fir_star", "x": 0.4, "y": 0.4, "size": 34},
+        {"name": "lantern", "x": 9.8, "y": 0.8, "size": 28},
+        {"name": "santon", "x": 8.6, "y": 1.0, "size": 22},
+        {"name": "log_cake", "x": 2.4, "y": 1.4, "size": 26}
+      ]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "bakery",
+        "text": "{name} pushes open the door of the bakery. The baker stands in front of an empty plate.",
+        "line": {"who": "baker", "fr": "Ma bûche ! Ma plus belle bûche !", "gloss": ["ma plus belle = my most beautiful"]}
+      },
+      {"scene": "icon:gold_crown", "text": "On the plate sits something very small: a tiny gold crown."}
+    ],
+    "toBaker": [
+      {
+        "scene": "bakery",
+        "text": "The baker sits down on a sack of flour. {name} takes out her notebook. It is time to put the clues together."
+      }
+    ],
+    "toCat": [
+      {
+        "scene": "bakery",
+        "text": "Night. The second cake is in the window, with a small bell tied to it. {name} hides and waits."
+      },
+      {"scene": "icon:small_bell", "text": "Ding, ding!", "line": {"who": "hero", "fr": "J'entends la clochette !"}},
+      {
+        "scene": "walk",
+        "text": "The cake is walking away over the roofs! {name} runs up the stairs and climbs out. On the first roof sits a very large black cat."
+      }
+    ],
+    "toJump": [
+      {
+        "scene": "walk",
+        "text": "{name} listens. The bell rings somewhere in the dark. When it is loud, she is on the right way. When it is soft, she is not."
+      }
+    ],
+    "outro": [
+      {"scene": "icon:window_pane", "text": "A small window is full of warm light. {name} looks in."},
+      {
+        "scene": "attic",
+        "text": "There is a branch in a pot, with the star on top. The lantern is lit. Twenty small mice sit in a ring, and a large mouse in a paper crown reads them a letter."
+      },
+      {
+        "scene": "people",
+        "people": [{"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"}],
+        "text": "She knows him! It is King Loir XVI.",
+        "line": {"who": "loir", "fr": "« Cher Père Noël, j'ai été sage… »", "say": "Cher Père Noël, j'ai été sage…"}
+      }
+    ]
+  },
+  "talks": {
+    "baker": {
+      "board": "BOULANGERIE",
+      "name": "The baker",
+      "who": "baker",
+      "wall": "c9a46a",
+      "face": {
+        "hair": "33302e",
+        "hairStyle": "short",
+        "hat": "beret",
+        "hatColor": "ffffff",
+        "clothes": "ffffff",
+        "moustache": true
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello and ask what happened.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur. Qu'est-ce qu'il a pris ?", "next": "took"},
+            {
+              "fr": "Bonjour, Monsieur. Je voudrais du pain.",
+              "react": {"fr": "Du pain ? Maintenant ? Oh, Madame…", "mood": "sad"},
+              "narr": "He has lost something. Ask what the thief took."
+            },
+            {
+              "fr": "Bonsoir ! Où est la poste ?",
+              "react": {"fr": "La poste ? Et ma bûche ?", "mood": "angry"},
+              "narr": "Ask what the thief took."
+            }
+          ],
+          "mood": "sad"
+        },
+        "took": {
+          "npc": {
+            "fr": "Il a pris ma bûche de Noël ! Au chocolat, avec de la crème !",
+            "gloss": ["au chocolat = with chocolate"],
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What did he take?",
+            "options": ["a chocolate log cake", "a strawberry cake", "the bread"],
+            "answer": "a chocolate log cake",
+            "hint": "Il a pris ma bûche !",
+            "key": "b1",
+            "label": "Il a pris :",
+            "card": "hear"
+          },
+          "next": "clues"
+        },
+        "clues": {
+          "narr": "Which things did the thief take? Which did he leave?",
+          "npc": {"fr": "Vous avez des indices ? Regardez bien !", "gloss": ["des indices = clues"], "mood": "curious"},
+          "ask": "sort",
+          "sort": {
+            "bins": [{"fr": "Il a pris"}, {"fr": "un petit cadeau"}],
+            "items": [
+              {"name": "l'étoile", "icon": "xmas_star", "bin": 0, "line": {"fr": "L'étoile ?"}},
+              {"name": "la noix", "icon": "walnut", "bin": 1, "line": {"fr": "La noix ?"}},
+              {"name": "les lettres", "icon": "sack_letters", "bin": 0, "line": {"fr": "Les lettres ?"}},
+              {"name": "le ruban", "icon": "ribbon", "bin": 1, "line": {"fr": "Le ruban ?"}},
+              {"name": "la lanterne", "icon": "lantern", "bin": 0, "line": {"fr": "La lanterne ?"}},
+              {"name": "la bûche", "icon": "log_cake", "bin": 0, "line": {"fr": "La bûche ?"}}
+            ]
+          },
+          "wrong": {"fr": "Non, regardez votre carnet !", "gloss": ["votre carnet = your notebook"]},
+          "next": "why"
+        },
+        "why": {
+          "narr": "A star, letters, a lantern, a cake. What is it all for?",
+          "npc": {"fr": "Une étoile, des lettres, une lanterne, un gâteau… Pourquoi ?", "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Quelqu'un prépare Noël !", "next": "plan"},
+            {
+              "fr": "Quelqu'un prépare une voiture !",
+              "react": {"fr": "Avec une étoile et une bûche ?", "mood": "confused"},
+              "narr": "Think: a star, a candlelit lantern, a cake… in December."
+            },
+            {
+              "fr": "Quelqu'un a froid aux pieds !",
+              "react": {"fr": "Aux pieds ? Et l'étoile ?", "mood": "confused"},
+              "narr": "What day needs all of these things?"
+            }
+          ]
+        },
+        "plan": {
+          "narr": "Tell him your plan, in the right order.",
+          "npc": {"fr": "Noël ! Bien sûr ! Et votre plan ?", "mood": "smile"},
+          "ask": "order",
+          "order": {
+            "labels": ["D'abord", "Puis", "Après"],
+            "items": [
+              {"fr": "On met un gâteau à la fenêtre.", "icon": "log_cake"},
+              {"fr": "On accroche une clochette.", "icon": "small_bell"},
+              {"fr": "On attend. Chut !", "icon": "wait"}
+            ]
+          },
+          "tip": "First the cake, then the bell on the cake, then wait.",
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {"fr": "Un piège ! J'ai une autre bûche. Vite !", "gloss": ["une autre = another"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "cat": {
+      "name": "The cat on the roof",
+      "who": "cat",
+      "wall": "20274a",
+      "counter": false,
+      "face": {"kind": "cat", "skin": "3a3d52"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The cat has seen everything. But he does not work for free. Win him over!",
+          "npc": {"fr": "Miaou. Je dors. Revenez demain.", "en": "Miaow. I am asleep. Come back tomorrow.", "mood": "cold"},
+          "ask": "duel",
+          "duel": {
+            "title": "Le chat du toit",
+            "moves": [
+              {"kind": "greet", "fr": "Bonsoir, Monsieur le chat !", "en": "Good evening, Mister Cat!"},
+              {"kind": "plead", "fr": "Aidez-moi, s'il vous plaît !", "en": "Help me, please!"},
+              {"kind": "insist", "fr": "J'ai de la crème pour vous !", "en": "I have cream for you!"},
+              {
+                "kind": "who",
+                "fr": "Je suis détective. Je cherche un gâteau !",
+                "en": "I am a detective. I am looking for a cake!"
+              }
+            ]
+          },
+          "next": "cream"
+        },
+        "cream": {
+          "narr": "He holds out a paw. What did you promise him?",
+          "npc": {"fr": "De la crème ? Ah. Bonsoir, Madame.", "mood": "smile"},
+          "ask": "give",
+          "items": ["cream", "small_bell", "key"],
+          "answer": "cream",
+          "wrong": {"fr": "Non. La crème !", "mood": "cold"},
+          "next": "saw"
+        },
+        "saw": {
+          "npc": {
+            "fr": "J'ai vu un gâteau. Il est parti par là, vers la lumière.",
+            "gloss": ["vers = towards"],
+            "mood": "curious",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where did the cake go?",
+            "options": ["towards the light", "down the stairs", "into the river"],
+            "answer": "towards the light",
+            "hint": "Il est parti par là, vers la lumière.",
+            "key": "c1",
+            "label": "Le gâteau :",
+            "card": "hear"
+          },
+          "next": "way"
+        },
+        "way": {
+          "narr": "Put the way in order.",
+          "npc": {
+            "fr": "D'abord, passez deux cheminées. Puis montez l'échelle. Après, allez à la petite fenêtre.",
+            "gloss": ["passez = go past", "allez = go"]
+          },
+          "ask": "order",
+          "order": {
+            "labels": ["D'abord", "Puis", "Après"],
+            "items": [
+              {"fr": "les deux cheminées", "icon": "chimney"},
+              {"fr": "l'échelle", "icon": "ladder"},
+              {"fr": "la petite fenêtre", "icon": "window_pane"}
+            ]
+          },
+          "tip": "D'abord the chimneys, puis the ladder, après the window.",
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {"fr": "Bonne nuit, Madame. Mmm… la crème…", "gloss": ["bonne nuit = good night"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "roofs": {
+      "kind": "roofs",
+      "who": "cat",
+      "tip": "Two roofs, one bell. Tap the ear beside each roof to listen. Go where the bell is loud. Then tap Je saute ! when the marker is in the green.",
+      "hint": "Where is the bell?",
+      "found": ["lune", "grenier"],
+      "jump": {"who": "hero", "fr": "Je saute !", "gloss": ["je saute = I jump"]},
+      "wrong": {"fr": "Non, elle est loin !", "gloss": ["elle = here: the bell"]},
+      "slip": {"fr": "Oups ! Doucement !", "gloss": ["doucement = gently"]},
+      "hops": [
+        {"a": "chimney", "b": "ladder", "right": 0},
+        {"a": "window_pane", "b": "chimney", "right": 1},
+        {"a": "ladder", "b": "tree", "right": 0, "line": {"fr": "Montez l'échelle !"}},
+        {"a": "chimney", "b": "moon", "right": 0},
+        {"a": "chimney", "b": "ladder", "right": 1},
+        {"a": "window_pane", "b": "chimney", "right": 0, "line": {"fr": "La petite fenêtre, avec la lumière !"}}
+      ],
+      "done": {"who": "hero", "fr": "J'entends une voix…", "gloss": ["une voix = a voice"]},
+      "doneNarr": "The bell stops. She is at the window."
+    }
+  },
+  "names": {"baker": "The baker", "cat": "The black cat", "noisette": "Noisette", "loir": "King Loir XVI"}
+}

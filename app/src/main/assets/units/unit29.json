@@ -1,0 +1,810 @@
+{
+  "id": "unit29",
+  "number": 29,
+  "title": "A gift for Monsieur Noir",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "GUIRLANDE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "toys": "siwis_high",
+    "optic": "tom_low",
+    "costume": "tom_high",
+    "stationer": "siwis_low",
+    "noir": "tom",
+    "noisette": "siwis_high"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Spy gear",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "L'espion, les jumelles, l'appareil photo. Next: three shops."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Three shops",
+      "icon": "spy",
+      "steps": [{"story": "toShops"}, {"talk": "toyshop"}, {"talk": "optics"}, {"talk": "costumes"}],
+      "done": "Not one good present in three shops. Next: paper and ink."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Paper and ink",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La papeterie, le stylo, l'encre. Next: a quiet little shop."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The stationer",
+      "icon": "stationer",
+      "steps": [{"story": "toPaper"}, {"talk": "paper"}, {"story": "glow"}, {"talk": "notes"}, {"talk": "wrap"}],
+      "done": "The gold papers were full of secret notes!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Drops on the snow",
+      "icon": "lamp_light",
+      "steps": [{"story": "toIce"}, {"game": "ice"}, {"story": "outro"}],
+      "done": "The trail stops at a bakery. Next: the cake and the roofs."
+    }
+  ],
+  "case": [
+    "The gold papers are not blank. They are written in invisible ink, and a special lamp shows the words.",
+    "“J'ai pris l'étoile. Pardon ! L.” The thief says sorry, and signs with an L.",
+    "The thief also took a bottle of invisible ink. It leaks, and the drops lead to the back door of a bakery."
+  ],
+  "words": [
+    {
+      "id": "espion",
+      "fr": "l'espion / l'espionne",
+      "en": "the spy",
+      "icon": "spy",
+      "note": "A man, or a woman.",
+      "say": "l'espion, l'espionne"
+    },
+    {"id": "loupe_mot", "fr": "la loupe", "en": "the magnifying glass", "icon": "loupe", "note": ""},
+    {
+      "id": "jumelles",
+      "fr": "les jumelles",
+      "en": "the binoculars",
+      "icon": "binoculars",
+      "note": "It also means twin girls!"
+    },
+    {"id": "appareil_photo", "fr": "l'appareil photo", "en": "the camera", "icon": "photo_camera", "note": ""},
+    {"id": "deguisement", "fr": "le déguisement", "en": "the disguise", "icon": "disguise", "note": ""},
+    {
+      "id": "vous_avez",
+      "fr": "Vous avez… ?",
+      "en": "Do you have…?",
+      "icon": "have_you",
+      "note": "Ask it in any shop.",
+      "say": "Vous avez ?"
+    },
+    {
+      "id": "papeterie",
+      "fr": "la papeterie",
+      "en": "the stationer's shop",
+      "icon": "stationer",
+      "note": "It sells paper, pens and notebooks."
+    },
+    {"id": "papier", "fr": "le papier à lettres", "en": "writing paper", "icon": "writing_paper", "note": ""},
+    {"id": "stylo", "fr": "le stylo", "en": "the pen", "icon": "pen", "note": ""},
+    {"id": "encre", "fr": "l'encre invisible", "en": "invisible ink", "icon": "invisible_ink", "note": ""},
+    {"id": "lumiere", "fr": "la lumière", "en": "the light", "icon": "lamp_light", "note": ""},
+    {
+      "id": "pour_offrir",
+      "fr": "C'est pour offrir ?",
+      "en": "Is it a present?",
+      "icon": "q:who",
+      "note": "If you say yes, they wrap it."
+    },
+    {
+      "id": "jai_pris",
+      "fr": "J'ai pris…",
+      "en": "I took…",
+      "icon": "took",
+      "note": "Learn it whole.",
+      "say": "J'ai pris"
+    },
+    {
+      "id": "jai_choisi",
+      "fr": "J'ai choisi…",
+      "en": "I chose…",
+      "icon": "chose",
+      "note": "Learn it whole.",
+      "say": "J'ai choisi"
+    }
+  ],
+  "bonus": [
+    {"id": "glace_sol", "fr": "la glace", "en": "the ice", "icon": "snow", "note": "The same word as ice cream."},
+    {"id": "traces", "fr": "les traces", "en": "the tracks", "icon": "paw", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "pouroffrir",
+      "title": "C'est pour offrir ?",
+      "text": "When you buy a present in France, the shop asks “C'est pour offrir ?” Say yes and they wrap it for you, often at no charge."
+    },
+    {
+      "id": "papeterie",
+      "title": "Papeterie or librairie?",
+      "text": "La papeterie sells paper, pens and notebooks. It is easy to mix up with la librairie, the bookshop."
+    },
+    {
+      "id": "jumelles",
+      "title": "Two meanings",
+      "text": "Les jumelles are binoculars. Des jumelles can also be twin sisters. Both come in twos."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "For a spy",
+        "words": ["espion", "loupe_mot", "jumelles", "appareil_photo", "deguisement"],
+        "tip": "jumelles",
+        "bringBack": ["moustache", "camera"],
+        "builds": [
+          {
+            "en": "The spy has binoculars.",
+            "tiles": ["L'espion", "a", "des jumelles."],
+            "extra": ["la loupe", "sont"],
+            "say": "L'espion a des jumelles."
+          }
+        ],
+        "quiz": {
+          "en": "Which one makes small things look big?",
+          "options": ["la loupe", "le déguisement", "l'espion"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "In a shop",
+        "words": ["vous_avez"],
+        "bringBack": ["je_cherche", "cadeau", "pour_qui", "tres_cher"],
+        "builds": [
+          {
+            "en": "I am looking for a present.",
+            "tiles": ["Je cherche", "un cadeau."],
+            "extra": ["Je prends", "une loupe."],
+            "say": "Je cherche un cadeau."
+          },
+          {
+            "en": "Do you have binoculars?",
+            "tiles": ["Vous avez", "des jumelles ?"],
+            "extra": ["Je vais", "un espion ?"],
+            "say": "Vous avez des jumelles ?"
+          }
+        ],
+        "quiz": {
+          "en": "You want to know if the shop has pens. You ask…",
+          "options": ["Vous avez des stylos ?", "Vous aimez les stylos ?", "Où sont mes stylos ?"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "The stationer's shop",
+        "words": ["papeterie", "papier", "stylo", "encre", "lumiere"],
+        "tip": "papeterie",
+        "bringBack": ["librairie", "ecrire"],
+        "builds": [
+          {
+            "en": "The pen is on the paper.",
+            "tiles": ["Le stylo", "est sur", "le papier."],
+            "extra": ["est sous", "la lumière."],
+            "say": "Le stylo est sur le papier."
+          }
+        ],
+        "quiz": {
+          "en": "Where do you buy a pen?",
+          "options": ["à la papeterie", "à la librairie", "à la poste"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "I took, I chose",
+        "words": ["pour_offrir", "jai_pris", "jai_choisi"],
+        "tip": "pouroffrir",
+        "bringBack": ["offrir", "jai_perdu"],
+        "builds": [
+          {
+            "en": "I took the star. Sorry!",
+            "tiles": ["J'ai pris", "l'étoile.", "Pardon !"],
+            "extra": ["J'ai choisi", "la poste."],
+            "say": "J'ai pris l'étoile. Pardon !"
+          },
+          {
+            "en": "I chose the pens.",
+            "tiles": ["J'ai choisi", "les stylos."],
+            "extra": ["J'ai perdu", "la lumière."],
+            "say": "J'ai choisi les stylos."
+          }
+        ],
+        "quiz": {
+          "en": "C'est pour offrir ? You are buying a present. You say…",
+          "options": ["Oui !", "Non, merci.", "Au revoir."],
+          "answer": 0,
+          "speak": true
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "street": {
+      "tileset": "snow",
+      "rows": ["WGWDWWGWKWDW", "............", "............", "....L....L..", "............", "............"],
+      "signs": [
+        {"x": 2.2, "y": 0.0, "text": "JOUETS", "dir": ""},
+        {"x": 5.6, "y": 0.0, "text": "OPTIQUE", "dir": ""},
+        {"x": 9.2, "y": 0.0, "text": "COSTUMES", "dir": ""}
+      ],
+      "sprites": [{"look": "hero", "x": 3.0, "y": 2.4, "scale": 1.2}, {"look": "shopper_f", "x": 7.2, "y": 3.6, "scale": 1.2}]
+    },
+    "shop": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", "....CCC.....", "............", "............", "bb........bb"],
+      "signs": [{"x": 4.0, "y": 0.35, "text": "PAPETERIE", "dir": ""}],
+      "sprites": [{"look": "stationer", "x": 5.0, "y": 1.5, "scale": 1.2}, {"look": "hero", "x": 5.0, "y": 3.4, "scale": 1.2}],
+      "icons": [
+        {"name": "writing_paper", "x": 0.8, "y": 0.9, "size": 24},
+        {"name": "pen", "x": 2.4, "y": 0.9, "size": 22},
+        {"name": "invisible_ink", "x": 8.6, "y": 0.9, "size": 24},
+        {"name": "writing_paper", "x": 10.0, "y": 0.9, "size": 24}
+      ]
+    },
+    "dark": {
+      "tileset": "snow",
+      "rows": ["            ", "            ", "X..........X", ".....L......", "............", "............"],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 2.2, "y": 2.4, "scale": 1.2}],
+      "icons": [{"name": "lamp_light", "x": 3.2, "y": 2.5, "size": 24}, {"name": "moon", "x": 9.6, "y": 0.2, "size": 30}]
+    },
+    "bakery": {
+      "tileset": "snow",
+      "rows": ["WWGWWDWWGWWW", "............", "............", "........L...", "............", "............"],
+      "signs": [{"x": 4.2, "y": 0.1, "text": "BOULANGERIE", "dir": ""}],
+      "sprites": [{"look": "hero", "x": 3.4, "y": 2.0, "scale": 1.2}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "icon:gift",
+        "text": "Christmas is close, and {name} still has a present to buy. It is for Monsieur Noir."
+      },
+      {
+        "scene": "people",
+        "people": [
+          {
+            "hair": "22223b",
+            "hairStyle": "short",
+            "hat": "hat",
+            "hatColor": "22223b",
+            "clothes": "22223b",
+            "scarf": "d9534f",
+            "moustache": true
+          }
+        ],
+        "text": "What do you give a man who already has a hat, a scarf and a moustache? Something for a spy!"
+      }
+    ],
+    "toShops": [{"scene": "street", "text": "Three shops in one street. {name} tries them all."}],
+    "toPaper": [
+      {
+        "scene": "shop",
+        "text": "At the end of the street is a quiet little shop that smells of paper. A woman in green looks at {name} over her glasses."
+      }
+    ],
+    "glow": [
+      {
+        "scene": "icon:lamp_light",
+        "text": "To try the lamp, {name} takes a gold paper out of her pocket and shines the light on it. Slowly, words appear!"
+      },
+      {
+        "scene": "icon:gold_paper",
+        "text": "The papers were never blank.",
+        "line": {"who": "hero", "fr": "De l'encre invisible !"}
+      }
+    ],
+    "toIce": [
+      {
+        "scene": "shop",
+        "text": "The stationer looks at her shelf and turns pale.",
+        "line": {
+          "who": "stationer",
+          "fr": "On a volé une bouteille d'encre ! Et la bouteille coule !",
+          "gloss": ["une bouteille = a bottle", "coule = is leaking"]
+        }
+      },
+      {
+        "scene": "dark",
+        "text": "It is dark now. {name} turns on the little lamp. On the snow, small drops begin to glow. A trail!"
+      }
+    ],
+    "outro": [
+      {
+        "scene": "bakery",
+        "text": "The glowing drops stop at a door. It is the back door of a bakery. On the step lies a crumb of brie."
+      },
+      {
+        "scene": "icon:brie",
+        "text": "Cheese again. And a thief small enough to ride in a sack. {name} has an idea who eats that much brie…"
+      }
+    ]
+  },
+  "talks": {
+    "toyshop": {
+      "board": "JOUETS",
+      "name": "The toy shop",
+      "who": "toys",
+      "wall": "f3b9b5",
+      "face": {"hair": "f2b233", "hairStyle": "long", "clothes": "f59bbb", "scarf": "3f6db5"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say what you are looking for.",
+          "npc": {"fr": "Pouet, pouet !", "gloss": ["pouet = honk"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour ! Je cherche un cadeau pour un espion.", "next": "loupe"},
+            {
+              "fr": "Bonjour ! Je cherche un poisson.",
+              "react": {"fr": "Un poisson ? Ici, ce sont des jouets !", "mood": "confused"},
+              "narr": "You want a present for a spy."
+            },
+            {
+              "fr": "Je cherche un cadeau.",
+              "react": {"fr": "Bonjour, Madame !", "mood": "smile"},
+              "narr": "Bonjour first."
+            }
+          ]
+        },
+        "loupe": {
+          "npc": {"fr": "Un espion ? J'ai une loupe ! Regardez !", "mood": "smile"},
+          "ask": "auto",
+          "show": "loupe",
+          "next": "look"
+        },
+        "look": {
+          "npc": {
+            "fr": "Oh… Avec cette loupe, tout est plus petit.",
+            "gloss": ["cette = this", "tout = everything"],
+            "mood": "shy",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is wrong with it?",
+            "options": ["it makes things smaller", "it is too dear", "it is broken"],
+            "answer": "it makes things smaller",
+            "hint": "Tout est plus petit.",
+            "key": "s1",
+            "label": "La loupe :",
+            "card": "hear"
+          },
+          "next": "no"
+        },
+        "no": {
+          "narr": "Say no, politely.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Non, merci. Au revoir !", "next": "bye"},
+            {
+              "fr": "Je prends la loupe !",
+              "react": {
+                "fr": "C'est vrai ? Mais elle ne marche pas !",
+                "gloss": ["elle ne marche pas = it doesn't work"],
+                "mood": "confused"
+              },
+              "narr": "It makes things smaller! Say no thank you."
+            },
+            {"fr": "Au voleur !", "react": {"fr": "Quoi ? Où ?", "mood": "scared"}, "narr": "Just say no thank you."}
+          ]
+        },
+        "bye": {"npc": {"fr": "Au revoir ! Pouet !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "optics": {
+      "board": "OPTIQUE",
+      "name": "The optician",
+      "who": "optic",
+      "wall": "c9d6e8",
+      "face": {"hair": "8a8a8a", "hairStyle": "bald", "clothes": "ffffff", "glasses": true, "moustache": true},
+      "start": "ask",
+      "nodes": {
+        "ask": {
+          "narr": "Ask if he has binoculars.",
+          "npc": {"fr": "Oui ? Je vous vois très bien.", "gloss": ["je vous vois = I see you"], "mood": "neutral"},
+          "ask": "build",
+          "build": {
+            "en": "Hello, sir. Do you have binoculars?",
+            "tiles": ["Bonjour, Monsieur.", "Vous avez", "des jumelles ?"],
+            "extra": ["des gants ?", "Je suis"],
+            "say": "Bonjour, Monsieur. Vous avez des jumelles ?"
+          },
+          "next": "price"
+        },
+        "price": {
+          "npc": {
+            "fr": "Des jumelles ? Bien sûr ! Voilà. C'est cinq cents euros.",
+            "gloss": ["cinq cents = 500"],
+            "mood": "smile",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "How much are they?",
+            "options": ["500 €", "50 €", "5 €"],
+            "answer": "500 €",
+            "hint": "Cinq cents euros.",
+            "key": "s2",
+            "label": "Les jumelles :",
+            "card": "hear"
+          },
+          "next": "dear"
+        },
+        "dear": {
+          "narr": "You have 40 euros. What do you say?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Oh ! C'est très cher !", "next": "bye"},
+            {
+              "fr": "Oh ! C'est moins cher !",
+              "react": {"fr": "Moins cher ? Non, non…", "mood": "confused"},
+              "narr": "Five hundred is a lot!"
+            },
+            {
+              "fr": "Oh ! C'est délicieux !",
+              "react": {"fr": "On ne mange pas les jumelles.", "mood": "confused"},
+              "narr": "Say it costs too much."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {
+            "fr": "Oui. Mais on voit la lune !",
+            "gloss": ["on voit = you can see", "la lune = the moon"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    },
+    "costumes": {
+      "board": "COSTUMES",
+      "name": "The costume shop",
+      "who": "costume",
+      "wall": "7c3f8c",
+      "face": {"hair": "7c3f8c", "hairStyle": "short", "clothes": "f2b233", "hat": "hat", "hatColor": "7c3f8c"},
+      "start": "ask",
+      "nodes": {
+        "ask": {
+          "narr": "Ask if he has a disguise.",
+          "npc": {"fr": "Bienvenue ! Roi ? Reine ? Fromage ?", "gloss": ["bienvenue = welcome"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour ! Vous avez un déguisement d'espion ?", "next": "mous"},
+            {
+              "fr": "Bonjour ! Vous avez un chat ?",
+              "react": {"fr": "Oui, il dort. Mais il n'est pas à vendre !", "gloss": ["à vendre = for sale"], "mood": "smile"},
+              "narr": "You want a disguise."
+            },
+            {
+              "fr": "Bonsoir ! Vous êtes un espion ?",
+              "react": {"fr": "Moi ? Chut !", "say": "Moi ? Chute !", "mood": "scared"},
+              "narr": "Ask for a disguise."
+            }
+          ]
+        },
+        "mous": {
+          "npc": {"fr": "Oui ! J'ai une belle moustache !", "gloss": ["belle = beautiful"], "mood": "smile"},
+          "ask": "auto",
+          "show": "disguise",
+          "next": "no"
+        },
+        "no": {
+          "narr": "Think of Monsieur Noir's face.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Non, merci. Il a une moustache !", "next": "bye"},
+            {
+              "fr": "Oui ! Il n'a pas de moustache !",
+              "react": {"fr": "Ah bon ? Vous êtes sûre ?", "gloss": ["ah bon = really"], "mood": "confused"},
+              "narr": "Think. What does Monsieur Noir have under his nose?"
+            },
+            {
+              "fr": "Non, merci. Il a une barbe !",
+              "react": {"fr": "Une barbe ? Vous êtes sûre ?", "mood": "confused"},
+              "narr": "Think of his face again."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {"fr": "Alors, deux moustaches ? Non ? Au revoir !", "gloss": ["alors = then"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "paper": {
+      "board": "PAPETERIE",
+      "name": "The stationer",
+      "who": "stationer",
+      "wall": "6b8f7a",
+      "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "27774c", "scarf": "f2b233", "glasses": true},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "She does not sell secrets to just anyone. Win her over!",
+          "npc": {"fr": "Ici, je n'ai pas de secrets. Au revoir.", "en": "I have no secrets here. Goodbye.", "mood": "cold"},
+          "ask": "duel",
+          "duel": {
+            "title": "La papetière",
+            "she": true,
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Madame !", "en": "Hello, ma'am!"},
+              {
+                "kind": "plead",
+                "fr": "Vous avez un cadeau pour un espion ?",
+                "en": "Do you have a present for a spy?"
+              },
+              {"kind": "insist", "fr": "C'est pour un très bon espion !", "en": "It is for a very good spy!"},
+              {"kind": "who", "fr": "Je suis détective à Paris !", "en": "I am a detective in Paris!"}
+            ]
+          },
+          "next": "open"
+        },
+        "open": {
+          "npc": {"fr": "Pour un espion ? Ah ! Voilà : du papier à lettres et deux stylos.", "mood": "curious"},
+          "ask": "auto",
+          "show": "writing_paper",
+          "next": "ink"
+        },
+        "ink": {
+          "npc": {
+            "fr": "Ces stylos ont une encre invisible. Avec cette lampe, on voit les mots.",
+            "gloss": ["ces = these", "ont = have", "on voit = you can see", "les mots = the words"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What shows the words?",
+            "options": ["the small lamp", "the sun", "water"],
+            "answer": "the small lamp",
+            "hint": "Avec cette lampe, on voit les mots.",
+            "key": "s3",
+            "label": "Encre invisible :",
+            "card": "hear"
+          },
+          "next": "tryit"
+        },
+        "tryit": {
+          "narr": "Ask if you can try it.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je peux essayer la lampe ?", "next": "bye"},
+            {
+              "fr": "Je peux manger la lampe ?",
+              "react": {"fr": "Non, Madame.", "mood": "cold"},
+              "narr": "Essayer: to try."
+            },
+            {
+              "fr": "Je peux perdre la lampe ?",
+              "react": {
+                "fr": "Non ! Il n'y a qu'une lampe !",
+                "gloss": ["il n'y a qu'une = there is only one"],
+                "mood": "scared"
+              },
+              "narr": "Ask to try it."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Bien sûr. Vous avez un papier ?", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "notes": {
+      "board": "PAPETERIE",
+      "name": "The stationer",
+      "who": "stationer",
+      "wall": "6b8f7a",
+      "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "27774c", "scarf": "f2b233", "glasses": true},
+      "start": "a",
+      "nodes": {
+        "a": {
+          "narr": "Read the first paper.",
+          "npc": {"fr": "Regardez, des mots ! Lisez !", "gloss": ["les mots = the words", "lisez = read"], "mood": "curious"},
+          "ask": "fact",
+          "fact": {
+            "prompt": "What did the thief take?",
+            "options": ["the star", "the button", "the tree"],
+            "answer": "the star",
+            "hint": "J'ai pris l'étoile.",
+            "key": "n1",
+            "label": "Papier 1 :",
+            "card": "note",
+            "note": ["J'ai pris l'étoile.", "Pardon !", "L."]
+          },
+          "next": "b"
+        },
+        "b": {
+          "npc": {"fr": "Et le deuxième papier ?", "gloss": ["le deuxième = the second"]},
+          "ask": "fact",
+          "fact": {
+            "prompt": "And here?",
+            "options": ["the letters", "the walnut", "the clerk"],
+            "answer": "the letters",
+            "hint": "J'ai pris les lettres.",
+            "key": "n2",
+            "label": "Papier 2 :",
+            "card": "note",
+            "note": ["J'ai pris les lettres.", "Merci !", "L."]
+          },
+          "next": "c"
+        },
+        "c": {
+          "npc": {"fr": "Et les deux autres ?", "gloss": ["les autres = the others"]},
+          "ask": "fact",
+          "fact": {
+            "prompt": "What do they say?",
+            "options": [
+              "I took the lantern and the santon. Sorry!",
+              "I bought the lantern and the santon.",
+              "I saw the lantern and the santon."
+            ],
+            "answer": "I took the lantern and the santon. Sorry!",
+            "hint": "J'ai pris… : I took…",
+            "key": "n3",
+            "label": "Papiers 3, 4 :",
+            "card": "note",
+            "note": ["J'ai pris la lanterne. Pardon ! L.", "J'ai pris le santon. Merci ! L."]
+          },
+          "next": "d"
+        },
+        "d": {
+          "narr": "All four have the same letter at the end.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Qui est L ?", "next": "e"},
+            {
+              "fr": "Qui est M ?",
+              "react": {"fr": "M ? Non. Regardez la lettre.", "mood": "confused"},
+              "narr": "Look at the last letter on each paper."
+            },
+            {
+              "fr": "Où est L ?",
+              "react": {"fr": "Sur le papier ! Mais qui est-ce ?", "mood": "confused"},
+              "narr": "Ask who L is."
+            }
+          ]
+        },
+        "e": {
+          "npc": {
+            "fr": "Je ne sais pas. Un voleur très poli !",
+            "gloss": ["je ne sais pas = I don't know", "poli = polite"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    },
+    "wrap": {
+      "board": "PAPETERIE",
+      "name": "The stationer",
+      "who": "stationer",
+      "wall": "6b8f7a",
+      "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "27774c", "scarf": "f2b233", "glasses": true},
+      "start": "chose",
+      "nodes": {
+        "chose": {
+          "narr": "Tell her you have made your choice.",
+          "npc": {"fr": "Alors, Madame ?", "gloss": ["alors = so"], "mood": "smile"},
+          "ask": "build",
+          "build": {
+            "en": "I chose the paper and the pens.",
+            "tiles": ["J'ai choisi", "le papier", "et les stylos."],
+            "extra": ["J'ai perdu", "et le chat."],
+            "say": "J'ai choisi le papier et les stylos."
+          },
+          "next": "price"
+        },
+        "price": {
+          "npc": {"fr": "Très bien. Trente-huit euros.", "gloss": ["trente-huit = 38"]},
+          "ask": "pay",
+          "pay": {"amount": 38, "coins": [20, 10, 5, 2, 1, 10]},
+          "wrong": {"fr": "Non, trente-huit euros !"},
+          "next": "gift"
+        },
+        "gift": {
+          "narr": "She asks if it is a present.",
+          "npc": {"fr": "C'est pour offrir ?"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Oui, c'est pour offrir.", "next": "bye"},
+            {
+              "fr": "Non, c'est pour manger.",
+              "react": {"fr": "Du papier ? Bon appétit !", "mood": "confused"},
+              "narr": "It is for Monsieur Noir. So it is a present."
+            },
+            {
+              "fr": "Oui, c'est pour dormir.",
+              "react": {"fr": "Pour dormir ? Un stylo ?", "mood": "confused"},
+              "narr": "It is a present: offrir."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {
+            "fr": "Voilà, un beau paquet ! Oh… Mon encre ! Où est mon encre ?",
+            "gloss": ["un paquet = a parcel"],
+            "mood": "scared"
+          },
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "ice": {
+      "kind": "ice",
+      "who": "hero",
+      "tip": "Follow the glowing drops. On snow you take one step. On ice you slide until something stops you. Think before you push!",
+      "hint": "Follow the drops of ink.",
+      "found": ["traces", "glace_sol"],
+      "cat": {"fr": "Non, c'est un chat !"},
+      "bird": {"fr": "Non, c'est un pigeon !"},
+      "onward": {"fr": "Encore des gouttes !", "gloss": ["encore = more", "des gouttes = drops"]},
+      "maps": [
+        [
+          "####################",
+          "#X.....cc.c..c..Z###",
+          "#....c......########",
+          "Soo..o.o..o.o..oo.oE",
+          "#..X...b.......X...#",
+          "#........b..b.X....#",
+          "###X.........b..b.B#",
+          "####################"
+        ],
+        [
+          "####Z#########",
+          "#iiiciiiiiiii#",
+          "Soiiiiiiiiikk#",
+          "#iiiiiiii#kii#",
+          "#OiOiOiOiOi#i#",
+          "#Xiiiii.i#OiOE",
+          "#..iiibiii#ii#",
+          "######B#######"
+        ],
+        [
+          "######Z#########",
+          "#i#iiiciiXiiiii#",
+          "##iiiXii.iiiXii#",
+          "#iOiXiiXi#i.iii#",
+          "#OiOiiiiiiiiiii#",
+          "#i#iiiiiiiXiiii#",
+          "SokObOiOiOiOiOiE",
+          "####B###########"
+        ]
+      ],
+      "done": {"fr": "La porte de la boulangerie !", "gloss": ["la boulangerie = the bakery"]},
+      "doneNarr": "The drops go under the door."
+    }
+  },
+  "names": {
+    "toys": "The toy seller",
+    "optic": "The optician",
+    "costume": "The costume seller",
+    "stationer": "The stationer",
+    "noisette": "Noisette"
+  }
+}

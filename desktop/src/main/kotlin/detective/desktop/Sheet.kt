@@ -20,7 +20,7 @@ object Sheet {
         val art = Art(FileAssets(files).text("art/sprites.txt") ?: "")
         val p = AwtPainter(files)
         val scale = 3.0
-        val img = BufferedImage((Game.W * scale).toInt(), (Game.H * scale * 12).toInt(), BufferedImage.TYPE_INT_ARGB)
+        val img = BufferedImage((Game.W * scale).toInt(), (Game.H * scale * 18).toInt(), BufferedImage.TYPE_INT_ARGB)
         val g = img.createGraphics()
         g.color = java.awt.Color(0xF8F0DC)
         g.fillRect(0, 0, img.width, img.height)
@@ -53,6 +53,8 @@ object Sheet {
             FaceSpec(hair = 0xFFE8C55A.toInt(), hairStyle = "long", clothes = 0xFF7C3F8C.toInt(), glasses = true),
             FaceSpec(hair = 0xFF22223B.toInt(), hat = "beret", hatColor = 0xFF22223B.toInt(), clothes = 0xFFFFFFFF.toInt(), moustache = true),
             FaceSpec(hairStyle = "bald", hat = "fedora", hatColor = 0xFF8A5A2B.toInt(), clothes = 0xFFC9A46A.toInt()),
+            FaceSpec(hair = 0xFFFFFFFF.toInt(), hat = "santa", hatColor = 0xFFD9534F.toInt(), clothes = 0xFFD9534F.toInt(), beard = 0xFFFFFFFF.toInt()),
+            FaceSpec(hair = 0xFF5B3A1E.toInt(), hat = "helmet", hatColor = 0xFF3F6DB5.toInt()),
             FaceSpec(skin = 0xFF9AA5C0.toInt(), kind = "mouse", hat = "bonnet", hatColor = 0xFFD9534F.toInt(), clothes = 0xFF3F6DB5.toInt()),
             FaceSpec(skin = 0xFF9AA5C0.toInt(), kind = "mouse", hat = "crown", hairStyle = "long", hair = 0xFFEDEDED.toInt(), clothes = 0xFFF3B9B5.toInt())
         )

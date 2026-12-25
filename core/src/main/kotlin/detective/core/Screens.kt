@@ -318,14 +318,14 @@ class StoryScreen(g: Game, private val cards: List<StoryCard>, private val onDon
             val bw = 172f
             val bx = 334f - bw
             var size = 12.5f
-            while (size > 9.5f && Text.wrap(p, ln.fr, size, Font.BOLD, bw - 18f).size > 3) size -= 0.5f
-            val lines = Text.wrap(p, ln.fr, size, Font.BOLD, bw - 18f)
+            while (size > 9.5f && Text.wrap(p, g.fill(ln.fr), size, Font.BOLD, bw - 18f).size > 3) size -= 0.5f
+            val lines = Text.wrap(p, g.fill(ln.fr), size, Font.BOLD, bw - 18f)
             val under = g.unit.english == "under" || showEnglish
             val en = if (ln.en.isNotEmpty()) ln.en else ln.gloss.joinToString(", ")
             val helpLines = if (en.isEmpty()) 0 else if (under) Text.wrap(p, en, 9.5f, Font.TEXT, bw - 18f).size else 1
             val bh = 12f + lines.size * size * 1.25f + helpLines * 11.5f
             Draw.bubble(p, bx, 16f, bw, bh, 16f + Math.min(bh - 10f, 30f))
-            val bottom2 = Text.block(p, ln.fr, bx + 9f, 22f, bw - 18f, size, C.INK, Font.BOLD, Align.LEFT, 1.25f)
+            val bottom2 = Text.block(p, g.fill(ln.fr), bx + 9f, 22f, bw - 18f, size, C.INK, Font.BOLD, Align.LEFT, 1.25f)
             if (en.isNotEmpty() && under) Text.block(p, en, bx + 9f, bottom2 + 1f, bw - 18f, 9.5f, C.GREY, Font.TEXT, Align.LEFT, 1.2f)
             else if (en.isNotEmpty()) Text.line(p, "tap for help", bx + 9f, bottom2 + 6f, 8.5f, C.GREY_L, Font.TEXT)
         }

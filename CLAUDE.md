@@ -3,8 +3,8 @@
 French-learning detective game for a 7-year-old. Read `README.md` first, then
 `docs/UNIT_FORMAT.md`. The design is in the Claude doc "French detective game:
 unit plan". The code is at https://github.com/bkerly/detective-a-paris
-(branch `main`); the owner pulls it into Android Studio. Cases 1 to 3
-(twenty-four units) are built. The owner will add units and cases.
+(branch `main`); the owner pulls it into Android Studio. Cases 1 to 5
+(forty units) are built. The owner will add units and cases.
 
 ## Rules
 
@@ -20,7 +20,8 @@ unit plan". The code is at https://github.com/bkerly/detective-a-paris
 - Design rules from the plan: Bonjour first in every conversation (Bonsoir at
   night); the conversation gives a fact the action needs; nothing moves faster
   than a walk; no clock, no lives; no weapons, and the big net is the only way
-  to catch anyone; no price above 60; words from earlier units come back.
+  to catch anyone; no price she pays above 60; words from earlier units come back.
+- Père Noël is real. No line may say otherwise.
 - English fades: units 1 and 2 show English under each line; from unit 3 help
   shows on a tap; from unit 5 a line of old words has no `en` at all and new
   words get a `gloss`; from unit 7 on the storyteller uses French where she
@@ -55,7 +56,7 @@ plainly that the `app` module was not built.
 
 ## Where to add things
 
-- A new icon: `Icons3.kt` (add the name to `NAMES`, draw it in `draw`). Look
+- A new icon: `Icons5.kt` (add the name to `NAMES`, draw it in `draw`). Look
   at it on the art sheet (`detective.desktop.Sheet <assets> <out.png>`) before
   shipping: a hand or finger shape can read as a rude gesture.
 - A new tile or sprite: `art/sprites.txt`; a new place: `art/tilesets.json`.
@@ -64,9 +65,13 @@ plainly that the `app` module was not built.
   then `Check.validate`.
 - A new kind of question in a conversation: `TalkScreen` (buttons, drawing,
   `rightTaps`, `wrongTaps`), then `Check.validate`.
-- A new small game: a `MiniGame` subclass in `Games.kt` or `Games3.kt`, its kind in
-  `Games.open` and `Games.KINDS`, then `Check.validate` and a player in
-  `Check` (see `block()`, `boules()`, `spy()`, `belt()`, `metro()`, `dress()`).
+- A new small game: a `PlayGame` subclass (see `Games4.kt` and `Games5.kt`), its
+  kind in `Games.open` and `Games.KINDS`, its data checks in
+  `Check.checkPlayGame`, and its lines in `tools/make_story.R`.
+  `PlayGame.advice` tells the scripted check what to do next, so it needs no
+  player in `Check`.
+- A new sound effect: `tools/make_audio.R`, and the list of names in
+  `AndroidPlatform.kt`.
 
 ## Scripts
 

@@ -232,6 +232,10 @@ sfx <- list(
   hit    = list(d = 0.30, expr = paste0(
     "0.30*sin(2*PI*784*t)*lt(t,0.06)",
     "+(0.30*sin(2*PI*1175*t)+0.07*sin(2*PI*2350*t))*gte(t,0.06)*exp(-11*(t-0.06))")),
+  # the small bell on the roofs: far, nearer, near
+  bell1 = list(d = 1.0, expr = "(0.05*sin(2*PI*1760*t)+0.02*sin(2*PI*4700*t))*exp(-5*t)+(0.04*sin(2*PI*1760*t))*gte(t,0.3)*exp(-5*(t-0.3))"),
+  bell2 = list(d = 1.0, expr = "(0.16*sin(2*PI*1760*t)+0.06*sin(2*PI*4700*t))*exp(-5*t)+(0.14*sin(2*PI*1760*t)+0.05*sin(2*PI*4700*t))*gte(t,0.3)*exp(-5*(t-0.3))"),
+  bell3 = list(d = 1.0, expr = "(0.42*sin(2*PI*1760*t)+0.16*sin(2*PI*4700*t))*exp(-5*t)+(0.38*sin(2*PI*1760*t)+0.14*sin(2*PI*4700*t))*gte(t,0.3)*exp(-5*(t-0.3))"),
   miss   = list(d = 0.30, expr = "0.26*sin(2*PI*(330*t-220*t*t))*exp(-7*t)"),
   victory = list(d = 1.35, expr = paste0(
     "0.28*sin(2*PI*523*t)*lt(t,0.1)+0.28*sin(2*PI*659*t)*gte(t,0.1)*lt(t,0.2)",

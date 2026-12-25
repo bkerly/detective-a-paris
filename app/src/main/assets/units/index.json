@@ -41,6 +41,34 @@
         {"id": "unit23", "title": "Talking it over"},
         {"id": "unit24", "title": "The night of the show"}
       ]
+    },
+    {
+      "id": "case4",
+      "title": "The Christmas Thief",
+      "units": [
+        {"id": "unit25", "title": "No tree at the Ritz"},
+        {"id": "unit26", "title": "A letter to Père Noël"},
+        {"id": "unit27", "title": "The man in red"},
+        {"id": "unit28", "title": "The Christmas market"},
+        {"id": "unit29", "title": "A gift for Monsieur Noir"},
+        {"id": "unit30", "title": "The cake and the roofs"},
+        {"id": "unit31", "title": "Christmas Eve"},
+        {"id": "unit32", "title": "The cake of kings"}
+      ]
+    },
+    {
+      "id": "case5",
+      "title": "The Man in the Blue Hat",
+      "units": [
+        {"id": "unit33", "title": "Breakfast at the crêperie"},
+        {"id": "unit34", "title": "The missing Renoir"},
+        {"id": "unit35", "title": "The mirrors of Versailles"},
+        {"id": "unit36", "title": "The Pont du Gard"},
+        {"id": "unit37", "title": "The train to Chartres"},
+        {"id": "unit38", "title": "Mont-Saint-Michel"},
+        {"id": "unit39", "title": "The messages laid out"},
+        {"id": "unit40", "title": "The trap"}
+      ]
     }
   ]
 }

@@ -739,6 +739,8 @@ class TalkScreen(g: Game, talkId: String, private val onExit: () -> Unit, privat
         p.fillRoundRect(planX - 4f, planY - 4f, planW + 8f, planH + 8f, 4f, 0xFFF4EEDC.toInt())
         for (i in 0..10) p.fillRect(planX + i * planW / 10f, planY, 0.6f, planH, 0xFFE2DAC2.toInt())
         for (i in 0..10) p.fillRect(planX, planY + i * planH / 10f, planW, 0.6f, 0xFFE2DAC2.toInt())
+        // a picture under the plan: a map of France, a tree
+        if (q.picture.isNotEmpty()) { val s = Math.min(planW, planH); Icons.draw(p, q.picture, planX + (planW - s) / 2f, planY + (planH - s) / 2f, s) }
         for (r in q.rooms) {
             val x = planX + r.x / 100f * planW
             val y = planY + r.y / 100f * planH
@@ -748,12 +750,14 @@ class TalkScreen(g: Game, talkId: String, private val onExit: () -> Unit, privat
             val bg = when {
                 r.fixed -> 0xFFE9D9B4.toInt()
                 marked -> 0xFFCFE8C9.toInt()
-                else -> 0xFFFFFFFF.toInt()
+                else -> if (q.picture.isNotEmpty()) 0xAAFFFFFF.toInt() else 0xFFFFFFFF.toInt()
             }
             p.fillRect(x, y, w, h, bg)
             p.strokeRoundRect(x, y, w, h, 1f, 2f, C.INK2)
             val b = button("room:${r.id}")
             if (b != null && b.shake > 0f) p.fillRect(x, y, w, h, C.alpha(C.RED, 0.25f))
+            // the pictures alone, when the speaker names a place and does not say where it is
+            if (q.icons && !r.fixed && !marked && r.icon.isNotEmpty()) { val s = Math.min(Math.min(w, h) - 10f, 38f); Icons.draw(p, r.icon, x + (w - s) / 2f, y + (h - s) / 2f, s) }
             if (r.fixed || marked) {
                 val s = Math.min(Math.min(w, h) - 14f, 34f)
                 if (r.icon.isNotEmpty() && s > 10f) Icons.draw(p, r.icon, x + (w - s) / 2f, y + (h - s) / 2f - 5f, s)
@@ -781,7 +785,7 @@ class TalkScreen(g: Game, talkId: String, private val onExit: () -> Unit, privat
             if (bottom > 98f) { /* lines are kept short in the unit files */ }
         }
         Text.block(p, q.prompt, 262f, 134f, 128f, 10.5f, C.MUSTARD, Font.BOLD, Align.LEFT, 1.25f)
-        if (factHint && phase == ASK) Text.block(p, node.tip ?: "Not that room. Listen again.", 262f, 186f, 128f, 9.5f, C.MUSTARD, Font.TEXT, Align.LEFT, 1.2f)
+        if (factHint && phase == ASK) Text.block(p, node.tip ?: "Not there. Listen again.", 262f, 186f, 128f, 9.5f, C.MUSTARD, Font.TEXT, Align.LEFT, 1.2f)
         for (b in buttons) if (!b.id.startsWith("room:")) b.draw(p)
     }
 
@@ -1486,14 +1490,16 @@ object NoteView {
     fun draw(p: Painter, lines: List<String>, x: Float, y: Float, w: Float, h: Float) {
         p.fillRoundRect(x + 2f, y + 3f, w, h, 3f, C.alpha(C.BLACK, 0.3f))
         p.fillRoundRect(x, y, w, h, 3f, C.PAPER)
-        var ly = y + 22f
-        while (ly < y + h - 4f) { p.fillRect(x + 8f, ly, w - 16f, 0.6f, C.RULE); ly += 18f }
-        var ty = y + 8f
+        // a long note gets closer lines
+        val step = Math.min(18f, (h - 8f) / Math.max(1, lines.size))
+        var ly = y + step + 4f
+        while (ly < y + h - 4f) { p.fillRect(x + 8f, ly, w - 16f, 0.6f, C.RULE); ly += step }
+        var ty = y + step * 0.5f - 1f
         for (s in lines) {
-            var size = 16f
+            var size = Math.min(16f, step - 1f)
             while (size > 10f && p.textWidth(Text.french(s), size, Font.HAND) > w - 28f) size -= 1f
             Text.line(p, Text.french(s), x + 14f, ty + 8f, size, C.INK, Font.HAND)
-            ty += 18f
+            ty += step
         }
     }
 }

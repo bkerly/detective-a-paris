@@ -102,7 +102,7 @@ class OrderQ(val labels: List<String>, val items: List<OrderItem>)
 class PlanRoom(val id: String, val x: Float, val y: Float, val w: Float, val h: Float, val label: String, val icon: String, val fixed: Boolean)
 
 /** Tap the room the speaker describes. [here] is where she stands, in plan units; [answer] is a room id. */
-class PlanQ(val rooms: List<PlanRoom>, val answer: String, val prompt: String, val hereX: Float, val hereY: Float)
+class PlanQ(val rooms: List<PlanRoom>, val answer: String, val prompt: String, val hereX: Float, val hereY: Float, val picture: String = "", val icons: Boolean = false)
 
 class Node(
     val id: String, val narr: String?, val npc: Line?, val mood: String, val ask: String,
@@ -539,7 +539,7 @@ class UnitData(j: J) {
                 for (r in plj.list("rooms")) rooms.add(PlanRoom(r.str("id"), r.num("x"), r.num("y"), r.num("w", 20f), r.num("h", 20f),
                     Text.french(r.str("label")), r.str("icon"), r.bool("fixed")))
                 val here = plj.list("here")
-                PlanQ(rooms, plj.str("answer"), plj.str("prompt"), if (here.size >= 2) here[0].asFloat() else -1f, if (here.size >= 2) here[1].asFloat() else -1f)
+                PlanQ(rooms, plj.str("answer"), plj.str("prompt"), if (here.size >= 2) here[0].asFloat() else -1f, if (here.size >= 2) here[1].asFloat() else -1f, plj.str("picture"), plj.bool("icons"))
             }
             val oj = n["order"]
             val order = if (oj.isNull) null else {

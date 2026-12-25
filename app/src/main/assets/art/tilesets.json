@@ -66,7 +66,8 @@
       "Y": {"img": "tile_awning"},
       "U": {"img": "tile_truck_l"},
       "V": {"img": "tile_truck_r"},
-      "Z": {"img": "tile_freezer"}
+      "Z": {"img": "tile_freezer"},
+      "=": {"img": "tile_stairs", "solid": false}
     }
   },
   "shop": {
@@ -262,6 +263,113 @@
       "O": {"img": "tile_door_kitchen_open", "solid": false},
       "P": {"img": "tile_plant", "under": true},
       "b": {"img": "tile_box", "under": true}
+    }
+  },
+  "park": {
+    "floor": "tile_gravel",
+    "void": "8fbf7a",
+    "tiles": {
+      ",": {"img": "tile_lawn", "solid": false},
+      "t": {"img": "tile_tree", "under": true},
+      "H": {"img": "tile_hedge"},
+      "b": {"img": "tile_bench_green", "under": true},
+      "f": {"img": "tile_fountain", "under": true},
+      "L": {"img": "tile_lamp", "under": true},
+      "c": {"img": "tile_chair", "under": true},
+      "T": {"img": "tile_table", "under": true},
+      "X": {"img": "tile_fir", "under": true},
+      "A": {"img": "tile_stall_red", "under": true},
+      "E": {"img": "tile_stall_green", "under": true},
+      "~": {"img": "tile_water"},
+      "#": {"img": "tile_roof_paris"},
+      "W": {"img": "tile_wall_paris"},
+      "G": {"img": "tile_window_paris"},
+      "D": {"img": "tile_door_paris"},
+      "O": {"img": "tile_door_paris_open", "solid": false},
+      "S": {"img": "tile_statue", "under": true},
+      "C": {"img": "tile_wc"}
+    }
+  },
+  "snow": {
+    "floor": "tile_snow",
+    "void": "20274a",
+    "tiles": {
+      "i": {"img": "tile_ice", "solid": false},
+      "d": {"img": "tile_drift"},
+      "X": {"img": "tile_fir_snow", "under": true},
+      "A": {"img": "tile_chalet_red"},
+      "E": {"img": "tile_chalet_green"},
+      "L": {"img": "tile_lamp", "under": true},
+      "b": {"img": "tile_bench_green", "under": true},
+      "f": {"img": "tile_fountain", "under": true},
+      "k": {"img": "tile_crate", "under": true},
+      "#": {"img": "tile_roof_paris"},
+      "W": {"img": "tile_wall_paris"},
+      "G": {"img": "tile_window_paris"},
+      "D": {"img": "tile_door_paris"},
+      "O": {"img": "tile_door_paris_open", "solid": false},
+      "K": {"img": "tile_cafe"}
+    }
+  },
+  "palace": {
+    "floor": "tile_parquet",
+    "void": "2b1d12",
+    "tiles": {
+      "#": {"img": "tile_roof_museum"},
+      "W": {"img": "tile_wall_gold"},
+      "M": {"img": "tile_mirror_gold"},
+      "G": {"img": "tile_window_gold"},
+      "C": {"img": "tile_chandelier", "under": true},
+      "S": {"img": "tile_statue", "under": true},
+      "r": {"img": "tile_rug_red", "solid": false},
+      "D": {"img": "tile_door_museum"},
+      "O": {"img": "tile_door_museum_open", "solid": false},
+      "P": {"img": "tile_plant", "under": true},
+      "R": {"img": "tile_rope", "under": true},
+      ",": {"img": "tile_lawn", "solid": false},
+      "f": {"img": "tile_fountain", "under": true}
+    }
+  },
+  "beach": {
+    "floor": "tile_sand",
+    "void": "9fd3f2",
+    "tiles": {
+      "w": {"img": "tile_sand_wet", "solid": false},
+      "~": {"img": "tile_water"},
+      "r": {"img": "tile_rock", "under": true},
+      ",": {"img": "tile_lawn", "solid": false},
+      "B": {"img": "tile_blocks"},
+      "y": {"img": "tile_wheat", "solid": false},
+      "H": {"img": "tile_hedge"},
+      "t": {"img": "tile_tree", "under": true}
+    }
+  },
+  "station": {
+    "floor": "tile_floor",
+    "void": "20274a",
+    "tiles": {
+      "#": {"img": "tile_roof"},
+      "W": {"img": "tile_wall"},
+      "G": {"img": "tile_window"},
+      "p": {"img": "tile_platform", "solid": false},
+      "=": {"img": "tile_rail"},
+      "T": {"img": "tile_train_w"},
+      "D": {"img": "tile_train_d"},
+      "F": {"img": "tile_train_f"},
+      "C": {"img": "tile_counter", "under": true},
+      "S": {"img": "tile_seat", "under": true},
+      "P": {"img": "tile_plant", "under": true},
+      "L": {"img": "tile_lamp", "under": true}
+    }
+  },
+  "roofs": {
+    "floor": "tile_zinc",
+    "void": "20274a",
+    "tiles": {
+      "W": {"img": "tile_wall_paris"},
+      "G": {"img": "tile_window_paris"},
+      "#": {"img": "tile_roof_paris"},
+      "L": {"img": "tile_lamp", "under": true}
     }
   }
 }

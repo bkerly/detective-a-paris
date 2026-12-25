@@ -1,0 +1,663 @@
+{
+  "id": "unit31",
+  "number": 31,
+  "title": "Christmas Eve",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "CLOCHETTE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "loir": "tom_low",
+    "noisette": "siwis_high",
+    "manager": "tom_high",
+    "clerk": "tom_high",
+    "lantern": "tom",
+    "santon": "siwis_low",
+    "stationer": "siwis_low",
+    "baker": "tom_low",
+    "noir": "tom",
+    "santa": "tom_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "The family",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La mère, le père, les enfants. Next: Loir tells his story."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Loir's family",
+      "icon": "family",
+      "steps": [{"story": "toLoir"}, {"talk": "attic"}],
+      "done": "He wanted a first Christmas for twenty small mice."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Putting it right",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Rendre, partager, le réveillon. Next: a king says sorry."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "A king says sorry",
+      "icon": "gave_back",
+      "steps": [{"story": "toSorry"}, {"talk": "sorry"}],
+      "done": "“Je suis désolé.” There! That was not so hard."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Give it all back",
+      "icon": "shoes_tree",
+      "steps": [{"story": "toRound"}, {"game": "returns"}, {"story": "outro"}],
+      "done": "The case is closed. Next: the cake of kings."
+    }
+  ],
+  "case": [
+    "King Loir XVI took it all to make a first Christmas for twenty small mice who had never had one.",
+    "He read them the letters to Père Noël as bedtime stories.",
+    "{name} helped him give everything back, and everyone shared thirteen desserts at the Ritz.",
+    "The case of the Christmas thief is closed."
+  ],
+  "words": [
+    {"id": "famille", "fr": "la famille", "en": "the family", "icon": "family", "note": ""},
+    {"id": "mere", "fr": "la mère", "en": "the mother", "icon": "mother", "note": ""},
+    {"id": "pere", "fr": "le père", "en": "the father", "icon": "father", "note": ""},
+    {"id": "frere", "fr": "le frère", "en": "the brother", "icon": "brother", "note": ""},
+    {"id": "soeur", "fr": "la sœur", "en": "the sister", "icon": "sister", "note": ""},
+    {"id": "enfants", "fr": "les enfants", "en": "the children", "icon": "children", "note": ""},
+    {"id": "ensemble", "fr": "ensemble", "en": "together", "icon": "together", "note": ""},
+    {"id": "premier_noel", "fr": "le premier Noël", "en": "the first Christmas", "icon": "first_xmas", "note": ""},
+    {"id": "rendre2", "fr": "rendre", "en": "to give back", "icon": "give_back2", "note": ""},
+    {
+      "id": "jai_rendu",
+      "fr": "J'ai rendu…",
+      "en": "I gave back…",
+      "icon": "gave_back",
+      "note": "Learn it whole.",
+      "say": "J'ai rendu"
+    },
+    {"id": "partager", "fr": "partager", "en": "to share", "icon": "share", "note": ""},
+    {
+      "id": "reveillon",
+      "fr": "le réveillon",
+      "en": "the Christmas Eve feast",
+      "icon": "xmas_eve",
+      "note": "A very long, very late dinner."
+    },
+    {"id": "figue", "fr": "la figue", "en": "the fig", "icon": "fig", "note": ""},
+    {"id": "datte", "fr": "la datte", "en": "the date", "icon": "date_fruit", "note": "The fruit, not the day."},
+    {"id": "orange", "fr": "l'orange", "en": "the orange", "icon": "orange", "note": ""},
+    {"id": "nougat", "fr": "le nougat", "en": "nougat", "icon": "nougat", "note": "Made of honey and nuts."}
+  ],
+  "bonus": [
+    {"id": "treize_desserts", "fr": "les treize desserts", "en": "the thirteen desserts", "icon": "nuts", "note": ""},
+    {"id": "conte", "fr": "l'histoire", "en": "the story", "icon": "read", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "reveillon",
+      "title": "Le réveillon",
+      "text": "The big meal on Christmas Eve is le réveillon. People eat late and stay at the table for hours."
+    },
+    {
+      "id": "treize",
+      "title": "Thirteen desserts",
+      "text": "In Provence there are thirteen desserts at Christmas, such as nuts, dried fruit and nougat. Everyone tastes them all."
+    },
+    {
+      "id": "chaussures",
+      "title": "Shoes, not stockings",
+      "text": "In France children put out their shoes by the tree, not stockings."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "Who is who",
+        "words": ["famille", "mere", "pere", "frere", "soeur", "enfants"],
+        "bringBack": ["petit", "grand"],
+        "builds": [
+          {
+            "en": "The mother and the children.",
+            "tiles": ["La mère", "et", "les enfants."],
+            "extra": ["le frère.", "est"],
+            "say": "La mère et les enfants."
+          }
+        ],
+        "quiz": {
+          "en": "Your mother's other daughter is your…",
+          "options": ["sœur", "frère", "père"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Together",
+        "words": ["ensemble", "premier_noel"],
+        "tip": "chaussures",
+        "bringBack": ["noel", "peur", "parce_que"],
+        "builds": [
+          {
+            "en": "It is their first Christmas.",
+            "tiles": ["C'est", "leur", "premier Noël."],
+            "extra": ["J'étais", "la famille."],
+            "say": "C'est leur premier Noël."
+          },
+          {
+            "en": "They are afraid at night.",
+            "tiles": ["Ils ont peur", "la nuit."],
+            "extra": ["Ils ont faim", "le lit."],
+            "say": "Ils ont peur la nuit."
+          }
+        ],
+        "quiz": {"en": "Ensemble means…", "options": ["together", "asleep", "again"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Give back",
+        "words": ["rendre2", "jai_rendu", "partager"],
+        "tip": "reveillon",
+        "bringBack": ["desole", "jai_pris"],
+        "builds": [
+          {
+            "en": "I gave back the star.",
+            "tiles": ["J'ai rendu", "l'étoile."],
+            "extra": ["J'ai pris", "les lettres."],
+            "say": "J'ai rendu l'étoile."
+          },
+          {
+            "en": "I am sorry.",
+            "tiles": ["Je suis", "désolé."],
+            "extra": ["J'étais", "fatigué."],
+            "say": "Je suis désolé."
+          }
+        ],
+        "quiz": {
+          "en": "J'ai rendu la lanterne. Who has the lantern now?",
+          "options": ["its owner", "the thief", "nobody knows"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "The feast",
+        "words": ["reveillon", "figue", "datte", "orange", "nougat"],
+        "tip": "treize",
+        "bringBack": ["dessert", "noix", "delicieux"],
+        "builds": [
+          {
+            "en": "We share the desserts.",
+            "tiles": ["On partage", "les desserts."],
+            "extra": ["On perd", "la famille."],
+            "say": "On partage les desserts."
+          }
+        ],
+        "quiz": {
+          "en": "How many desserts are there in Provence at Christmas?",
+          "options": ["13", "3", "30"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "attic": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "............", "............", "............"],
+      "sprites": [
+        {"look": "king", "x": 5.6, "y": 2.3, "scale": 1.3},
+        {"look": "hero", "x": 2.4, "y": 3.2, "scale": 1.2},
+        {"look": "mouse_red", "x": 4.4, "y": 4.2, "scale": 0.8},
+        {"look": "mouse_blue", "x": 5.6, "y": 4.5, "scale": 0.8},
+        {"look": "mouse_green", "x": 6.8, "y": 4.2, "scale": 0.8},
+        {"look": "mouse_grey", "x": 8.0, "y": 3.6, "scale": 0.8}
+      ],
+      "icons": [
+        {"name": "fir_star", "x": 0.4, "y": 0.4, "size": 34},
+        {"name": "lantern", "x": 9.8, "y": 0.8, "size": 28},
+        {"name": "santon", "x": 8.6, "y": 1.0, "size": 22}
+      ]
+    },
+    "street": {
+      "tileset": "snow",
+      "rows": ["            ", "            ", "WGWWDWWGWWDW", "............", "....L....L..", "............"],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 3.6, "y": 2.7, "scale": 1.2}, {"look": "king", "x": 5.2, "y": 2.9, "scale": 1.0}],
+      "icons": [{"name": "sack", "x": 6.6, "y": 3.0, "size": 24}, {"name": "moon", "x": 9.8, "y": 0.2, "size": 28}]
+    },
+    "feast": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "sprites": [
+        {"look": "noir", "x": 1.4, "y": 2.6, "scale": 1.2},
+        {"look": "baker", "x": 2.8, "y": 3.0, "scale": 1.2},
+        {"look": "post_clerk", "x": 4.0, "y": 3.4, "scale": 1.2},
+        {"look": "king", "x": 7.0, "y": 3.2, "scale": 1.0},
+        {"look": "noisette", "x": 8.0, "y": 3.6, "scale": 0.8},
+        {"look": "santon_seller", "x": 8.8, "y": 3.0, "scale": 1.2},
+        {"look": "hero", "x": 10.0, "y": 2.6, "scale": 1.2}
+      ],
+      "icons": [{"name": "fir_dressed", "x": 5.0, "y": 0.7, "size": 58}]
+    },
+    "shoes": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "icons": [
+        {"name": "shoes_tree", "x": 3.9, "y": 0.6, "size": 86},
+        {"name": "gift", "x": 2.2, "y": 3.0, "size": 28},
+        {"name": "gift", "x": 8.6, "y": 3.0, "size": 28}
+      ]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "attic",
+        "text": "{name} climbs in through the window. Twenty small mice hide behind their king. Loir lost his real crown in the revolution, but these mice still call him king."
+      },
+      {
+        "scene": "icon:first_xmas",
+        "text": "They have never had a Christmas. He is a thief, a good storyteller, a bit vain and very kind, all at once."
+      }
+    ],
+    "toLoir": [
+      {
+        "scene": "attic",
+        "text": "Loir takes off his paper crown and turns it round in his paws. {name} sits down on a box."
+      }
+    ],
+    "toSorry": [
+      {
+        "scene": "icon:gave_back",
+        "text": "Taking things is still wrong, even for a kind reason. Everything must go back tonight. And Loir must say he is sorry."
+      },
+      {"scene": "attic", "text": "He finds this hard. Kings do not say sorry. They will have to practise."}
+    ],
+    "toRound": [
+      {
+        "scene": "street",
+        "text": "Snow is falling. {name} and Loir go from door to door with the sack. It is Christmas Eve."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "feast",
+        "text": "Everyone eats together under the tree at the Ritz. {name} gives Monsieur Noir his present.",
+        "line": {"who": "noir", "fr": "De l'encre invisible ! Oh, Madame… Merci !"}
+      },
+      {
+        "scene": "people",
+        "people": [
+          {
+            "hair": "ffffff",
+            "hairStyle": "short",
+            "hat": "santa",
+            "hatColor": "d9534f",
+            "clothes": "d9534f",
+            "beard": "ffffff"
+          }
+        ],
+        "text": "Then the door opens. A man in red, with green gloves.",
+        "line": {"who": "santa", "fr": "Bonsoir ! J'entends que mes lettres sont ici !", "gloss": ["mes = my"]}
+      },
+      {
+        "scene": "icon:seal",
+        "text": "{name} remembers the letter with no address: “Le roi, sous les toits.” It was for Loir! He opens it, and his whiskers shake."
+      },
+      {
+        "scene": "letter",
+        "text": "Cher Loir,\nJ'ai vu ce que vous faites pour les petits.\nMerci.\nPère Noël",
+        "note": "“Dear Loir, I have seen what you do for the little ones. Thank you.”"
+      },
+      {
+        "scene": "shoes",
+        "text": "In the morning there is something in every shoe under the tree. And twenty of the shoes are very, very small.",
+        "line": {"who": "noisette", "fr": "Joyeux Noël !", "gloss": ["joyeux = merry"]}
+      }
+    ]
+  },
+  "talks": {
+    "attic": {
+      "name": "King Loir XVI",
+      "who": "loir",
+      "wall": "5b3a1e",
+      "counter": false,
+      "face": {"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say good evening to the king.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonsoir, Monsieur Loir.", "next": "why"},
+            {
+              "fr": "Bonjour, Monsieur Loir.",
+              "react": {"fr": "Bonjour ? Il fait nuit !", "gloss": ["il fait nuit = it is night"], "mood": "confused"},
+              "narr": "It is night: bonsoir."
+            },
+            {
+              "fr": "Au voleur !",
+              "react": {"fr": "Chut ! Les petits ont peur !", "say": "Chute ! Les petits ont peur !", "mood": "scared"},
+              "narr": "Do not frighten the little ones. Say good evening."
+            }
+          ],
+          "mood": "scared"
+        },
+        "why": {
+          "narr": "Ask him why he did it.",
+          "npc": {"fr": "Bonsoir, Madame la détective. Oh là là…", "mood": "shy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Pourquoi avez-vous pris l'étoile ?", "next": "kids"},
+            {
+              "fr": "Quand avez-vous pris le métro ?",
+              "react": {"fr": "Le métro ? Jamais !", "gloss": ["jamais = never"], "mood": "confused"},
+              "narr": "Ask about the star."
+            },
+            {
+              "fr": "Où est le musée ?",
+              "react": {"fr": "Le musée ? À cette heure ?", "gloss": ["cette = this"], "mood": "confused"},
+              "narr": "Ask him why he took the star."
+            }
+          ]
+        },
+        "kids": {
+          "npc": {"fr": "Pour les enfants. C'est leur premier Noël.", "gloss": ["leur = their"], "mood": "sad", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Who did he do it for?",
+            "options": ["for the children", "for himself", "for the cat"],
+            "answer": "for the children",
+            "hint": "Pour les enfants.",
+            "key": "l1",
+            "label": "Pour qui :",
+            "card": "hear"
+          },
+          "next": "fam"
+        },
+        "fam": {
+          "narr": "Listen. Who is grown up, and who is a child?",
+          "npc": {"fr": "Voilà ma famille ! Écoutez bien.", "gloss": ["ma = my", "écoutez = listen"], "mood": "smile"},
+          "ask": "sort",
+          "sort": {
+            "bins": [{"fr": "les parents"}, {"fr": "les enfants"}],
+            "items": [
+              {"name": "Mimi", "icon": "mother", "bin": 0, "line": {"fr": "Voilà Mimi. C'est la mère."}},
+              {"name": "Titi", "icon": "brother", "bin": 1, "line": {"fr": "Voilà Titi. C'est le petit frère."}},
+              {"name": "Gaston", "icon": "father", "bin": 0, "line": {"fr": "Voilà Gaston. C'est le père."}},
+              {"name": "Lili", "icon": "sister", "bin": 1, "line": {"fr": "Voilà Lili. C'est la petite sœur."}}
+            ]
+          },
+          "wrong": {"fr": "Non, écoutez bien !", "gloss": ["écoutez = listen"]},
+          "next": "lantern"
+        },
+        "lantern": {
+          "npc": {"fr": "Et j'ai pris la lanterne, parce qu'ils ont peur la nuit.", "mood": "shy", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Why did he take the lantern?",
+            "options": ["they are afraid at night", "they are hungry", "they like red"],
+            "answer": "they are afraid at night",
+            "hint": "Ils ont peur la nuit.",
+            "key": "l2",
+            "label": "La lanterne :",
+            "card": "hear"
+          },
+          "next": "letters"
+        },
+        "letters": {
+          "npc": {
+            "fr": "Et les lettres ? Ce sont des histoires. Une par nuit.",
+            "gloss": ["des histoires = stories", "une par nuit = one each night"],
+            "mood": "smile"
+          },
+          "ask": "auto",
+          "next": "must"
+        },
+        "must": {
+          "narr": "Tell him what he must do.",
+          "npc": {"fr": "Vous êtes fâchée ?", "mood": "scared"},
+          "ask": "build",
+          "build": {
+            "en": "You must give back the lantern.",
+            "tiles": ["Il faut", "rendre", "la lanterne."],
+            "extra": ["partager", "J'ai pris"],
+            "say": "Il faut rendre la lanterne."
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {"fr": "Oui… Vous avez raison.", "gloss": ["vous avez raison = you are right"], "mood": "sad"},
+          "ask": "end"
+        }
+      }
+    },
+    "sorry": {
+      "name": "King Loir XVI",
+      "who": "loir",
+      "wall": "5b3a1e",
+      "counter": false,
+      "face": {"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Loir will not say sorry. Help him find his courage!",
+          "npc": {
+            "fr": "Désolé ? Moi ? Jamais ! Un roi n'est pas désolé !",
+            "en": "Sorry? Me? Never! A king is not sorry!",
+            "mood": "angry"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le roi Loir",
+            "moves": [
+              {"kind": "plead", "fr": "S'il vous plaît, Monsieur Loir !", "en": "Please, Mister Loir!"},
+              {"kind": "insist", "fr": "Il faut dire : je suis désolé !", "en": "You must say: I am sorry!"},
+              {"kind": "who", "fr": "Je suis votre amie !", "en": "I am your friend!"}
+            ]
+          },
+          "next": "try"
+        },
+        "try": {
+          "narr": "He is ready to try. Give him the first line.",
+          "npc": {"fr": "Bon. Qu'est-ce que je dis ?", "gloss": ["je dis = I say"], "mood": "shy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "J'ai pris votre lanterne.", "next": "second"},
+            {
+              "fr": "J'ai vu votre lanterne.",
+              "react": {"fr": "J'ai vu… Non. Je l'ai prise.", "gloss": ["je l'ai prise = I took it"], "mood": "confused"},
+              "narr": "He did not only see it. He took it."
+            },
+            {
+              "fr": "J'ai mangé votre lanterne.",
+              "react": {"fr": "Mangé ? Une lanterne ?", "mood": "confused"},
+              "narr": "He took it: j'ai pris."
+            }
+          ]
+        },
+        "second": {
+          "narr": "And then?",
+          "npc": {"fr": "J'ai pris votre lanterne. Oui. Et après ?", "mood": "neutral"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Je suis désolé.", "next": "practise"},
+            {
+              "fr": "Je suis délicieux.",
+              "react": {"fr": "Délicieux ? Oui, un peu…", "mood": "smile"},
+              "narr": "Désolé: sorry."
+            },
+            {
+              "fr": "Je suis le roi.",
+              "react": {"fr": "Oui ! Je suis le roi !", "mood": "smile"},
+              "narr": "Not now! He must say sorry."
+            }
+          ]
+        },
+        "practise": {
+          "npc": {"fr": "J'ai pris votre lanterne. Je suis… je suis… désolé !", "mood": "shy"},
+          "ask": "auto",
+          "next": "praise"
+        },
+        "praise": {
+          "narr": "How did he do?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bravo ! C'est parfait !", "next": "bye"},
+            {
+              "fr": "Zut ! C'est mauvais !",
+              "react": {"fr": "Oh… C'est trop difficile !", "gloss": ["trop difficile = too hard"], "mood": "sad"},
+              "narr": "He did it! Be kind."
+            },
+            {
+              "fr": "Chut ! C'est la nuit !",
+              "react": {"fr": "Pardon… désolé… Oh ! Encore !", "gloss": ["encore = again"], "mood": "smile"},
+              "narr": "He did it! Tell him so.",
+              "say": "Chute ! C'est la nuit !"
+            }
+          ]
+        },
+        "bye": {
+          "npc": {
+            "fr": "Ce n'est pas si difficile ! Allons-y !",
+            "gloss": ["pas si difficile = not so hard", "allons-y = let's go"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "returns": {
+      "kind": "returns",
+      "who": "loir",
+      "tip": "Listen to each person. What did they lose? Give it back from the sack. Then count the desserts out loud, in French.",
+      "hint": "",
+      "found": ["treize_desserts", "conte"],
+      "loir": {"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"},
+      "wrong": {"who": "noisette", "fr": "Non, ce n'est pas ça !"},
+      "numbers": [
+        {"who": "hero", "fr": "un"},
+        {"who": "hero", "fr": "deux"},
+        {"who": "hero", "fr": "trois"},
+        {"who": "hero", "fr": "quatre"},
+        {"who": "hero", "fr": "cinq"},
+        {"who": "hero", "fr": "six"},
+        {"who": "hero", "fr": "sept"},
+        {"who": "hero", "fr": "huit"},
+        {"who": "hero", "fr": "neuf"},
+        {"who": "hero", "fr": "dix"},
+        {"who": "hero", "fr": "onze"},
+        {"who": "hero", "fr": "douze"},
+        {"who": "hero", "fr": "treize"}
+      ],
+      "people": [
+        {
+          "name": "Le directeur",
+          "face": {"hair": "33302e", "hairStyle": "short", "clothes": "22223b", "scarf": "f2b233", "glasses": true},
+          "ask": {"who": "manager", "fr": "Mon sapin est triste. Il n'y a pas d'étoile en haut."},
+          "item": "xmas_star",
+          "sorry": {"fr": "J'ai pris votre étoile. Je suis désolé."},
+          "thanks": {"who": "manager", "fr": "L'étoile ! Merci ! Voilà une orange et des dattes."},
+          "gifts": [{"text": "une orange", "icon": "orange"}, {"text": "des dattes", "icon": "date_fruit"}]
+        },
+        {
+          "name": "Le postier",
+          "face": {"hair": "b5484d", "hairStyle": "short", "clothes": "f7c531", "scarf": "1d2b53"},
+          "ask": {"who": "clerk", "fr": "Un sac de lettres ! J'ai perdu un sac de lettres !"},
+          "item": "sack_letters",
+          "sorry": {"fr": "J'ai pris vos lettres. Je suis désolé."},
+          "thanks": {"who": "clerk", "fr": "Mes lettres ! Voilà des noix et des figues !", "gloss": ["mes = my"]},
+          "gifts": [{"text": "des noix", "icon": "nuts"}, {"text": "des figues", "icon": "fig"}]
+        },
+        {
+          "name": "Les lanternes",
+          "face": {"hair": "33302e", "hairStyle": "short", "clothes": "7c3f8c", "beard": "5b3a1e"},
+          "ask": {"who": "lantern", "fr": "La nuit est noire. Où est ma lumière ?"},
+          "item": "lantern",
+          "sorry": {"fr": "J'ai pris votre lanterne. Je suis désolé."},
+          "thanks": {
+            "who": "lantern",
+            "fr": "Ma lanterne ! Tenez : du nougat et du chocolat.",
+            "gloss": ["tenez = here you are"]
+          },
+          "gifts": [{"text": "du nougat", "icon": "nougat"}, {"text": "du chocolat", "icon": "chocolate"}]
+        },
+        {
+          "name": "Les santons",
+          "face": {"hair": "5b3a1e", "hairStyle": "bun", "clothes": "d9534f", "scarf": "f2b233"},
+          "ask": {
+            "who": "santon",
+            "fr": "Il manque un petit santon dans mon village.",
+            "gloss": ["mon village = my village"]
+          },
+          "item": "santon",
+          "sorry": {"fr": "J'ai pris votre santon. Je suis désolé."},
+          "thanks": {
+            "who": "santon",
+            "fr": "C'est gentil ! Voilà une pomme et une poire.",
+            "gloss": ["une pomme = an apple", "une poire = a pear"]
+          },
+          "gifts": [{"text": "une pomme", "icon": "apple"}, {"text": "une poire", "icon": "pear"}]
+        },
+        {
+          "name": "La papetière",
+          "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "27774c", "scarf": "f2b233", "glasses": true},
+          "ask": {
+            "who": "stationer",
+            "fr": "Je ne peux plus écrire mes secrets !",
+            "gloss": ["je ne peux plus = I can no longer"]
+          },
+          "item": "invisible_ink",
+          "sorry": {"fr": "J'ai pris votre encre. Je suis désolé."},
+          "thanks": {"who": "stationer", "fr": "Merci ! Voilà du pain d'épices et des marrons."},
+          "gifts": [{"text": "du pain d'épices", "icon": "gingerbread"}, {"text": "des marrons", "icon": "chestnuts"}]
+        },
+        {
+          "name": "Le boulanger",
+          "face": {
+            "hair": "33302e",
+            "hairStyle": "short",
+            "hat": "beret",
+            "hatColor": "ffffff",
+            "clothes": "ffffff",
+            "moustache": true
+          },
+          "ask": {"who": "baker", "fr": "Il a pris deux bûches ! Deux !"},
+          "item": "log_cake",
+          "sorry": {
+            "fr": "J'ai pris votre bûche. Et… l'autre est mangée. Désolé !",
+            "gloss": ["l'autre est mangée = the other one is eaten"]
+          },
+          "thanks": {"who": "baker", "fr": "Ha ! Alors, on partage ! Et voilà des croissants.", "gloss": ["alors = then"]},
+          "gifts": [{"text": "la bûche", "icon": "log_cake"}, {"text": "des croissants", "icon": "croissant"}]
+        }
+      ],
+      "last": {"text": "le brie", "icon": "brie"},
+      "done": {"fr": "Et treize : mon meilleur brie !", "gloss": ["mon meilleur = my best"]},
+      "doneNarr": "Loir puts down his own best cheese. Thirteen desserts!"
+    }
+  },
+  "names": {
+    "loir": "King Loir XVI",
+    "noisette": "Noisette",
+    "manager": "The manager of the Ritz",
+    "clerk": "The post office clerk",
+    "lantern": "The lantern seller",
+    "santon": "The santon seller",
+    "stationer": "The stationer",
+    "baker": "The baker",
+    "santa": "Père Noël"
+  }
+}

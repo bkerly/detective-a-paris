@@ -1,0 +1,655 @@
+{
+  "id": "unit37",
+  "number": 37,
+  "title": "The train to Chartres",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "CANOE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "ticket": "siwis_low",
+    "old": "tom_low",
+    "guard2": "tom_high",
+    "walker": "siwis_high",
+    "announcer": "siwis_high",
+    "thief": "tom",
+    "inspector": "tom_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "The station",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La gare, la voie, direct, en retard. Next: the ticket window."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Which train?",
+      "icon": "train",
+      "steps": [{"story": "toStation"}, {"talk": "window"}],
+      "done": "The direct train gets there first. Next: a cathedral."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "In the cathedral",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Le vitrail, la main, surveiller. Next: warn the guards."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "Warn the guards",
+      "icon": "keep_watch",
+      "steps": [{"story": "toCathedral"}, {"talk": "guards"}, {"story": "there"}],
+      "done": "There he is! And he runs right across the labyrinth."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "The labyrinth",
+      "icon": "labyrinth",
+      "steps": [{"story": "toMaze"}, {"game": "maze"}, {"story": "outro"}],
+      "done": "“Pas un mot à la police !” Next: Mont-Saint-Michel."
+    }
+  ],
+  "case": [
+    "In Chartres {name} got there first. She saw the man in the blue hat, and he got away.",
+    "The paper in the statue's hand said: “Pas un mot à la police !” (Not a word to the police!) That is the fifth message.",
+    "He dropped a sheet of music, a guitar string and a grey shell. There was sand in the paper."
+  ],
+  "words": [
+    {"id": "train_mot", "fr": "le train", "en": "the train", "icon": "train", "note": ""},
+    {"id": "voie", "fr": "la voie", "en": "the track, the platform", "icon": "platform", "note": "Voie 3: track 3."},
+    {"id": "aller_simple", "fr": "un aller simple", "en": "a one-way ticket", "icon": "one_way", "note": ""},
+    {
+      "id": "aller_retour",
+      "fr": "un aller-retour",
+      "en": "a return ticket",
+      "icon": "return_ticket",
+      "note": "Word for word: a go and come back."
+    },
+    {"id": "prochain_train", "fr": "le prochain train", "en": "the next train", "icon": "next_train", "note": ""},
+    {"id": "direct", "fr": "direct", "en": "direct, with no stops", "icon": "direct", "note": ""},
+    {"id": "en_retard", "fr": "en retard", "en": "late", "icon": "late", "note": ""},
+    {
+      "id": "train_va_partir",
+      "fr": "Le train va partir.",
+      "en": "The train is about to leave.",
+      "icon": "train_leaving",
+      "note": ""
+    },
+    {"id": "vitrail", "fr": "le vitrail", "en": "the stained-glass window", "icon": "stained_glass", "note": ""},
+    {"id": "main", "fr": "la main", "en": "the hand", "icon": "hand_part", "note": ""},
+    {"id": "labyrinthe", "fr": "le labyrinthe", "en": "the labyrinth", "icon": "labyrinth", "note": ""},
+    {"id": "surveiller", "fr": "surveiller", "en": "to keep watch", "icon": "keep_watch", "note": ""},
+    {"id": "faites_attention", "fr": "Faites attention !", "en": "Be careful!", "icon": "careful", "note": ""},
+    {"id": "mot", "fr": "le mot", "en": "the word", "icon": "word", "note": ""}
+  ],
+  "bonus": [
+    {"id": "partition", "fr": "la partition", "en": "the sheet of music", "icon": "music_sheet", "note": ""},
+    {"id": "corde", "fr": "la corde de guitare", "en": "the guitar string", "icon": "guitar_string", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "chartres",
+      "title": "Chartres",
+      "text": "Chartres is a little over an hour by train from Paris. Its cathedral has 172 stained-glass windows, famous for their blue."
+    },
+    {
+      "id": "labyrinthe",
+      "title": "The labyrinth",
+      "text": "On the floor is a labyrinth from the 13th century, one long path that winds to the middle. People have walked it in prayer for hundreds of years."
+    },
+    {
+      "id": "composter",
+      "title": "At the station",
+      "text": "A big board shows every train, its time and its voie. The voie often comes up only a few minutes before the train leaves."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "At the station",
+        "words": ["train_mot", "voie", "prochain_train", "direct", "en_retard"],
+        "tip": "composter",
+        "bringBack": ["gare", "quai", "a_quelle_heure"],
+        "builds": [
+          {
+            "en": "The next train is late.",
+            "tiles": ["Le prochain train", "est", "en retard."],
+            "extra": ["est direct.", "La voie"],
+            "say": "Le prochain train est en retard."
+          }
+        ],
+        "quiz": {
+          "en": "A train with no stops on the way is…",
+          "options": ["direct", "en retard", "perdu"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "A ticket",
+        "words": ["aller_simple", "aller_retour", "train_va_partir"],
+        "bringBack": ["billet", "je_voudrais", "vite"],
+        "builds": [
+          {
+            "en": "A one-way ticket to Chartres, please.",
+            "tiles": ["Un aller simple", "pour Chartres,", "s'il vous plaît."],
+            "extra": ["Un aller-retour", "à la voie,"],
+            "say": "Un aller simple pour Chartres, s'il vous plaît."
+          },
+          {
+            "en": "The train is about to leave!",
+            "tiles": ["Le train", "va", "partir !"],
+            "extra": ["a", "manger !"],
+            "say": "Le train va partir !"
+          }
+        ],
+        "quiz": {
+          "en": "Le train va partir. Is it still there?",
+          "options": ["Yes, but not for long", "No, it left", "Yes, all day"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "The cathedral",
+        "words": ["vitrail", "main", "labyrinthe", "mot"],
+        "tip": "chartres",
+        "bringBack": ["cathedrale", "statue_mot"],
+        "builds": [
+          {
+            "en": "The word is in the hand.",
+            "tiles": ["Le mot", "est dans", "la main."],
+            "extra": ["le vitrail.", "est sous"],
+            "say": "Le mot est dans la main."
+          }
+        ],
+        "quiz": {"en": "Le vitrail is made of…", "options": ["coloured glass", "stone", "paper"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Keep watch",
+        "words": ["surveiller", "faites_attention"],
+        "tip": "labyrinthe",
+        "bringBack": ["il_porte", "bleu", "noir"],
+        "builds": [
+          {
+            "en": "He is wearing a blue hat.",
+            "tiles": ["Il porte", "un chapeau", "bleu."],
+            "extra": ["une main", "noir."],
+            "say": "Il porte un chapeau bleu."
+          },
+          {
+            "en": "I'm going to watch the door.",
+            "tiles": ["Je vais", "surveiller", "la porte."],
+            "extra": ["manger", "le mot."],
+            "say": "Je vais surveiller la porte."
+          }
+        ],
+        "quiz": {
+          "en": "Faites attention ! What do you do?",
+          "options": ["take care", "go to sleep", "sing"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "station": {
+      "tileset": "station",
+      "rows": ["############", "WWGWWWWWWGWW", "....CC......", "............", "pppppppppppp", "============"],
+      "sprites": [
+        {"look": "hero", "x": 4.4, "y": 3.2, "scale": 1.2},
+        {"look": "metro_agent", "x": 4.4, "y": 1.4, "scale": 1.2},
+        {"look": "tourist", "x": 8.6, "y": 3.0, "scale": 1.2}
+      ],
+      "icons": [{"name": "timetable", "x": 7.0, "y": 0.5, "size": 34}]
+    },
+    "platform": {
+      "tileset": "station",
+      "rows": ["            ", "            ", "............", "pppppppppppp", "TTDTTDTTTTF ", "============"],
+      "sky": true,
+      "sprites": [{"look": "hero", "x": 4.0, "y": 2.0, "scale": 1.2}, {"look": "shopper_f", "x": 8.0, "y": 2.0, "scale": 1.2}]
+    },
+    "nave": {
+      "tileset": "church",
+      "rows": ["############", "GWGWGWGWGWGW", "I..........I", "............", "I..........I", "............"],
+      "sprites": [
+        {"look": "ringer", "x": 4.0, "y": 2.6, "scale": 1.2},
+        {"look": "night_guard", "x": 7.4, "y": 2.6, "scale": 1.2},
+        {"look": "hero", "x": 5.6, "y": 3.6, "scale": 1.2}
+      ],
+      "icons": [{"name": "stained_glass", "x": 5.2, "y": 0.1, "size": 38}]
+    },
+    "seen": {
+      "tileset": "church",
+      "rows": ["############", "GWGWGWGWGWGW", "...S....S...", "............", "............", "............"],
+      "sprites": [
+        {"look": "blue_hat", "x": 4.0, "y": 2.4, "scale": 1.2},
+        {"look": "hero", "x": 9.4, "y": 3.8, "scale": 1.2, "flip": true}
+      ],
+      "icons": [{"name": "labyrinth", "x": 5.6, "y": 2.8, "size": 60}]
+    },
+    "statue": {
+      "tileset": "church",
+      "rows": ["############", "GWGWGWGWGWGW", "............", "............", "............", "............"],
+      "sprites": [{"look": "hero", "x": 3.4, "y": 2.8, "scale": 1.2}],
+      "icons": [{"name": "statue_hand", "x": 5.4, "y": 1.2, "size": 66}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "icon:timetable",
+        "text": "For once {name} knows where he is going. If she takes the fastest train, she can be there first!"
+      },
+      {"scene": "notebook", "text": "A railway station has its own words. Learn them quickly!"}
+    ],
+    "toStation": [
+      {
+        "scene": "station",
+        "text": "The big station is full of people and bags. A voice calls out trains.",
+        "line": {"who": "announcer", "fr": "Le prochain train pour Chartres…"}
+      }
+    ],
+    "toCathedral": [
+      {
+        "scene": "platform",
+        "text": "The train flies past fields. And there, far away over the flat land, stand two tall towers."
+      },
+      {
+        "scene": "nave",
+        "text": "Inside the cathedral it is cool and quiet. Blue light falls on the stone floor. Three guards stand by the door."
+      }
+    ],
+    "there": [
+      {
+        "scene": "seen",
+        "text": "Then, over the guard's shoulder, she sees somebody put a paper in the hand of a statue.",
+        "line": {"who": "hero", "fr": "Le voilà !", "gloss": ["le voilà = there he is"]}
+      },
+      {
+        "scene": "seen",
+        "text": "He sees her too. He runs straight across the labyrinth, and things fall out of his pockets."
+      }
+    ],
+    "toMaze": [
+      {
+        "scene": "icon:labyrinth",
+        "text": "People are walking the labyrinth in silence. Nobody crosses their path, and {name} will not do it either. She follows the long path, all the way round.",
+        "line": {"who": "walker", "fr": "Chut… Doucement.", "say": "Chute… Doucement.", "gloss": ["doucement = gently"]}
+      }
+    ],
+    "outro": [
+      {"scene": "statue", "text": "He has got away. But his paper is still in the statue's hand."},
+      {
+        "scene": "letter",
+        "text": "Pas un mot à la police !",
+        "note": "“Not a word to the police!” Now that does sound like a thief."
+      },
+      {
+        "scene": "icon:shell_grey",
+        "text": "There is sand in the fold of the paper. And a grey shell. So where is he going now?",
+        "line": {"who": "hero", "fr": "À la mer !"}
+      }
+    ]
+  },
+  "talks": {
+    "window": {
+      "board": "BILLETS",
+      "name": "The ticket window",
+      "who": "ticket",
+      "wall": "c9d6e8",
+      "face": {"hair": "5b3a1e", "hairStyle": "bun", "clothes": "2f548f", "hat": "cap", "hatColor": "1d2b53"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello and say where you want to go.",
+          "npc": {"fr": "Bonjour, Madame !"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour. Je voudrais aller à Chartres.", "next": "first"},
+            {
+              "fr": "Bonjour. Je voudrais aller au lit.",
+              "react": {"fr": "Au lit ? Vous êtes fatiguée ?", "gloss": ["fatiguée = tired"], "mood": "confused"},
+              "narr": "You want to go to Chartres."
+            },
+            {
+              "fr": "Bonsoir. Je suis le train.",
+              "react": {"fr": "Vous êtes… un train ?", "mood": "confused"},
+              "narr": "You want to go to Chartres."
+            }
+          ]
+        },
+        "first": {
+          "npc": {
+            "fr": "Il y a un train à huit heures. Mais il s'arrête partout.",
+            "gloss": ["mais = but", "il s'arrête partout = it stops everywhere"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "When does the first train leave?",
+            "options": ["at 8", "at 9", "at 10"],
+            "answer": "at 8",
+            "hint": "À huit heures.",
+            "key": "tr1",
+            "label": "Train 1 :",
+            "card": "hear"
+          },
+          "next": "arr1"
+        },
+        "arr1": {
+          "narr": "Ask when it gets there.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Il arrive à quelle heure ?", "next": "slow"},
+            {
+              "fr": "Il mange à quelle heure ?",
+              "react": {"fr": "Le train ? Il ne mange pas !", "mood": "smile"},
+              "narr": "Arriver: to arrive."
+            },
+            {
+              "fr": "Il coûte à quelle heure ?",
+              "react": {"fr": "Pardon ?", "mood": "confused"},
+              "narr": "Ask when it arrives."
+            }
+          ]
+        },
+        "slow": {
+          "npc": {"fr": "Il arrive à onze heures.", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "When does it arrive?",
+            "options": ["at 11", "at 8", "at 10"],
+            "answer": "at 11",
+            "hint": "À onze heures.",
+            "key": "tr2",
+            "label": "Train 1 arrive :",
+            "card": "hear"
+          },
+          "next": "late"
+        },
+        "late": {
+          "npc": {"fr": "Il y a un autre train. Mais il est en retard.", "gloss": ["un autre = another"], "mood": "sad"},
+          "ask": "auto",
+          "show": "late",
+          "next": "dir"
+        },
+        "dir": {
+          "npc": {"fr": "Et il y a un train direct, à neuf heures. Il arrive à dix heures.", "mood": "smile", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "When does the direct train arrive?",
+            "options": ["at 10", "at 9", "at 11"],
+            "answer": "at 10",
+            "hint": "Il arrive à dix heures.",
+            "key": "tr3",
+            "label": "Direct arrive :",
+            "card": "hear"
+          },
+          "next": "pick"
+        },
+        "pick": {
+          "narr": "Which one gets there first?",
+          "npc": {"fr": "Alors, quel train ?", "gloss": ["alors = so"]},
+          "ask": "choice",
+          "options": [
+            {"fr": "Le train direct, s'il vous plaît.", "next": "kind"},
+            {
+              "fr": "Le train de huit heures, s'il vous plaît.",
+              "react": {"fr": "Il arrive à onze heures !", "mood": "confused"},
+              "narr": "It leaves first, but it is slow. Look when each one arrives."
+            },
+            {
+              "fr": "Le train en retard, s'il vous plaît.",
+              "react": {"fr": "En retard ? Vous êtes sûre ?", "mood": "confused"},
+              "narr": "Nobody knows when that one will come!"
+            }
+          ]
+        },
+        "kind": {
+          "narr": "One way, or there and back?",
+          "npc": {"fr": "Un aller simple ou un aller-retour ?"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Un aller simple.", "next": "price"},
+            {
+              "fr": "Un aller très simple.",
+              "react": {"fr": "Simple, oui. Très simple, non !", "mood": "smile"},
+              "narr": "A one-way ticket: un aller simple."
+            },
+            {
+              "fr": "Un petit déjeuner.",
+              "react": {"fr": "Le café est là-bas.", "gloss": ["là-bas = over there"], "mood": "confused"},
+              "narr": "One way, or there and back?"
+            }
+          ]
+        },
+        "price": {
+          "npc": {"fr": "Dix-huit euros, s'il vous plaît."},
+          "ask": "pay",
+          "pay": {"amount": 18, "coins": [10, 5, 2, 1, 5, 20]},
+          "wrong": {"fr": "Non, dix-huit euros !"},
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Voie trois. Vite ! Le train va partir !", "mood": "scared"}, "ask": "end"}
+      }
+    },
+    "guards": {
+      "name": "The oldest guard",
+      "who": "old",
+      "wall": "5b6b8c",
+      "counter": false,
+      "face": {
+        "hair": "e4e7ef",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "1d2b53",
+        "clothes": "3b4a7a",
+        "moustache": true,
+        "glasses": true
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He says that nothing ever happens in Chartres. Win him over!",
+          "npc": {
+            "fr": "Un voleur ? Ici ? Il ne se passe rien ici.",
+            "en": "A thief? Here? Nothing ever happens here.",
+            "mood": "cold"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le vieux gardien",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Faites attention, s'il vous plaît !", "en": "Please be careful!"},
+              {"kind": "insist", "fr": "Il va venir ici aujourd'hui !", "en": "He is going to come here today!"},
+              {"kind": "who", "fr": "Je suis détective à Paris !", "en": "I am a detective in Paris!"}
+            ]
+          },
+          "next": "look"
+        },
+        "look": {
+          "narr": "Tell him what the man wears.",
+          "npc": {"fr": "Bon. Il est comment, cet homme ?", "gloss": ["cet homme = this man"], "mood": "curious"},
+          "ask": "build",
+          "build": {
+            "en": "He's wearing a blue hat and a black coat.",
+            "tiles": ["Il porte", "un chapeau bleu", "et un manteau noir."],
+            "extra": ["et un poisson.", "Elle mange"],
+            "say": "Il porte un chapeau bleu et un manteau noir."
+          },
+          "next": "door"
+        },
+        "door": {
+          "narr": "Put each guard in the right place.",
+          "npc": {
+            "fr": "Je vais surveiller la porte. Elle est en bas, au milieu.",
+            "gloss": ["au milieu = in the middle"],
+            "mood": "neutral"
+          },
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "autel", "x": 36, "y": 4, "w": 28, "h": 18, "label": "l'autel", "icon": "", "fixed": true},
+              {
+                "id": "vitrail",
+                "x": 4,
+                "y": 34,
+                "w": 28,
+                "h": 26,
+                "label": "le vitrail",
+                "icon": "stained_glass",
+                "fixed": false
+              },
+              {
+                "id": "lab",
+                "x": 36,
+                "y": 38,
+                "w": 28,
+                "h": 26,
+                "label": "le labyrinthe",
+                "icon": "labyrinth",
+                "fixed": true
+              },
+              {
+                "id": "statue",
+                "x": 68,
+                "y": 34,
+                "w": 28,
+                "h": 26,
+                "label": "la statue",
+                "icon": "statue",
+                "fixed": false
+              },
+              {
+                "id": "porte",
+                "x": 36,
+                "y": 76,
+                "w": 28,
+                "h": 20,
+                "label": "la porte",
+                "icon": "enter",
+                "fixed": false
+              }
+            ],
+            "answer": "porte",
+            "prompt": "Tap where this guard will stand."
+          },
+          "tip": "En bas, au milieu: the bottom, in the middle.",
+          "next": "win"
+        },
+        "win": {
+          "npc": {"who": "guard2", "fr": "Et moi, le grand vitrail bleu, à gauche !", "gloss": ["moi = me"], "mood": "smile"},
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "autel", "x": 36, "y": 4, "w": 28, "h": 18, "label": "l'autel", "icon": "", "fixed": true},
+              {
+                "id": "vitrail",
+                "x": 4,
+                "y": 34,
+                "w": 28,
+                "h": 26,
+                "label": "le vitrail",
+                "icon": "stained_glass",
+                "fixed": false
+              },
+              {
+                "id": "lab",
+                "x": 36,
+                "y": 38,
+                "w": 28,
+                "h": 26,
+                "label": "le labyrinthe",
+                "icon": "labyrinth",
+                "fixed": true
+              },
+              {
+                "id": "statue",
+                "x": 68,
+                "y": 34,
+                "w": 28,
+                "h": 26,
+                "label": "la statue",
+                "icon": "statue",
+                "fixed": false
+              },
+              {"id": "porte", "x": 36, "y": 76, "w": 28, "h": 20, "label": "la porte", "icon": "enter", "fixed": true}
+            ],
+            "answer": "vitrail",
+            "prompt": "Tap where this guard will stand."
+          },
+          "tip": "À gauche: on the left.",
+          "next": "see"
+        },
+        "see": {
+          "narr": "Wait. Who is that behind him, by the statue?",
+          "npc": {
+            "fr": "Voilà. Il ne se passe rien ici, Madame.",
+            "gloss": ["il ne se passe rien = nothing happens"],
+            "mood": "smile"
+          },
+          "ask": "choice",
+          "options": [
+            {"fr": "Regardez ! Derrière vous !", "next": "bye"},
+            {
+              "fr": "Regardez ! Le plafond !",
+              "react": {"fr": "Il est beau, oui.", "gloss": ["beau = beautiful"], "mood": "smile"},
+              "narr": "Not the ceiling! Behind him!"
+            },
+            {
+              "fr": "Regardez ! Il pleut !",
+              "react": {"fr": "Dans la cathédrale ?", "mood": "confused"},
+              "narr": "Behind him, by the statue!"
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Quoi ? Où ? Un chapeau bleu !", "mood": "scared"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "maze": {
+      "kind": "labyrinth",
+      "who": "walker",
+      "tip": "Put your finger on the path, a little ahead, and walk. It is one long path to the middle. If somebody comes, tap Pardon and they step aside.",
+      "hint": "",
+      "found": ["partition", "corde"],
+      "rings": 5,
+      "wait": {"who": "hero", "fr": "Pardon."},
+      "meet": {"fr": "Oh ! Doucement, Madame.", "gloss": ["doucement = gently"]},
+      "finds": [
+        {"at": 0.2, "icon": "music_sheet", "line": {"who": "hero", "fr": "Une page de musique ?"}},
+        {
+          "at": 0.52,
+          "icon": "guitar_string",
+          "line": {"who": "hero", "fr": "Une corde de guitare !", "gloss": ["une corde = a string"]}
+        },
+        {
+          "at": 0.85,
+          "icon": "shell_grey",
+          "line": {"who": "hero", "fr": "Un coquillage gris…", "gloss": ["un coquillage = a shell"]}
+        }
+      ],
+      "walkers": [
+        {"at": 0.36, "from": 0.3, "to": 0.46, "look": "passer_f"},
+        {"at": 0.68, "from": 0.6, "to": 0.78, "look": "priest"}
+      ],
+      "done": {"who": "hero", "fr": "Me voilà au milieu.", "gloss": ["me voilà = here I am", "au milieu = in the middle"]},
+      "doneNarr": "The way out is straight. The man is gone, but she has three clues."
+    }
+  },
+  "names": {"ticket": "The ticket seller", "old": "The oldest guard", "guard2": "Another guard", "walker": "A walker"}
+}

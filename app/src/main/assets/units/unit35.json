@@ -1,0 +1,572 @@
+{
+  "id": "unit35",
+  "number": 35,
+  "title": "The mirrors of Versailles",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "SONNETTE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "loir": "tom_low",
+    "guard": "tom",
+    "chief": "tom_high",
+    "cleaner": "siwis_low",
+    "news": "siwis_high"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "A palace",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Le château, le miroir, le plafond. Next: a tour with Loir."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Loir's tour",
+      "icon": "palace",
+      "steps": [{"story": "toTour"}, {"talk": "tour"}],
+      "done": "He was wrong about nearly everything. Next: clean and dirty."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Clean and dirty",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Sale, propre, l'éponge, à l'envers. Next: the hall is closed."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "Soap!",
+      "icon": "soap",
+      "steps": [{"story": "toHall"}, {"talk": "chief"}, {"talk": "cleaner"}],
+      "done": "Not broken, only soapy. And it is a message!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Read the mirrors",
+      "icon": "gold_mirror",
+      "steps": [{"story": "toMirrors"}, {"game": "mirrors"}, {"story": "outro"}],
+      "done": "“Apportez un chapeau.” Next: the Pont du Gard."
+    }
+  ],
+  "case": [
+    "The paper said the mirrors of Versailles were ruined. It was only soap.",
+    "The words were backwards: “Apportez un chapeau.” (Bring a hat.) That is the third message.",
+    "In a clean mirror {name} saw a blue hat behind her. When she turned round, nobody was there."
+  ],
+  "words": [
+    {"id": "chateau", "fr": "le château", "en": "the palace, the castle", "icon": "palace", "note": ""},
+    {"id": "miroir", "fr": "le miroir", "en": "the mirror", "icon": "gold_mirror", "note": ""},
+    {"id": "salle", "fr": "la salle", "en": "the hall, the big room", "icon": "hall", "note": ""},
+    {"id": "plafond", "fr": "le plafond", "en": "the ceiling", "icon": "ceiling", "note": ""},
+    {"id": "jardins", "fr": "les jardins", "en": "the gardens", "icon": "gardens", "note": ""},
+    {"id": "casse", "fr": "cassé", "en": "broken", "icon": "broken", "note": ""},
+    {"id": "sale2", "fr": "sale", "en": "dirty", "icon": "dirty", "note": "Take care: salé is salty. Sale is dirty!"},
+    {"id": "propre", "fr": "propre", "en": "clean", "icon": "clean", "note": ""},
+    {"id": "savon", "fr": "le savon", "en": "the soap", "icon": "soap", "note": ""},
+    {"id": "eponge", "fr": "l'éponge", "en": "the sponge", "icon": "sponge", "note": ""},
+    {"id": "nettoyer", "fr": "nettoyer", "en": "to clean", "icon": "cleaning", "note": ""},
+    {"id": "effacer", "fr": "effacer", "en": "to wipe away", "icon": "wipe", "note": ""},
+    {"id": "a_lenvers", "fr": "à l'envers", "en": "backwards, the wrong way round", "icon": "backwards", "note": ""},
+    {
+      "id": "on_va_nettoyer",
+      "fr": "On va nettoyer.",
+      "en": "We're going to clean.",
+      "icon": "going_to_clean",
+      "note": "On va and a second verb: about to happen."
+    }
+  ],
+  "bonus": [
+    {"id": "trone", "fr": "le trône", "en": "the throne", "icon": "throne", "note": ""},
+    {"id": "bougies_lustre", "fr": "le lustre", "en": "the chandelier", "icon": "candle", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "roisoleil",
+      "title": "The Sun King",
+      "text": "Louis XIV called himself the Sun King. He made Versailles his palace, and it is full of golden suns."
+    },
+    {
+      "id": "galerie",
+      "title": "The Hall of Mirrors",
+      "text": "La galerie des Glaces is 73 metres long and has 357 mirrors. Here une glace is not ice cream: it is an old word for a mirror."
+    },
+    {
+      "id": "dernierroi",
+      "title": "The last king here",
+      "text": "Louis XVI and Marie-Antoinette were the last king and queen to live at Versailles. They left in October 1789, in the Revolution."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "In the palace",
+        "words": ["chateau", "miroir", "salle", "plafond", "jardins"],
+        "tip": "roisoleil",
+        "bringBack": ["fontaine", "grand"],
+        "builds": [
+          {
+            "en": "The mirror is in the hall.",
+            "tiles": ["Le miroir", "est dans", "la salle."],
+            "extra": ["est sous", "les jardins."],
+            "say": "Le miroir est dans la salle."
+          }
+        ],
+        "quiz": {
+          "en": "You look up in a room. You see…",
+          "options": ["le plafond", "les jardins", "le miroir"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Broken?",
+        "words": ["casse"],
+        "tip": "dernierroi",
+        "bringBack": ["soleil", "brillant", "roi"],
+        "builds": [
+          {
+            "en": "The mirrors are broken!",
+            "tiles": ["Les miroirs", "sont", "cassés !"],
+            "extra": ["sont propres !", "Le roi"],
+            "say": "Les miroirs sont cassés !"
+          },
+          {
+            "en": "The palace is very big.",
+            "tiles": ["Le château", "est", "très grand."],
+            "extra": ["cassé.", "sont"],
+            "say": "Le château est très grand."
+          }
+        ],
+        "quiz": {
+          "en": "Un verre cassé. Can you drink from it?",
+          "options": ["No, it is broken", "Yes, it is clean", "Yes, it is full"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Dirty and clean",
+        "words": ["sale2", "propre", "savon", "eponge"],
+        "tip": "galerie",
+        "bringBack": ["eau"],
+        "builds": [
+          {
+            "en": "The sponge is dirty.",
+            "tiles": ["L'éponge", "est", "sale."],
+            "extra": ["propre.", "Le savon"],
+            "say": "L'éponge est sale."
+          }
+        ],
+        "quiz": {
+          "en": "With soap and water, dirty hands become…",
+          "options": ["propres", "sales", "cassées"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Wipe it away",
+        "words": ["nettoyer", "effacer", "a_lenvers", "on_va_nettoyer"],
+        "bringBack": ["on_va", "maintenant"],
+        "builds": [
+          {
+            "en": "We're going to clean the mirrors.",
+            "tiles": ["On va", "nettoyer", "les miroirs."],
+            "extra": ["manger", "J'ai"],
+            "say": "On va nettoyer les miroirs."
+          },
+          {
+            "en": "The word is backwards!",
+            "tiles": ["Le mot", "est", "à l'envers !"],
+            "extra": ["propre !", "sous"],
+            "say": "Le mot est à l'envers !"
+          }
+        ],
+        "quiz": {
+          "en": "On va effacer le message. Is the message still there?",
+          "options": ["Yes, for now", "No, it is gone"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "gate": {
+      "tileset": "palace",
+      "rows": ["            ", "WGWGWGWGWGWG", ",,,,,..,,,,,", ",,f,,..,,f,,", ",,,,,..,,,,,", ",,,,,..,,,,,"],
+      "sky": true,
+      "sprites": [{"look": "hero", "x": 4.8, "y": 3.6, "scale": 1.2}, {"look": "king", "x": 6.2, "y": 3.8, "scale": 1.0}],
+      "icons": [{"name": "sun_king", "x": 5.4, "y": 0.1, "size": 26}]
+    },
+    "room": {
+      "tileset": "palace",
+      "rows": ["WWWWWWWWWWWW", "WGWMWWGWWMWG", "............", "....rrrr....", "....rrrr....", "............"],
+      "sprites": [
+        {"look": "king", "x": 5.4, "y": 2.4, "scale": 1.1},
+        {"look": "night_guard", "x": 8.8, "y": 2.6, "scale": 1.2},
+        {"look": "hero", "x": 3.0, "y": 3.2, "scale": 1.2}
+      ],
+      "icons": [{"name": "throne", "x": 5.2, "y": 0.6, "size": 38}]
+    },
+    "mirrors": {
+      "tileset": "palace",
+      "rows": ["WWCWWCWWCWWC", "WMWMWMWMWMWM", "............", "............", "............", "............"],
+      "sprites": [{"look": "attendant", "x": 7.4, "y": 2.2, "scale": 1.2}, {"look": "hero", "x": 4.4, "y": 3.0, "scale": 1.2}],
+      "icons": [{"name": "backwards", "x": 2.9, "y": 1.0, "size": 20}, {"name": "backwards", "x": 6.9, "y": 1.0, "size": 20}]
+    },
+    "clean": {
+      "tileset": "palace",
+      "rows": ["WWCWWCWWCWWC", "WMWMWMWMWMWM", "............", "............", "............", "......R....."],
+      "sprites": [
+        {"look": "hero", "x": 3.4, "y": 3.0, "scale": 1.2},
+        {"look": "night_guard", "x": 6.0, "y": 2.6, "scale": 1.2},
+        {"look": "night_guard", "x": 7.4, "y": 2.6, "scale": 1.2},
+        {"look": "king", "x": 9.8, "y": 3.8, "scale": 1.0}
+      ]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "icon:front_page",
+        "text": "The next paper is worse.",
+        "line": {
+          "who": "news",
+          "fr": "« Les miroirs de Versailles sont perdus ! »",
+          "say": "Les miroirs de Versailles sont perdus !",
+          "gloss": ["perdus = here: ruined"]
+        }
+      },
+      {
+        "scene": "people",
+        "people": [{"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"}],
+        "text": "King Loir XVI is so upset that his whiskers shake. He insists on coming along.",
+        "line": {"who": "loir", "fr": "Versailles ? C'est ma maison !", "gloss": ["ma maison = my house"]}
+      }
+    ],
+    "toTour": [
+      {
+        "scene": "gate",
+        "text": "Versailles is a palace just outside Paris, with gardens as big as a town. Loir walks in as if he owned it."
+      }
+    ],
+    "toHall": [
+      {
+        "scene": "room",
+        "text": "The Hall of Mirrors is closed. A rope hangs across the door, and in front of it stands the head of the guards."
+      }
+    ],
+    "toMirrors": [
+      {
+        "scene": "mirrors",
+        "text": "Big white letters run over mirror after mirror. And they are all the wrong way round!"
+      },
+      {
+        "scene": "icon:gold_mirror",
+        "text": "Opposite each mirror hangs another one. In that one, backwards letters turn the right way."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "clean",
+        "text": "The mirrors shine again. The guards clap.",
+        "line": {"who": "chief", "fr": "Merci, Madame ! Bravo !"}
+      },
+      {
+        "scene": "clean",
+        "text": "Only one thing is left to do. Loir has climbed over a rope to sit on a very old chair.",
+        "line": {"who": "loir", "fr": "Mais c'est ma chaise !", "gloss": ["mais = but", "ma chaise = my chair"]}
+      },
+      {
+        "scene": "icon:blue_hat",
+        "text": "And the man in the blue hat? Three messages now: “Look for me!” “One more week.” “Bring a hat.” What does he want?"
+      }
+    ]
+  },
+  "talks": {
+    "tour": {
+      "name": "King Loir XVI",
+      "who": "loir",
+      "wall": "e9dcc0",
+      "counter": false,
+      "face": {"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"},
+      "start": "a",
+      "nodes": {
+        "a": {
+          "narr": "Tell him what it is.",
+          "npc": {"fr": "Regardez en haut ! Qu'est-ce que c'est ?", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "C'est le plafond.", "next": "ceiling"},
+            {
+              "fr": "C'est le trottoir.",
+              "react": {"fr": "Le trottoir ? En haut ?", "mood": "confused"},
+              "narr": "Look where he points: up!"
+            },
+            {
+              "fr": "C'est la fontaine.",
+              "react": {"fr": "Une fontaine ? Dans la salle ?", "mood": "confused"},
+              "narr": "Look where he points: up!"
+            }
+          ],
+          "show": "ceiling"
+        },
+        "ceiling": {
+          "npc": {"fr": "Oui ! J'ai peint le plafond, moi !", "gloss": ["j'ai peint = I painted"], "mood": "smile"},
+          "ask": "auto",
+          "next": "no1"
+        },
+        "no1": {
+          "narr": "A guard coughs politely.",
+          "npc": {"who": "guard", "fr": "Euh… Non, Monsieur. C'est un grand artiste.", "gloss": ["un artiste = an artist"]},
+          "ask": "auto",
+          "next": "b"
+        },
+        "b": {
+          "narr": "And this?",
+          "npc": {"fr": "Et ça ? Qui est ce beau roi ?", "gloss": ["ça = that", "beau = handsome"], "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "C'est un miroir.", "next": "mirror"},
+            {
+              "fr": "C'est une fenêtre.",
+              "react": {"fr": "Une fenêtre ? Mais je vois un beau roi !", "gloss": ["je vois = I see"], "mood": "smile"},
+              "narr": "He sees himself in it!"
+            },
+            {
+              "fr": "C'est une porte.",
+              "react": {"fr": "Aïe ! Non, ce n'est pas une porte.", "gloss": ["aïe = ouch"], "mood": "sad"},
+              "narr": "He walked into it. He sees himself in it!"
+            }
+          ],
+          "show": "gold_mirror"
+        },
+        "mirror": {
+          "npc": {"fr": "Un miroir ! J'ai acheté tous les miroirs !", "gloss": ["tous = all"], "mood": "smile"},
+          "ask": "auto",
+          "next": "no2"
+        },
+        "no2": {
+          "npc": {
+            "who": "guard",
+            "fr": "Non, Monsieur. C'est le roi Louis XIV.",
+            "say": "Non, Monsieur. C'est le roi Louis quatorze."
+          },
+          "ask": "auto",
+          "next": "c"
+        },
+        "c": {
+          "narr": "He points out of the window.",
+          "npc": {"fr": "Et là, dehors ?", "gloss": ["dehors = outside"]},
+          "ask": "choice",
+          "options": [
+            {"fr": "Ce sont les jardins.", "next": "gardens"},
+            {
+              "fr": "Ce sont les cuisines.",
+              "react": {"fr": "Des cuisines avec des arbres ?", "mood": "confused"},
+              "narr": "Look outside: trees, paths, fountains."
+            },
+            {
+              "fr": "C'est la gare.",
+              "react": {"fr": "La gare ? Il n'y a pas de train !", "gloss": ["un train = a train"], "mood": "confused"},
+              "narr": "Look outside: trees, paths, fountains."
+            }
+          ],
+          "show": "gardens"
+        },
+        "gardens": {
+          "npc": {"fr": "Mes jardins ! Avec ma fontaine !", "gloss": ["mes = my", "ma = my"], "mood": "smile"},
+          "ask": "auto",
+          "next": "chair"
+        },
+        "chair": {
+          "npc": {"fr": "Oh ! Et ça, c'est ma chaise !", "gloss": ["ma chaise = my chair"], "mood": "smile"},
+          "ask": "fact",
+          "fact": {
+            "prompt": "What does Loir think is his?",
+            "options": ["the chair", "the door", "the guard"],
+            "answer": "the chair",
+            "hint": "C'est ma chaise !",
+            "key": "v1",
+            "label": "Loir :",
+            "card": "hear"
+          },
+          "next": "no3"
+        },
+        "no3": {
+          "npc": {
+            "who": "guard",
+            "fr": "Non, Monsieur ! Ne touchez pas ! C'est la chaise de la reine !",
+            "gloss": ["ne touchez pas = don't touch"]
+          },
+          "ask": "auto",
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Pff. C'était ma chaise.", "gloss": ["c'était = it was"], "mood": "sad"}, "ask": "end"}
+      }
+    },
+    "chief": {
+      "name": "The head of the guards",
+      "who": "chief",
+      "wall": "e9dcc0",
+      "counter": false,
+      "face": {
+        "hair": "33302e",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "1d2b53",
+        "clothes": "3b4a7a",
+        "moustache": true,
+        "scarf": "f2b233"
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He has closed the hall, and he will not open it. Win him over!",
+          "npc": {
+            "fr": "La salle est fermée ! Revenez demain !",
+            "en": "The hall is closed! Come back tomorrow!",
+            "mood": "cold"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le chef des gardiens",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Je peux entrer, s'il vous plaît ?", "en": "May I go in, please?"},
+              {"kind": "insist", "fr": "Je veux voir les miroirs !", "en": "I want to see the mirrors!"},
+              {"kind": "who", "fr": "Je suis la détective du journal !", "en": "I am the detective from the paper!"}
+            ]
+          },
+          "next": "broken"
+        },
+        "broken": {
+          "npc": {
+            "fr": "Entrez, Madame. Les miroirs sont blancs ! Ils ne sont pas cassés. Ils sont sales !",
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is wrong with the mirrors?",
+            "options": ["they are dirty", "they are broken", "they are gone"],
+            "answer": "they are dirty",
+            "hint": "Ils sont sales !",
+            "key": "v2",
+            "label": "Les miroirs :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "On va nettoyer. Voilà la dame avec l'éponge.", "mood": "neutral"}, "ask": "end"}
+      }
+    },
+    "cleaner": {
+      "name": "The cleaner",
+      "who": "cleaner",
+      "wall": "e9dcc0",
+      "counter": false,
+      "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "9fd3f2", "scarf": "ffffff"},
+      "start": "touch",
+      "nodes": {
+        "touch": {
+          "narr": "The cleaner lifts her sponge. Touch the white marks first. What is it?",
+          "npc": {"fr": "Bon ! On va nettoyer. Un, deux…", "mood": "busy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "C'est du savon !", "next": "wait"},
+            {
+              "fr": "C'est du chocolat !",
+              "react": {"fr": "Du chocolat blanc ? Hmm, non.", "mood": "confused"},
+              "narr": "It is white, and it smells clean."
+            },
+            {
+              "fr": "C'est de la neige !",
+              "react": {"fr": "De la neige ? Dans la salle ?", "mood": "confused"},
+              "narr": "It is white, and it smells clean."
+            }
+          ]
+        },
+        "wait": {
+          "narr": "Stop her, quickly!",
+          "npc": {
+            "fr": "Du savon ? Alors, c'est facile. Trois !",
+            "gloss": ["alors = then", "facile = easy"],
+            "mood": "smile"
+          },
+          "ask": "build",
+          "build": {
+            "en": "Wait! It's a message!",
+            "tiles": ["Attendez !", "C'est", "un message !"],
+            "extra": ["Merci !", "une éponge"],
+            "say": "Attendez ! C'est un message !"
+          },
+          "next": "why"
+        },
+        "why": {
+          "narr": "She cannot read it. Tell her why.",
+          "npc": {"fr": "Un message ? Je ne peux pas lire ça !", "gloss": ["je ne peux pas = I cannot"], "mood": "confused"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Les lettres sont à l'envers.", "next": "bye"},
+            {
+              "fr": "Les lettres sont en anglais.",
+              "react": {"fr": "En anglais ? Non, regardez !", "mood": "confused"},
+              "narr": "Look: every letter faces the wrong way."
+            },
+            {
+              "fr": "Les lettres sont en or.",
+              "react": {"fr": "En or ? Non, en savon !", "mood": "smile"},
+              "narr": "Look: every letter faces the wrong way."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {
+            "fr": "Ah oui ! Lisez vite. Après, on nettoie !",
+            "gloss": ["lisez = read", "on nettoie = we clean"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "mirrors": {
+      "kind": "mirror",
+      "who": "cleaner",
+      "tip": "Walk along the hall with the arrows. The words are backwards! Look in the opposite mirror to turn them round.",
+      "hint": "",
+      "found": ["trone", "bougies_lustre"],
+      "hintRead": "Read all five pieces.",
+      "hintOrder": "Put the pieces in order.",
+      "hintWipe": "Now wipe the mirror clean with your finger.",
+      "chunks": ["APPOR", "TEZ", "UN", "CHA", "PEAU"],
+      "places": [2, 4, 0, 3, 1],
+      "look": {"who": "hero", "fr": "Dans l'autre miroir…", "gloss": ["l'autre = the other"]},
+      "wrong": {"fr": "Non, ce n'est pas l'ordre.", "gloss": ["l'ordre = the order"]},
+      "message": {"who": "hero", "fr": "« Apportez un chapeau. »", "say": "Apportez un chapeau.", "gloss": ["apportez = bring"]},
+      "messageNarr": "Bring a hat? Now the mirror can be cleaned.",
+      "done": {"who": "hero", "fr": "Un chapeau bleu ! Derrière moi !", "gloss": ["moi = me"]},
+      "doneNarr": "She turns round. Nobody is there."
+    }
+  },
+  "names": {
+    "loir": "King Loir XVI",
+    "guard": "A guard",
+    "chief": "The head of the guards",
+    "cleaner": "The cleaner",
+    "news": "The newspaper seller"
+  }
+}

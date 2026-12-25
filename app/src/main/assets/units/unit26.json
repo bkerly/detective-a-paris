@@ -1,0 +1,643 @@
+{
+  "id": "unit26",
+  "number": 26,
+  "title": "A letter to Père Noël",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "SAPIN",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "noisette": "siwis_high",
+    "clerk": "tom_high",
+    "postwoman": "siwis_low",
+    "petit": "siwis_low",
+    "max": "tom",
+    "blanc": "tom_low",
+    "lea": "siwis_high",
+    "duval": "siwis_low",
+    "noir": "tom"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Writing a letter",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La lettre, l'enveloppe, le timbre. Next: Noisette's letter."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Noisette writes",
+      "icon": "writing_paper",
+      "steps": [{"story": "toLetter"}, {"talk": "letter"}],
+      "done": "A fine letter. Next: words for the post office."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "The post office",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La poste, envoyer, il manque. Next: the post office."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The lost sack",
+      "icon": "post_office",
+      "steps": [{"story": "toPost"}, {"talk": "post"}],
+      "done": "A whole sack of letters is gone! She will help with the post."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Six letters",
+      "icon": "mailbox",
+      "steps": [{"story": "toRound"}, {"game": "round"}, {"story": "outro"}],
+      "done": "Five letters found their doors. One did not. Next: the man in red."
+    }
+  ],
+  "case": [
+    "At the post office a whole sack of letters to Père Noël has vanished.",
+    "The thief left a walnut, wrapped in a blank gold paper.",
+    "The clerk saw a man in red with a white beard.",
+    "One letter has no real address: “Le roi, sous les toits, Paris.” {name} keeps it safe."
+  ],
+  "words": [
+    {"id": "lettre", "fr": "la lettre", "en": "the letter", "icon": "letter", "note": ""},
+    {"id": "enveloppe", "fr": "l'enveloppe", "en": "the envelope", "icon": "envelope", "note": ""},
+    {"id": "timbre", "fr": "le timbre", "en": "the stamp", "icon": "stamp", "note": ""},
+    {
+      "id": "adresse",
+      "fr": "l'adresse",
+      "en": "the address",
+      "icon": "address",
+      "note": "The number, the street and the town."
+    },
+    {
+      "id": "cher_pn",
+      "fr": "Cher Père Noël",
+      "en": "Dear Father Christmas",
+      "icon": "santa",
+      "note": "Cher means dear. It also means costly!"
+    },
+    {
+      "id": "sage",
+      "fr": "J'ai été sage.",
+      "en": "I have been good.",
+      "icon": "halo",
+      "note": "Learn it whole. Children write it to Père Noël."
+    },
+    {"id": "jouet", "fr": "le jouet", "en": "the toy", "icon": "toy", "note": ""},
+    {"id": "poste", "fr": "la poste", "en": "the post office", "icon": "post_office", "note": ""},
+    {
+      "id": "factrice",
+      "fr": "la factrice",
+      "en": "the postwoman",
+      "icon": "postwoman",
+      "note": "A man is le facteur."
+    },
+    {"id": "boite_lettres", "fr": "la boîte aux lettres", "en": "the letterbox", "icon": "mailbox", "note": ""},
+    {"id": "envoyer", "fr": "envoyer", "en": "to send", "icon": "send", "note": ""},
+    {
+      "id": "il_manque",
+      "fr": "Il manque…",
+      "en": "… is missing",
+      "icon": "missing",
+      "note": "Il manque un sac: a bag is missing.",
+      "say": "Il manque"
+    },
+    {"id": "noix", "fr": "la noix", "en": "the walnut", "icon": "walnut", "note": ""},
+    {
+      "id": "jai_perdu",
+      "fr": "J'ai perdu…",
+      "en": "I lost…",
+      "icon": "lost",
+      "note": "Learn it whole.",
+      "say": "J'ai perdu"
+    }
+  ],
+  "bonus": [
+    {
+      "id": "sous_toits",
+      "fr": "sous les toits",
+      "en": "under the roofs",
+      "icon": "roof",
+      "note": "The small rooms at the very top of a house."
+    },
+    {
+      "id": "troisieme_et",
+      "fr": "le troisième étage",
+      "en": "the third floor",
+      "icon": "floor3",
+      "note": "Three floors above the ground floor."
+    }
+  ],
+  "tips": [
+    {
+      "id": "libourne",
+      "title": "Letters to Père Noël",
+      "text": "Children in France write to Père Noël and get an answer. More than a million letters go to his office in the town of Libourne each season."
+    },
+    {
+      "id": "lutins",
+      "title": "Les lutins",
+      "text": "About sixty helpers, called lutins, open the letters in Libourne. Un lutin is an elf."
+    },
+    {
+      "id": "etages",
+      "title": "Counting floors",
+      "text": "In France the floor at street level is le rez-de-chaussée. The first floor, le premier étage, is one flight up."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "The letter",
+        "words": ["lettre", "enveloppe", "timbre", "adresse"],
+        "bringBack": ["ecrire", "sur"],
+        "builds": [
+          {
+            "en": "The stamp is on the envelope.",
+            "tiles": ["Le timbre", "est sur", "l'enveloppe."],
+            "extra": ["est sous", "la lettre."],
+            "say": "Le timbre est sur l'enveloppe."
+          }
+        ],
+        "quiz": {
+          "en": "What do you stick on the envelope?",
+          "options": ["le timbre", "la lettre", "le jouet"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Dear Père Noël",
+        "words": ["cher_pn", "sage", "jouet"],
+        "tip": "libourne",
+        "bringBack": ["je_voudrais", "svp"],
+        "builds": [
+          {
+            "en": "I would like a toy, please.",
+            "tiles": ["Je voudrais", "un jouet,", "s'il vous plaît."],
+            "extra": ["une adresse,", "J'ai peur"],
+            "say": "Je voudrais un jouet, s'il vous plaît."
+          }
+        ],
+        "quiz": {
+          "en": "J'ai été sage. What do you tell Père Noël?",
+          "options": ["I have been good", "I have been cold", "I have been late"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "At the post office",
+        "words": ["poste", "factrice", "boite_lettres", "envoyer"],
+        "tip": "lutins",
+        "bringBack": ["rue", "pour_aller"],
+        "builds": [
+          {
+            "en": "I would like to send a letter.",
+            "tiles": ["Je voudrais", "envoyer", "une lettre."],
+            "extra": ["manger", "la poste."],
+            "say": "Je voudrais envoyer une lettre."
+          }
+        ],
+        "quiz": {"en": "La factrice brings…", "options": ["letters", "bread", "trees"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Something is missing",
+        "words": ["il_manque", "noix", "jai_perdu"],
+        "tip": "etages",
+        "bringBack": ["rouge", "blanc", "etage"],
+        "builds": [
+          {
+            "en": "A bag is missing!",
+            "tiles": ["Il manque", "un sac !"],
+            "extra": ["J'ai perdu", "une noix !"],
+            "say": "Il manque un sac !"
+          },
+          {
+            "en": "I lost the address.",
+            "tiles": ["J'ai perdu", "l'adresse."],
+            "extra": ["Il manque", "le timbre."],
+            "say": "J'ai perdu l'adresse."
+          }
+        ],
+        "quiz": {
+          "en": "Il manque un timbre. What do you need?",
+          "options": ["a stamp", "a toy", "a walnut"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "room": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "....SS......", "............", "............"],
+      "sprites": [{"look": "hero", "x": 3.0, "y": 3.0, "scale": 1.2}, {"look": "noisette", "x": 6.4, "y": 3.2, "scale": 0.9}],
+      "icons": [{"name": "writing_paper", "x": 4.6, "y": 2.5, "size": 22}, {"name": "fir", "x": 9.0, "y": 0.8, "size": 58}]
+    },
+    "post": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", "....CCCC....", "............", "............", "bb.........."],
+      "signs": [{"x": 4.2, "y": 0.35, "text": "LA POSTE", "dir": ""}],
+      "sprites": [{"look": "post_clerk", "x": 5.4, "y": 1.5, "scale": 1.2}, {"look": "hero", "x": 5.4, "y": 3.4, "scale": 1.2}],
+      "icons": [{"name": "walnut", "x": 6.8, "y": 1.8, "size": 15}]
+    },
+    "street": {
+      "tileset": "snow",
+      "rows": ["WGWWDWWGWWDW", "............", "............", ".......L....", "............", "............"],
+      "sprites": [{"look": "hero", "x": 4.0, "y": 2.4, "scale": 1.2}, {"look": "postwoman", "x": 8.0, "y": 2.4, "scale": 1.2}],
+      "icons": [{"name": "mailbox", "x": 0.7, "y": 1.2, "size": 40}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "room",
+        "text": "Noisette came to Paris inside the tree, all the way from the forest. She has never written to Père Noël, and she wants to.",
+        "line": {"who": "noisette", "fr": "Je veux écrire une lettre !", "gloss": ["je veux = I want"]}
+      },
+      {"scene": "notebook", "text": "A letter needs its own words. {name} opens her notebook."}
+    ],
+    "toLetter": [
+      {
+        "scene": "room",
+        "text": "Noisette sits on the inkpot. {name} holds the pen. Together they will write the letter."
+      }
+    ],
+    "toPost": [
+      {
+        "scene": "post",
+        "text": "At the post office nobody is waiting, but the clerk does not look up. He is counting stamps, and his hands shake."
+      }
+    ],
+    "toRound": [
+      {
+        "scene": "street",
+        "text": "The post office is short of hands. {name} takes six letters and a big yellow bag. It has begun to snow.",
+        "line": {"who": "postwoman", "fr": "Merci, Madame ! Lisez bien l'adresse !", "gloss": ["lisez bien = read carefully"]}
+      }
+    ],
+    "outro": [
+      {
+        "scene": "icon:seal",
+        "text": "One letter is left. On the front: “Le roi, sous les toits, Paris.” The king, under the roofs? There is a small red seal on the back.",
+        "line": {"who": "hero", "fr": "Il n'y a pas de roi à Paris…"}
+      },
+      {
+        "scene": "icon:sack_letters",
+        "text": "{name} keeps the letter safe. Then she thinks about the other letters. Who takes a sack of letters to Père Noël? A man in red, with a white beard?"
+      },
+      {"scene": "icon:walnut", "text": "And who leaves a walnut?"}
+    ]
+  },
+  "talks": {
+    "letter": {
+      "name": "Noisette",
+      "who": "noisette",
+      "wall": "c9b48e",
+      "face": {"kind": "mouse", "skin": "c09468", "hat": "cap", "hatColor": "3a9e6a", "clothes": "d9534f"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "npc": {
+            "fr": "Bonjour ! Je veux écrire au Père Noël. Vous aidez ?",
+            "gloss": ["je veux = I want"],
+            "mood": "smile"
+          },
+          "ask": "auto",
+          "next": "dear"
+        },
+        "dear": {
+          "narr": "How does the letter begin?",
+          "ask": "build",
+          "build": {
+            "en": "Dear Père Noël,",
+            "tiles": ["Cher", "Père Noël,"],
+            "extra": ["Madame,", "Bonsoir"],
+            "say": "Cher Père Noël,"
+          },
+          "next": "good"
+        },
+        "good": {
+          "narr": "What comes next? Children tell him this first.",
+          "npc": {"fr": "Ooh ! Et après ?", "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "J'ai été sage.", "next": "wish"},
+            {
+              "fr": "J'ai perdu.",
+              "react": {"fr": "Non ! Je n'ai pas perdu !", "gloss": ["je n'ai pas perdu = I did not lose"], "mood": "confused"},
+              "narr": "She wants to say she has been good."
+            },
+            {
+              "fr": "J'ai très faim.",
+              "react": {"fr": "Un peu… Mais pas dans la lettre !", "gloss": ["mais = but"], "mood": "shy"},
+              "narr": "She wants to say she has been good."
+            }
+          ]
+        },
+        "wish": {
+          "narr": "What should Noisette ask for? You choose.",
+          "npc": {"fr": "J'ai été sage ! Oui ! Et maintenant, un jouet ?", "mood": "smile"},
+          "ask": "choice",
+          "any": true,
+          "options": [
+            {"fr": "Je voudrais un petit vélo.", "next": "bike"},
+            {"fr": "Je voudrais un livre.", "next": "book"},
+            {"fr": "Je voudrais une écharpe rouge.", "next": "scarf"}
+          ]
+        },
+        "bike": {
+          "npc": {"fr": "Un petit vélo ! Oh oui ! Pour aller très vite !", "mood": "smile"},
+          "ask": "auto",
+          "show": "bike_blue",
+          "next": "please"
+        },
+        "book": {
+          "npc": {"fr": "Un livre ! Oh oui ! Avec des chats gentils !", "mood": "smile"},
+          "ask": "auto",
+          "show": "read",
+          "next": "please"
+        },
+        "scarf": {
+          "npc": {"fr": "Une écharpe rouge ! Oh oui ! J'ai froid !", "gloss": ["j'ai froid = I am cold"], "mood": "smile"},
+          "ask": "auto",
+          "show": "scarf",
+          "next": "please"
+        },
+        "please": {
+          "narr": "Finish the letter politely.",
+          "ask": "build",
+          "build": {
+            "en": "Thank you, Père Noël!",
+            "tiles": ["Merci,", "Père Noël !"],
+            "extra": ["Au voleur,", "Pardon,"],
+            "say": "Merci, Père Noël !"
+          },
+          "next": "env"
+        },
+        "env": {
+          "narr": "The letter is done. What does it go into?",
+          "npc": {"fr": "Voilà la lettre ! Et maintenant ?", "mood": "smile"},
+          "ask": "give",
+          "items": ["envelope", "stamp", "walnut"],
+          "answer": "envelope",
+          "wrong": {"fr": "Non, pas ça !", "mood": "cold"},
+          "next": "stamp"
+        },
+        "stamp": {
+          "narr": "And what goes on the envelope?",
+          "npc": {"fr": "L'enveloppe ! Et il manque… ?", "mood": "curious"},
+          "ask": "give",
+          "items": ["loupe", "stamp", "key"],
+          "answer": "stamp",
+          "wrong": {"fr": "Non, pas ça !", "mood": "cold"},
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Le timbre ! Merci ! À la poste, vite !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "post": {
+      "board": "LA POSTE",
+      "name": "The clerk",
+      "who": "clerk",
+      "wall": "f2d04a",
+      "face": {"hair": "b5484d", "hairStyle": "short", "clothes": "f7c531", "scarf": "1d2b53"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The clerk will not stop counting his stamps. Win him over!",
+          "npc": {
+            "fr": "Cent un timbres… cent deux timbres… Chut !",
+            "say": "Cent un timbres… cent deux timbres… Chute !",
+            "en": "A hundred and one stamps… a hundred and two… Shh!",
+            "mood": "busy"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le postier",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Je voudrais envoyer une lettre !", "en": "I would like to send a letter!"},
+              {"kind": "insist", "fr": "C'est pour le Père Noël !", "en": "It is for Père Noël!"},
+              {
+                "kind": "who",
+                "fr": "Je suis détective. Il y a un problème ?",
+                "en": "I am a detective. Is there a problem?"
+              }
+            ]
+          },
+          "next": "lost"
+        },
+        "lost": {
+          "npc": {
+            "fr": "Le Père Noël ? Oh, Madame… J'ai perdu un sac ! Un sac de lettres pour le Père Noël !",
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What did the clerk lose?",
+            "options": ["a sack of letters", "his stamps", "a walnut"],
+            "answer": "a sack of letters",
+            "hint": "J'ai perdu un sac !",
+            "key": "post1",
+            "label": "Il manque :",
+            "card": "hear"
+          },
+          "next": "nut"
+        },
+        "nut": {
+          "narr": "Ask what that is on the counter.",
+          "npc": {"fr": "Ici, il y a une petite chose…", "gloss": ["une chose = a thing"], "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Qu'est-ce que c'est ?", "next": "walnut"},
+            {
+              "fr": "C'est combien ?",
+              "react": {"fr": "La noix ? Elle n'est pas à moi !", "gloss": ["pas à moi = not mine"], "mood": "confused"},
+              "narr": "Ask what it is."
+            },
+            {
+              "fr": "Qui est-ce ?",
+              "react": {"fr": "Ce n'est pas une personne…", "mood": "confused"},
+              "narr": "It is a thing. Ask what it is."
+            }
+          ],
+          "show": "walnut"
+        },
+        "walnut": {
+          "narr": "A gold paper with no words on it, just like the one on the tree.",
+          "npc": {
+            "fr": "C'est une noix. Avec un papier en or. Mais il n'y a pas de mots…",
+            "gloss": ["en or = gold", "mais = but", "les mots = the words"]
+          },
+          "ask": "auto",
+          "next": "who"
+        },
+        "who": {
+          "narr": "Ask who was here.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Qui était ici ?", "next": "man"},
+            {
+              "fr": "Où était le chat ?",
+              "react": {"fr": "Le chat ? Quel chat ?", "mood": "confused"},
+              "narr": "Ask who was here."
+            },
+            {
+              "fr": "Pourquoi une noix ?",
+              "react": {"fr": "Je ne sais pas !", "gloss": ["je ne sais pas = I don't know"], "mood": "sad"},
+              "narr": "Good question. But first ask who was here."
+            }
+          ]
+        },
+        "man": {
+          "npc": {
+            "fr": "Un homme en rouge, avec une barbe blanche !",
+            "gloss": ["une barbe = a beard"],
+            "mood": "scared",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Who did he see?",
+            "options": ["a man in red with a white beard", "a woman in blue", "a boy with a walnut"],
+            "answer": "a man in red with a white beard",
+            "hint": "Un homme en rouge, avec une barbe blanche.",
+            "key": "post2",
+            "label": "Suspect :",
+            "card": "hear"
+          },
+          "next": "help"
+        },
+        "help": {
+          "narr": "The post is late. Offer to help.",
+          "npc": {"fr": "Et il y a six lettres ici. Et il manque une factrice !", "mood": "sad"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Je peux aider ?", "next": "bye"},
+            {
+              "fr": "Je peux dormir ici ?",
+              "react": {"fr": "Dormir ? Non ! Il y a trop de lettres !", "mood": "confused"},
+              "narr": "Offer to help him."
+            },
+            {
+              "fr": "Je peux manger la noix ?",
+              "react": {"fr": "Non ! C'est important !", "mood": "scared"},
+              "narr": "Do not eat the clue! Offer to help."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Oh oui, merci ! Voilà six lettres !", "mood": "smile"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "round": {
+      "kind": "post",
+      "who": "hero",
+      "tip": "Read the address on each letter. Find the street, then the number, then the floor.",
+      "hint": "",
+      "found": ["troisieme_et", "sous_toits"],
+      "wrong": {"fr": "Non, ce n'est pas ici."},
+      "done": {"fr": "Cinq lettres ! Et la sixième ?", "gloss": ["la sixième = the sixth"]},
+      "doneNarr": "Five people are happy. But what about the last letter?",
+      "letters": [
+        {
+          "to": ["Madame Petit", "12, rue de la Paix", "1er étage"],
+          "street": "rue de la Paix",
+          "streets": ["rue de la Paix", "rue de Rivoli", "rue du Bac"],
+          "no": 12,
+          "nos": [2, 12, 20, 22],
+          "floor": 1,
+          "stamp": "d9534f",
+          "read": {"fr": "Madame Petit, douze, rue de la Paix, premier étage."},
+          "thanks": {"who": "petit", "fr": "Une lettre ! Merci, Madame !", "mood": "smile"},
+          "face": {"hair": "8a8a8a", "hairStyle": "bun", "clothes": "7c3f8c"}
+        },
+        {
+          "to": ["Monsieur Max", "6, rue du Chat", "3e étage"],
+          "street": "rue du Chat",
+          "streets": ["rue du Pont", "rue du Chat", "rue du Champ"],
+          "no": 6,
+          "nos": [6, 16, 10, 60],
+          "floor": 3,
+          "stamp": "3f6db5",
+          "read": {"fr": "Monsieur Max, six, rue du Chat, troisième étage."},
+          "thanks": {
+            "who": "max",
+            "fr": "Pour moi ? Merci beaucoup !",
+            "gloss": ["pour moi = for me", "beaucoup = here: very much"]
+          },
+          "face": {"hair": "33302e", "hairStyle": "short", "clothes": "f08a3c", "glasses": true}
+        },
+        {
+          "to": ["Monsieur Blanc", "15, quai du Louvre", "rez-de-chaussée"],
+          "street": "quai du Louvre",
+          "streets": ["quai du Louvre", "rue du Louvre", "place du Marché"],
+          "no": 15,
+          "nos": [5, 50, 15, 13],
+          "floor": 0,
+          "stamp": "3a9e6a",
+          "read": {"fr": "Monsieur Blanc, quinze, quai du Louvre, rez-de-chaussée."},
+          "thanks": {"who": "blanc", "fr": "Ah ! Enfin ! Bonne journée !", "gloss": ["enfin = at last"]},
+          "face": {
+            "hair": "8a8a8a",
+            "hairStyle": "short",
+            "hat": "cap",
+            "hatColor": "5b3a1e",
+            "clothes": "6b4a2f",
+            "moustache": true
+          }
+        },
+        {
+          "to": ["Léa Moreau", "42, rue des Bons-Enfants"],
+          "street": "rue des Bons-Enfants",
+          "streets": ["rue des Blancs-Manteaux", "rue des Bons-Enfants", "rue des Petits-Champs"],
+          "no": 42,
+          "nos": [24, 42, 14, 40],
+          "floor": 4,
+          "stamp": "f2b233",
+          "read": {"fr": "Léa Moreau, quarante-deux, rue des Bons-Enfants."},
+          "floorLine": {"who": "blanc", "fr": "Léa ? Elle est au quatrième étage !", "gloss": ["quatrième = fourth"]},
+          "thanks": {"who": "lea", "fr": "C'est du Père Noël ? Oh, merci !"},
+          "face": {"hair": "e8c55a", "hairStyle": "long", "clothes": "f3b9b5"}
+        },
+        {
+          "to": ["Madame Duval", "31, rue Saint-Honoré"],
+          "street": "rue Saint-Honoré",
+          "streets": ["rue Saint-Denis", "rue Saint-Jacques", "rue Saint-Honoré"],
+          "no": 31,
+          "nos": [13, 30, 31, 33],
+          "floor": 2,
+          "stamp": "7c3f8c",
+          "read": {"fr": "Madame Duval, trente et un, rue Saint-Honoré."},
+          "floorLine": {"who": "max", "fr": "Madame Duval ? Au deuxième étage. Elle danse !"},
+          "thanks": {"who": "duval", "fr": "Plié ! Une lettre ! Merci !"},
+          "face": {"hair": "8a8a8a", "hairStyle": "bun", "clothes": "22223b", "scarf": "f3b9b5"}
+        }
+      ]
+    }
+  },
+  "names": {
+    "noisette": "Noisette",
+    "clerk": "The post office clerk",
+    "postwoman": "The postwoman",
+    "petit": "Madame Petit",
+    "max": "Monsieur Max",
+    "blanc": "Monsieur Blanc",
+    "lea": "Léa Moreau",
+    "duval": "Madame Duval"
+  }
+}

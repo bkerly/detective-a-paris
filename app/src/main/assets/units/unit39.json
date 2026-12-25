@@ -1,0 +1,768 @@
+{
+  "id": "unit39",
+  "number": 39,
+  "title": "The messages laid out",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "MAREE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "noir": "tom",
+    "georges": "tom_high",
+    "host": "siwis_low",
+    "announcer": "siwis_high",
+    "city": "siwis_low",
+    "paul": "tom_low",
+    "fan": "siwis_high",
+    "passer": "tom"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Words and letters",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La phrase, la première lettre. Next: six messages."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Six messages",
+      "icon": "message",
+      "steps": [{"story": "toTable"}, {"talk": "messages"}],
+      "done": "C, H, A, M, P, S. A field? Which field? Next: the radio."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "The radio",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La chanson, écouter, plus fort. Next: Georges turns it on."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The song",
+      "icon": "radio",
+      "steps": [{"story": "toRadio"}, {"talk": "giveup"}, {"talk": "radio"}],
+      "done": "J'ai compris ! Not a field. An avenue!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Go, go, go!",
+      "icon": "avenue",
+      "steps": [
+        {"story": "toMetro"},
+        {"game": "metro"},
+        {"story": "toBike"},
+        {"game": "bike"},
+        {"story": "toFoot"},
+        {"walk": "avenue"},
+        {"story": "outro"}
+      ],
+      "done": "There he is, beside something under a sheet. Next: the trap."
+    }
+  ],
+  "case": [
+    "The first letters of the six messages spell C-H-A-M-P-S.",
+    "Un champ is a field. But les Champs-Élysées is a big avenue in Paris!",
+    "Saturday, at eight in the evening, on the Champs-Élysées, with a hat and good shoes. What will happen there?"
+  ],
+  "words": [
+    {"id": "phrase", "fr": "la phrase", "en": "the sentence", "icon": "sentence", "note": ""},
+    {"id": "alphabet", "fr": "l'alphabet", "en": "the alphabet", "icon": "alphabet", "note": ""},
+    {
+      "id": "premiere",
+      "fr": "la première lettre",
+      "en": "the first letter",
+      "icon": "first_one",
+      "note": "La lettre is also a letter of the alphabet."
+    },
+    {"id": "derniere", "fr": "la dernière lettre", "en": "the last letter", "icon": "last_one", "note": ""},
+    {"id": "ordre", "fr": "l'ordre", "en": "the order", "icon": "order", "note": ""},
+    {
+      "id": "fatiguee",
+      "fr": "fatigué / fatiguée",
+      "en": "tired",
+      "icon": "tired",
+      "note": "",
+      "say": "fatigué, fatiguée"
+    },
+    {
+      "id": "decue",
+      "fr": "déçu / déçue",
+      "en": "disappointed",
+      "icon": "disappointed",
+      "note": "",
+      "say": "déçu, déçue"
+    },
+    {"id": "radio", "fr": "la radio", "en": "the radio", "icon": "radio", "note": ""},
+    {"id": "chanson", "fr": "la chanson", "en": "the song", "icon": "song", "note": ""},
+    {
+      "id": "chanteur",
+      "fr": "le chanteur / la chanteuse",
+      "en": "the singer",
+      "icon": "singer",
+      "note": "A man, or a woman.",
+      "say": "le chanteur, la chanteuse"
+    },
+    {"id": "chanter", "fr": "chanter", "en": "to sing", "icon": "sing", "note": ""},
+    {"id": "ecouter", "fr": "écouter", "en": "to listen", "icon": "listen", "note": ""},
+    {"id": "plus_fort", "fr": "plus fort", "en": "louder", "icon": "louder", "note": ""},
+    {"id": "avenue", "fr": "l'avenue", "en": "the avenue", "icon": "avenue", "note": ""},
+    {
+      "id": "jai_compris",
+      "fr": "J'ai compris !",
+      "en": "I've got it!",
+      "icon": "understood",
+      "note": "Word for word: I understood."
+    },
+    {"id": "on_va_trouver", "fr": "On va trouver !", "en": "We're going to find it!", "icon": "will_find", "note": ""}
+  ],
+  "bonus": [
+    {"id": "champ", "fr": "le champ", "en": "the field", "icon": "field", "note": ""},
+    {"id": "embouteillage", "fr": "l'embouteillage", "en": "the traffic jam", "icon": "car_red", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "dassin",
+      "title": "A famous song",
+      "text": "“Les Champs-Élysées” is a song from 1969, sung by Joe Dassin, an American who loved Paris. Nearly everyone in France knows it."
+    },
+    {
+      "id": "elysee39",
+      "title": "Why Élysées?",
+      "text": "The avenue is named after a place in old Greek stories, the Elysian Fields, where heroes went to rest."
+    },
+    {
+      "id": "champ",
+      "title": "Champ or chant?",
+      "text": "Un champ is a field, un chant is a song. They sound just the same!"
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "Letters",
+        "words": ["phrase", "alphabet", "premiere", "derniere", "ordre"],
+        "bringBack": ["mot", "lettre", "lire"],
+        "builds": [
+          {
+            "en": "The first letter is a C.",
+            "tiles": ["La première lettre", "est", "un C."],
+            "extra": ["La dernière", "un mot."],
+            "say": "La première lettre est un C."
+          }
+        ],
+        "quiz": {"en": "In the word PARIS, la dernière lettre is…", "options": ["S", "P", "A"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "A bad day",
+        "words": ["fatiguee", "decue"],
+        "tip": "champ",
+        "bringBack": ["triste", "content"],
+        "builds": [
+          {
+            "en": "I am tired and disappointed.",
+            "tiles": ["Je suis", "fatiguée", "et déçue."],
+            "extra": ["contente", "et verte."],
+            "say": "Je suis fatiguée et déçue."
+          },
+          {
+            "en": "Put the sentences in order.",
+            "tiles": ["Mettez", "les phrases", "dans l'ordre."],
+            "extra": ["sous la table.", "Mangez"],
+            "say": "Mettez les phrases dans l'ordre."
+          }
+        ],
+        "quiz": {
+          "en": "You hoped for ice cream, and there is none. You are…",
+          "options": ["déçue", "contente", "fatiguée"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "On the radio",
+        "words": ["radio", "chanson", "chanteur", "chanter", "ecouter", "plus_fort"],
+        "tip": "dassin",
+        "bringBack": ["musique", "jaime"],
+        "builds": [
+          {
+            "en": "I like to listen to the radio.",
+            "tiles": ["J'aime", "écouter", "la radio."],
+            "extra": ["manger", "le chanteur."],
+            "say": "J'aime écouter la radio."
+          }
+        ],
+        "quiz": {
+          "en": "You can hardly hear it. You say…",
+          "options": ["Plus fort !", "Moins fort !", "Au revoir !"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Got it!",
+        "words": ["avenue", "jai_compris", "on_va_trouver"],
+        "tip": "elysee39",
+        "bringBack": ["rue", "on_va"],
+        "builds": [
+          {
+            "en": "We're going to find the avenue.",
+            "tiles": ["On va", "trouver", "l'avenue."],
+            "extra": ["chanter", "J'ai trouvé"],
+            "say": "On va trouver l'avenue."
+          }
+        ],
+        "quiz": {
+          "en": "J'ai compris ! means…",
+          "options": ["I've got it!", "I'm lost!", "I'm tired!"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "room": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "....SS......", "............", "............"],
+      "sprites": [{"look": "hero", "x": 4.2, "y": 2.7, "scale": 1.2}, {"look": "noir", "x": 7.6, "y": 2.9, "scale": 1.2}],
+      "icons": [{"name": "suitcase", "x": 1.6, "y": 3.2, "size": 28}, {"name": "hotchoc", "x": 5.7, "y": 2.8, "size": 18}]
+    },
+    "radio": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "....SS......", "............", "............"],
+      "sprites": [
+        {"look": "hero", "x": 4.2, "y": 2.7, "scale": 1.2},
+        {"look": "noir", "x": 2.2, "y": 2.9, "scale": 1.2},
+        {"look": "georges", "x": 7.6, "y": 3.2, "scale": 0.9}
+      ],
+      "icons": [{"name": "radio", "x": 8.8, "y": 2.5, "size": 34}, {"name": "song", "x": 10.4, "y": 1.6, "size": 20}]
+    },
+    "traffic": {
+      "tileset": "street",
+      "rows": ["WGWWGWWWGWWG", "............", "rrrrrrrrrrrr", "rrrrrrrrrrrr", "............", "............"],
+      "sprites": [
+        {"look": "taxi_side", "x": 0.6, "y": 2.3, "scale": 1.2},
+        {"look": "car_blue_side", "x": 4.4, "y": 2.3, "scale": 1.2},
+        {"look": "car_grey_side", "x": 8.2, "y": 2.3, "scale": 1.2},
+        {"look": "hero", "x": 3.4, "y": 4.0, "scale": 1.2}
+      ]
+    },
+    "avenue": {
+      "tileset": "street",
+      "rows": ["            ", "t..t..t..t..", "............", "rrrrrrrrrrrr", "rrrrrrrrrrrr", ".t..t..t..t."],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 2.4, "y": 1.7, "scale": 1.2}, {"look": "blue_hat", "x": 9.4, "y": 1.7, "scale": 1.2}],
+      "icons": [{"name": "arc", "x": 5.4, "y": -0.4, "size": 34}, {"name": "stage_sheet", "x": 5.6, "y": 1.6, "size": 60}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "room",
+        "text": "Saturday afternoon at the Ritz. There is sand in {name}'s shoes, and her suitcase is packed. No case, no room.",
+        "line": {"who": "hero", "fr": "Je suis fatiguée. Et déçue.", "gloss": ["fatiguée = tired", "déçue = disappointed"]}
+      },
+      {
+        "scene": "room",
+        "text": "Monsieur Noir brings hot chocolate. Then he clears the table.",
+        "line": {"who": "noir", "fr": "Encore une fois, Madame !", "gloss": ["encore une fois = one more time"]}
+      }
+    ],
+    "toTable": [{"scene": "icon:message", "text": "They write the six messages on six cards, in the order she found them."}],
+    "toRadio": [
+      {
+        "scene": "radio",
+        "text": "Georges Raton comes in with a small red radio. He cannot bear to see {name} sad.",
+        "line": {"who": "georges", "fr": "De la musique !"}
+      }
+    ],
+    "toMetro": [
+      {
+        "scene": "traffic",
+        "text": "It is half past seven. Paul's taxi is stuck. Nothing moves.",
+        "line": {"who": "paul", "fr": "Prenez le métro ! Vite !", "gloss": ["prenez = take"]}
+      },
+      {"scene": "icon:metro", "text": "Down the stairs! Line 8 to Concorde, then line 1."}
+    ],
+    "toBike": [
+      {
+        "scene": "icon:bike_blue",
+        "text": "The metro train stops, and everybody must get out: too many people at the next station! By the steps stand bikes to hire. Helmet on!"
+      }
+    ],
+    "toFoot": [{"scene": "icon:avenue", "text": "The avenue is full of people. From here on, she must walk."}],
+    "outro": [
+      {
+        "scene": "avenue",
+        "text": "In the middle of the avenue something very large is hidden under a sheet. Beside it stands a man in a blue hat and a black coat.",
+        "line": {"who": "hero", "fr": "Le voilà !", "gloss": ["le voilà = there he is"]}
+      }
+    ]
+  },
+  "talks": {
+    "messages": {
+      "name": "Monsieur Noir",
+      "who": "noir",
+      "wall": "c9b48e",
+      "face": {
+        "hair": "22223b",
+        "hairStyle": "short",
+        "hat": "hat",
+        "hatColor": "22223b",
+        "clothes": "22223b",
+        "scarf": "d9534f",
+        "moustache": true
+      },
+      "start": "read",
+      "nodes": {
+        "read": {
+          "npc": {"fr": "Voilà les six messages. Quel jour, et à quelle heure ?", "gloss": ["quel = which"]},
+          "ask": "fact",
+          "fact": {
+            "prompt": "When?",
+            "options": ["Saturday at 8 in the evening", "Friday at 8 in the morning", "Sunday at noon"],
+            "answer": "Saturday at 8 in the evening",
+            "hint": "Samedi, à vingt heures.",
+            "key": "ms1",
+            "label": "Quand :",
+            "card": "note",
+            "note": [
+              "Cherchez-moi !",
+              "Huit jours encore.",
+              "Apportez un chapeau.",
+              "Mettez vos belles chaussures.",
+              "Pas un mot à la police !",
+              "Samedi, à vingt heures."
+            ]
+          },
+          "next": "bring"
+        },
+        "bring": {
+          "npc": {"fr": "Et qu'est-ce qu'il faut ?", "gloss": ["il faut = we need"]},
+          "ask": "fact",
+          "fact": {
+            "prompt": "What do the messages ask for?",
+            "options": ["a hat and good shoes", "a cake and a bell", "a bike and a map"],
+            "answer": "a hat and good shoes",
+            "hint": "Un chapeau, de belles chaussures.",
+            "key": "ms2",
+            "label": "Il faut :",
+            "card": "note",
+            "note": [
+              "Cherchez-moi !",
+              "Huit jours encore.",
+              "Apportez un chapeau.",
+              "Mettez vos belles chaussures.",
+              "Pas un mot à la police !",
+              "Samedi, à vingt heures."
+            ]
+          },
+          "next": "first"
+        },
+        "first": {
+          "narr": "Read the first letter of each message, from top to bottom.",
+          "npc": {"fr": "Regardez la première lettre… puis la deuxième phrase…", "mood": "curious"},
+          "ask": "build",
+          "build": {
+            "en": "Cherchez, Huit, Apportez, Mettez, Pas, Samedi",
+            "tiles": ["C", "H", "A", "M", "P", "S"],
+            "extra": [],
+            "say": "C, H, A, M, P, S."
+          },
+          "tip": "Cherchez: C. Huit: H. And so on.",
+          "next": "word"
+        },
+        "word": {
+          "narr": "What does it spell?",
+          "npc": {"fr": "C, H, A, M, P, S… Ça fait quel mot ?", "gloss": ["ça fait = that makes"], "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "« Champs » !", "next": "field", "say": "Champs !"},
+            {
+              "fr": "« Chat » !",
+              "react": {"fr": "Il y a six lettres, Madame.", "mood": "confused"},
+              "narr": "C-H-A-M-P-S. The p and the s are silent.",
+              "say": "Chat !"
+            },
+            {
+              "fr": "« Chaussures » !",
+              "react": {"fr": "Non, seulement six lettres.", "mood": "confused"},
+              "narr": "C-H-A-M-P-S. The p and the s are silent.",
+              "say": "Chaussures !"
+            }
+          ]
+        },
+        "field": {
+          "npc": {"fr": "Des champs ? Avec des vaches et de l'herbe ?", "mood": "confused"},
+          "ask": "auto",
+          "show": "field",
+          "next": "which"
+        },
+        "which": {
+          "narr": "France is full of fields! What do you say?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Mais quel champ ?", "next": "bye"},
+            {
+              "fr": "Je n'aime pas les vaches.",
+              "react": {"fr": "Les vaches sont gentilles !", "mood": "smile"},
+              "narr": "Ask which field."
+            },
+            {
+              "fr": "C'est délicieux !",
+              "react": {"fr": "L'herbe ? Non.", "mood": "confused"},
+              "narr": "Ask which field."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Il y a mille champs en France. Zut !", "mood": "sad"}, "ask": "end"}
+      }
+    },
+    "giveup": {
+      "name": "Monsieur Noir",
+      "who": "noir",
+      "wall": "c9b48e",
+      "face": {
+        "hair": "22223b",
+        "hairStyle": "short",
+        "hat": "hat",
+        "hatColor": "22223b",
+        "clothes": "22223b",
+        "scarf": "d9534f",
+        "moustache": true
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Even Monsieur Noir says that it is time to give up. Win him over!",
+          "npc": {
+            "fr": "C'est fini, Madame. On n'a pas trouvé.",
+            "en": "It is over, Madame. We did not find it.",
+            "mood": "sad"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Monsieur Noir",
+            "moves": [
+              {"kind": "plead", "fr": "Encore un peu, s'il vous plaît !", "en": "A little longer, please!"},
+              {"kind": "insist", "fr": "On va trouver !", "en": "We're going to find it!"},
+              {"kind": "who", "fr": "Je suis une bonne détective !", "en": "I am a good detective!"}
+            ]
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {
+            "fr": "Bon. Vous avez raison. On va trouver !",
+            "gloss": ["vous avez raison = you are right"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    },
+    "radio": {
+      "name": "Georges Raton",
+      "who": "georges",
+      "wall": "c9b48e",
+      "face": {"kind": "mouse", "skin": "9aa5c0", "hat": "bonnet", "hatColor": "d9534f", "clothes": "3f6db5"},
+      "start": "on",
+      "nodes": {
+        "on": {
+          "narr": "The radio is only a whisper. Tell him.",
+          "npc": {"fr": "Voilà la radio. Vous aimez la chanson ?", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Plus fort, s'il vous plaît !", "next": "crackle"},
+            {
+              "fr": "Moins fort, s'il vous plaît !",
+              "react": {
+                "fr": "Moins fort ? Mais on n'entend rien !",
+                "gloss": ["on n'entend rien = we can't hear anything"],
+                "mood": "confused"
+              },
+              "narr": "You want it louder."
+            },
+            {
+              "fr": "Plus vite, s'il vous plaît !",
+              "react": {"fr": "La radio ne court pas !", "gloss": ["ne court pas = does not run"], "mood": "smile"},
+              "narr": "You want it louder: plus fort."
+            }
+          ]
+        },
+        "crackle": {
+          "npc": {
+            "who": "host",
+            "fr": "Crrr… samedi soir… crrr… une vieille chanson de 1969… crrr…",
+            "say": "samedi soir. Une vieille chanson, de mille neuf cent soixante-neuf.",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is the host talking about?",
+            "options": ["an old song", "a new car", "the weather"],
+            "answer": "an old song",
+            "hint": "Une vieille chanson.",
+            "key": "rd1",
+            "label": "À la radio :",
+            "card": "hear"
+          },
+          "next": "name"
+        },
+        "name": {
+          "npc": {
+            "who": "host",
+            "fr": "Et maintenant… « Les Champs-Élysées » !",
+            "say": "Et maintenant : Les Champs-Élysées !",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is the song called?",
+            "options": ["Les Champs-Élysées", "Les chats gris", "Le champ de fleurs"],
+            "answer": "Les Champs-Élysées",
+            "hint": "Les Champs-Élysées !",
+            "key": "rd2",
+            "label": "La chanson :",
+            "card": "hear"
+          },
+          "next": "got"
+        },
+        "got": {
+          "narr": "She jumps up. What does she shout?",
+          "npc": {"fr": "Madame ? Ça va ?", "gloss": ["ça va = are you all right"], "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "J'ai compris ! C'est l'avenue !", "next": "tell"},
+            {
+              "fr": "J'ai faim ! C'est le dîner !",
+              "react": {"fr": "Déjà ?", "gloss": ["déjà = already"], "mood": "confused"},
+              "narr": "Champs… Champs-Élysées… An avenue!"
+            },
+            {
+              "fr": "J'ai peur ! C'est un fantôme !",
+              "react": {"fr": "Un fantôme ? Où ?!", "gloss": ["un fantôme = a ghost"], "mood": "scared"},
+              "narr": "Champs… Champs-Élysées… An avenue!"
+            }
+          ]
+        },
+        "tell": {
+          "narr": "Tell them how it all fits.",
+          "npc": {"fr": "L'avenue ? Dites-nous tout !", "gloss": ["dites-nous tout = tell us everything"], "mood": "curious"},
+          "ask": "order",
+          "order": {
+            "labels": ["Où ?", "Quand ?", "Avec quoi ?"],
+            "items": [
+              {"fr": "Sur les Champs-Élysées !", "icon": "avenue"},
+              {"fr": "Ce soir, à vingt heures !", "icon": "clock:20"},
+              {"fr": "Un chapeau et des chaussures !", "icon": "blue_hat"}
+            ]
+          },
+          "tip": "Où: where. Quand: when. Avec quoi: with what.",
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Ce soir ?! Vite, vite, vite !", "mood": "scared"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "metro": {
+      "kind": "metro",
+      "who": "announcer",
+      "card": "navigo",
+      "tip": "You know this one! Tap the reader, read the direction signs, and count the stops.",
+      "hint": "Tap the reader with your card.",
+      "found": ["champ"],
+      "wrongWay": {
+        "who": "hero",
+        "fr": "Oh non ! Ce n'est pas la bonne direction.",
+        "gloss": ["la bonne direction = the right direction"]
+      },
+      "missed": {"who": "hero", "fr": "Oh non, trop loin ! Je change de quai.", "gloss": ["trop loin = too far"]},
+      "early": {"who": "hero", "fr": "Pas encore ! Ce n'est pas la bonne station.", "gloss": ["pas encore = not yet"]},
+      "change": {"fr": "Correspondance : ligne 1.", "say": "Correspondance, ligne un."},
+      "exit": {"who": "hero", "fr": "Champs-Élysées ! Je descends."},
+      "done": {"who": "hero", "fr": "Voilà la sortie !"},
+      "doneNarr": "Up the steps and into the evening.",
+      "exitSign": "Champs-Élysées – Clemenceau",
+      "trips": [
+        {
+          "line": "8",
+          "color": "c5a3cd",
+          "from": "Opéra",
+          "to": "Concorde",
+          "ends": ["Pointe du Lac", "Balard"],
+          "stations": [
+            {"fr": "Richelieu – Drouot"},
+            {"fr": "Opéra"},
+            {"fr": "Madeleine"},
+            {"fr": "Concorde"},
+            {"fr": "Invalides"}
+          ]
+        },
+        {
+          "line": "1",
+          "color": "f2c931",
+          "from": "Concorde",
+          "to": "Champs-Élysées – Clemenceau",
+          "ends": ["Château de Vincennes", "La Défense"],
+          "stations": [
+            {"fr": "Palais Royal – Musée du Louvre"},
+            {"fr": "Tuileries"},
+            {"fr": "Concorde"},
+            {"fr": "Champs-Élysées – Clemenceau"},
+            {"fr": "Franklin D. Roosevelt"}
+          ]
+        }
+      ]
+    },
+    "bike": {
+      "kind": "bike",
+      "who": "city",
+      "tip": "Keep to the green lane, stop at red, and ring for people. You know the rules!",
+      "hint": "",
+      "found": ["embouteillage"],
+      "goalIcon": "arc",
+      "left": {"who": "hero", "fr": "À gauche !", "say": "Je vais à gauche !"},
+      "right": {"who": "hero", "fr": "À droite !", "say": "Je vais à droite !"},
+      "bell": {"who": "hero", "fr": "Dring !"},
+      "brake": {"who": "hero", "fr": "Je freine !"},
+      "wrong": {"fr": "Non, pas ça !"},
+      "events": [
+        {
+          "type": "people",
+          "need": "bell",
+          "line": {"who": "passer", "fr": "Vous avez votre chapeau ?", "gloss": ["votre = your"]},
+          "scold": {"who": "passer", "fr": "Oh ! Sonnez, Madame !", "gloss": ["sonnez = ring"]}
+        },
+        {
+          "type": "lane",
+          "need": "left",
+          "line": {"fr": "La piste cyclable est à gauche !"},
+          "scold": {"fr": "Pas sur la route, Madame !", "gloss": ["la route = the road"]}
+        },
+        {
+          "type": "light",
+          "need": "brake",
+          "line": {"fr": "Le feu est rouge !"},
+          "scold": {"fr": "Stop ! Le feu est rouge !"}
+        },
+        {
+          "type": "people",
+          "need": "bell",
+          "line": {"who": "fan", "fr": "J'ai mes belles chaussures !", "gloss": ["mes = my"]},
+          "scold": {"who": "fan", "fr": "Oh ! Un vélo ! Sonnez !", "gloss": ["sonnez = ring"]},
+          "look": "fan_f"
+        },
+        {
+          "type": "turn",
+          "need": "right",
+          "line": {"fr": "Tournez à droite : l'avenue des Champs-Élysées !"},
+          "scold": {"fr": "Non, à droite !"},
+          "name": "Champs-Élysées"
+        }
+      ],
+      "done": {"who": "hero", "fr": "Voilà l'avenue !"},
+      "doneNarr": "So many people! And all of them in hats."
+    }
+  },
+  "walks": {
+    "avenue": {
+      "tileset": "street",
+      "start": [3, 8],
+      "tip": "Go up the avenue. Look for something very big.",
+      "map": [
+        "                                        ",
+        " ###################################### ",
+        " GWWGKKWGWWGWWKKGWWGWWGKKWGWWGWWGWWGWWG ",
+        " ...................................... ",
+        " .t.....t.....t.....t.....t.....t...... ",
+        " ...................................... ",
+        " rrrrrrrzzrrrrrrrrrrzzrrrrrrrrrrrzzrrrr ",
+        " rrrrrrrzzrrrrrrrrrrzzrrrrrrrrrrrzzrrrr ",
+        " ...................................... ",
+        " .t...t.....t.....t.....t.....t.....t.. ",
+        " ...................................... ",
+        "                                        "
+      ],
+      "quest": [
+        {
+          "type": "reach",
+          "at": [18, 8],
+          "w": 2,
+          "h": 2,
+          "hint": "Go up the avenue.",
+          "img": "arrow",
+          "who": "hero",
+          "done": {"who": "hero", "fr": "Tout le monde porte un chapeau !"}
+        },
+        {
+          "type": "reach",
+          "at": [34, 4],
+          "w": 3,
+          "h": 1,
+          "hint": "Traversez l'avenue !",
+          "img": "arrow",
+          "who": "hero",
+          "done": {"who": "hero", "fr": "Il est vingt heures. Chut !", "say": "Il est vingt heures. Chute !"}
+        }
+      ],
+      "bump": {"who": "hero", "fr": "Oh, pardon !"},
+      "pardon": {"who": "hero", "fr": "Pardon !"},
+      "signs": [
+        {"x": 4, "y": 1.4, "text": "AV. DES CHAMPS-ÉLYSÉES", "dir": ""},
+        {"x": 30, "y": 1.4, "text": "ARC DE TRIOMPHE", "dir": "right"}
+      ],
+      "npcs": [
+        {
+          "id": "sheet",
+          "x": 34,
+          "y": 2,
+          "look": "sheet",
+          "line": {"who": "hero", "fr": "Qu'est-ce que c'est ? C'est très grand !"}
+        },
+        {
+          "id": "f1",
+          "x": 10,
+          "y": 8,
+          "look": "fan_f",
+          "line": {"who": "fan", "fr": "J'ai lu un message !", "gloss": ["j'ai lu = I read"]}
+        },
+        {
+          "id": "f2",
+          "x": 24,
+          "y": 10,
+          "look": "blue_hat2",
+          "line": {"who": "passer", "fr": "Vous aimez ma cravate ?", "gloss": ["ma cravate = my tie"]}
+        },
+        {
+          "id": "f3",
+          "x": 28,
+          "y": 3,
+          "look": "shopper_f",
+          "line": {"who": "fan", "fr": "Vingt heures ! C'est l'heure !", "gloss": ["c'est l'heure = it's time"]}
+        }
+      ],
+      "movers": [
+        {"look": "tourist", "path": [[8, 10], [16, 10]], "speed": 20},
+        {"look": "blue_hat3", "path": [[14, 3], [25, 3]], "speed": 20},
+        {"look": "dancer_f", "path": [[22, 8], [30, 8]], "speed": 22}
+      ]
+    }
+  },
+  "names": {
+    "host": "The radio host",
+    "city": "A voice in the street",
+    "fan": "A woman in a pink hat",
+    "passer": "A man in a hat"
+  }
+}

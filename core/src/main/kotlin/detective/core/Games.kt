@@ -17,11 +17,27 @@ object Games {
             "belt" -> BeltScreen(g, id, onExit, onDone)
             "metro" -> MetroScreen(g, id, onExit, onDone)
             "dress" -> DressScreen(g, id, onExit, onDone)
+            "tree" -> TreeScreen(g, id, onExit, onDone)
+            "post" -> PostScreen(g, id, onExit, onDone)
+            "store" -> StoreScreen(g, id, onExit, onDone)
+            "market" -> MarketScreen(g, id, onExit, onDone)
+            "ice" -> IceScreen(g, id, onExit, onDone)
+            "roofs" -> RoofsScreen(g, id, onExit, onDone)
+            "returns" -> ReturnsScreen(g, id, onExit, onDone)
+            "table" -> TableScreen(g, id, onExit, onDone)
+            "crepe" -> CrepeScreen(g, id, onExit, onDone)
+            "bike" -> BikeScreen(g, id, onExit, onDone)
+            "mirror" -> MirrorScreen(g, id, onExit, onDone)
+            "canoe" -> CanoeScreen(g, id, onExit, onDone)
+            "labyrinth" -> LabyrinthScreen(g, id, onExit, onDone)
+            "tide" -> TideScreen(g, id, onExit, onDone)
             else -> throw IllegalArgumentException("unit ${g.unit.id}: game \"$id\" has an unknown kind \"${d.kind}\"")
         }
     }
 
-    val KINDS = setOf("block", "boules", "spy", "belt", "metro", "dress")
+    val KINDS = setOf("block", "boules", "spy", "belt", "metro", "dress",
+        "tree", "post", "store", "market", "ice", "roofs", "returns", "table",
+        "crepe", "bike", "mirror", "canoe", "labyrinth", "tide")
 }
 
 /** What every small game shares: the how-to card, a speech panel, a hint at the top, a toast, a way out. */
@@ -106,6 +122,7 @@ abstract class MiniGame(g: Game, gameId: String, protected val onExit: () -> Uni
         if (then != null) then()
     }
 
+    protected fun clearToast() { toast = null }
     protected fun showToast(s: String) { toast = s; toastT = 3.5f }
     /** Where the toast sits, so a game can keep it clear of its own buttons. */
     protected var toastY = 212f
@@ -261,16 +278,19 @@ class BlockScreen(g: Game, id: String, onExit: () -> Unit, onDone: () -> Unit) :
 
     override fun drawsOwn(b: Button) = b.id.startsWith("street:")
 
+    /** Unit 40 plays this with a man on foot and her friends, and brings its own words. */
+    private fun words(key: String, def: String): String = j["texts"].str(key, def)
+
     private fun tapStreet(i: Int) {
         if (stuck) return
         val s = streets[i]
-        if (blocked.contains(i)) { blocked.remove(i); showToast("The people go home from ${s.name}."); return }
-        if (s.alley) { showToast("Leave the alley open: that is where the truck must go."); return }
-        if (i == te) { showToast("The truck is on that street. Pick another one."); return }
-        if (blocked.size >= groups) { showToast("All your signs are out. Tap a street to send its people home."); return }
+        if (blocked.contains(i)) { blocked.remove(i); showToast(words("home", "The people go home from ${s.name}.")); return }
+        if (s.alley) { showToast(words("alley", "Leave the alley open: that is where the truck must go.")); return }
+        if (i == te) { showToast(words("here", "The truck is on that street. Pick another one.")); return }
+        if (blocked.size >= groups) { showToast(words("out", "All your signs are out. Tap a street to send its people home.")); return }
         blocked.add(i)
         g.audio.sfx("ok")
-        if (!nextToAlley(i)) { showToast("That street is far from the impasse. Try a yellow one."); return }
+        if (!nextToAlley(i)) { showToast(words("far", "That street is far from the impasse. Try a yellow one.")); return }
         if (chants.isNotEmpty()) { val ln = chants[chantI % chants.size]; chantI++; g.say(ln); showToast(ln.fr) }
     }
 
@@ -385,7 +405,8 @@ class BlockScreen(g: Game, id: String, onExit: () -> Unit, onDone: () -> Unit) :
                 Text.line(p, m.str("name"), mx, my + 19f, 7.5f, C.INK, Font.BOLD, Align.CENTER)
             }
         }
-        // crowds with signs
+        // crowds with signs, or her friends
+        val friends = j.strings("friends")
         for (i in blocked) {
             val s = streets[i]
             val a = nodes[s.a]; val b = nodes[s.b]
@@ -394,6 +415,10 @@ class BlockScreen(g: Game, id: String, onExit: () -> Unit, onDone: () -> Unit) :
                 val px = a.x + (b.x - a.x) * f
                 val py = a.y + (b.y - a.y) * f
                 val bob = Math.sin((t * 6f + k).toDouble()).toFloat() * 1.5f
+                if (friends.isNotEmpty()) {
+                    if (k % 2 == 0) p.image(Looks.img(g, friends[(k / 2 + i) % friends.size], 0), px - 9f, py - 14f + bob * 0.5f, 18f, 22.5f, false, 1f)
+                    continue
+                }
                 p.fillOval(px - 4f, py - 2f + bob, 8f, 8f, intArrayOf(C.RED, 0xFF3F6DB5.toInt(), C.GREEN, C.MUSTARD, 0xFF7C3F8C.toInt())[k])
                 p.fillOval(px - 2.5f, py - 6f + bob, 5f, 5f, 0xFFF2C9A0.toInt())
                 p.fillRect(px - 0.5f, py - 15f + bob, 1f, 9f, C.BROWN)
@@ -403,6 +428,18 @@ class BlockScreen(g: Game, id: String, onExit: () -> Unit, onDone: () -> Unit) :
         }
         // the truck, white with a cheese on the side
         val tp = truckXY()
+        val walker = j.str("runner")
+        if (walker.isNotEmpty()) {
+            val fr = if (stuck) 0 else 1 + (t * 6f).toInt() % 2
+            p.fillOval(tp[0] - 8f, tp[1] + 5f, 16f, 5f, 0x44000000)
+            p.image(Looks.img(g, walker, fr), tp[0] - 11f, tp[1] - 19f, 22f, 27.5f, false, 1f)
+        } else truck(p, tp)
+        // how many signs are left
+        p.fillRoundRect(298f, 214f, 98f, 22f, 6f, C.alpha(C.INK, 0.88f))
+        Text.line(p, words("left", "Signs left") + ": ${groups - blocked.size}", 347f, 225f, 10f, C.WHITE, Font.BOLD, Align.CENTER)
+    }
+
+    private fun truck(p: Painter, tp: FloatArray) {
         val hor = Math.abs(tp[2]) > Math.abs(tp[3])
         val tw = if (hor) 30f else 16f
         val th = if (hor) 16f else 30f
@@ -413,9 +450,6 @@ class BlockScreen(g: Game, id: String, onExit: () -> Unit, onDone: () -> Unit) :
                   else (if (tp[3] > 0) floatArrayOf(tp[0] - tw / 2f, tp[1] + th / 2f - 8f, tw, 8f) else floatArrayOf(tp[0] - tw / 2f, tp[1] - th / 2f, tw, 8f))
         p.fillRoundRect(cab[0], cab[1], cab[2], cab[3], 2f, 0xFF9FD3F2.toInt())
         Icons.draw(p, "cheese", tp[0] - 6f, tp[1] - 6f, 12f)
-        // how many signs are left
-        p.fillRoundRect(298f, 214f, 98f, 22f, 6f, C.alpha(C.INK, 0.88f))
-        Text.line(p, "Signs left: ${groups - blocked.size}", 347f, 225f, 10f, C.WHITE, Font.BOLD, Align.CENTER)
     }
 
     override fun describe() = "Block street=${streets[te].id} blocked=${blocked.size} turns=$turns stuck=$stuck tip=$tip"

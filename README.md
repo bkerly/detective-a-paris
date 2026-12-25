@@ -11,14 +11,14 @@ game: unit plan".
 
 ## What is built
 
-Three cases, twenty-four units, 412 words and 1,635 spoken lines. Each unit is split
+Five cases, forty units, 644 words and 3,127 spoken lines. Each unit is split
 into short sittings, shown as cards in the case file: a notebook section, a
 conversation, a second notebook section, a second conversation, then Go. Each
 notebook section teaches only what the next conversation needs. Unit 2 has one
 conversation; its second notebook section leads straight into the taxi ride.
 
 When she finishes unit 8, the button on the last card says "Next unit" and
-opens unit 9; after unit 16 it opens unit 17. The case file then has a
+opens unit 9, and so on at the end of each case. The case file then has a
 "Cases" button that lists every case.
 Each unit opens only when the one before it is done. The house button at the
 top of the case file goes back to the title screen.
@@ -62,6 +62,32 @@ top of the case file goes back to the title screen.
 | 23. Talking it over | Strong and weak, the weak spot, nobody, only; exclamations (14) | Strong or weak: every part of the safety plan is strong | Pick the right exclamation at each turn: "Oh là là ! C'est elle !" | A night garden with guards and torches: put a tracker under Céleste's car |
 | 24. The night of the show | Smart and plain, the evening dress, calling a taxi; styles (14) | The concierge: dressed right? Call a taxi | A designer's styles; the tracker beeps | Paul's taxi follows the tracker to a police roadblock |
 
+**Case 4, "The Christmas Thief"**
+
+| Unit | New words | Talk 1 | Talk 2 | Go |
+| --- | --- | --- | --- | --- |
+| 25. No tree at the Ritz | In the park, coins, free and in use, the fir tree; J'ai entendu… (13) | A walk through the Tuileries: ask three people the way to the toilets, which are out of order | The old toilets at the Madeleine: pay 2 euros; overhear the manager through the wall; offer to buy a tree | Too big, too small, just right: pay 45 euros, then carry a tree two squares long past café tables |
+| 26. A letter to Père Noël | Letters and the post office, il manque; J'ai été sage, J'ai perdu… (14) | Write Noisette's letter from word tiles; the player picks the wish | The clerk has lost a sack of letters; a man in red was there | Deliver five letters by street, number and floor |
+| 27. The man in red | Beard, boots, belt, gloves; the big store, the third floor, yesterday; J'ai vu…, J'étais à… (14) | Three sketches that come out the same, until the green gloves | Ask the men in red where they were yesterday | Find the green gloves in a moving crowd, then the right floor |
+| 28. The Christmas market | Things for the tree, the list, cheaper, the lantern; J'ai acheté…, On a volé… (15) | Dress a tiny tree: top, middle, bottom | Compare two prices; two sellers have been robbed | Six things, 60 euros, two arms and a sledge |
+| 29. A gift for Monsieur Noir | Spy gear, paper, pen, invisible ink; J'ai pris…, J'ai choisi… (14) | Three shops, no good present | The stationer; a lamp shows the notes on the gold papers; pay 38 euros | Follow glowing drops over snow and ice, where she slides |
+| 30. The cake and the roofs | Cakes, the bell, the trap; roof, chimney, ladder; Il a pris…, Il est parti par là (13) | Sort what the thief took from what he left; plan the trap in order | A black cat who wants cream gives the way | Roof to roof after a bell that gets louder |
+| 31. Christmas Eve | The family, together, to share, the desserts; J'ai rendu… (16) | King Loir XVI says why he did it | Teach a king to say sorry | Give six things back and count thirteen desserts |
+| 32. The cake of kings | Good wishes, January, the cake, the charm; J'ai trouvé…, J'ai gagné ! (14) | Greet three guests: it is too late for Joyeux Noël | Rongespierre wants no kings, not even in a cake | Under the table: say who each slice is for by the shoes |
+
+**Case 5, "The Man in the Blue Hat"**
+
+| Unit | New words | Talk 1 | Talk 2 | Go |
+| --- | --- | --- | --- | --- |
+| 33. Breakfast at the crêperie | Fruit, to cost, free, the bill, to work; Je vais prendre… (15) | Order a banana crêpe; the wrong word brings lemon | Monsieur Noir has the bill from the Ritz: no case, no room | Fill crêpes to order, toss them, slide the pan under; a dropped one goes to the dog |
+| 34. The missing Renoir | The newspaper, vanished, last night; riding a bike; Je vais tourner… (14) | Read the front page: what, where, when | Bike rules: sort them under oui and non | Ride to Montmartre by the rules, then question the guard |
+| 35. The mirrors of Versailles | A palace; dirty, clean, soap, backwards; On va nettoyer (14) | Loir's tour; a guard corrects him each time | The hall is closed; stop the cleaner in time | Read backwards writing in the opposite mirror, put it in order, wipe it off |
+| 36. The Pont du Gard | North, south, sea, mountain; the Romans, two thousand years ago; Je vais visiter… (17) | Mark four places on a map of France | One side of a phone call | A canoe round rocks and ducks; read a word at each bend |
+| 37. The train to Chartres | Trains and tickets, late, direct; the cathedral; Le train va partir (14) | Three trains: which one gets there first? Pay 18 euros | Post the guards on a plan; there he is | The labyrinth: one long path, picking up what he dropped |
+| 38. Mont-Saint-Michel | The beach, the tides, to follow, slowly, quicksand; La mer va monter (15) | On the phone: which sea? | The bay guide's rules | Follow the footprints over the sand, with the sea behind |
+| 39. The messages laid out | Letters of the alphabet, tired, the radio, to sing; J'ai compris !, On va trouver ! (16) | Six messages, six first letters: C-H-A-M-P-S | The host says the name of a song | Metro, bike, then on foot to the avenue |
+| 40. The trap | To hide, to wait, across from, ready; a concert, shy, to invite; Il va chanter ! (14) | Give each friend a place on the avenue | Why has everyone come? | Close the streets, net the right blue hat, then give a shy singer courage |
+
 ## Secret codes
 
 If the save is lost, a code opens a unit with every unit before it marked
@@ -94,6 +120,22 @@ the code and tap "Use code". If no name is saved, the game asks for one first.
 | 22. Backstage at the show | TUMBLEWEED |
 | 23. Talking it over | PODIUM |
 | 24. The night of the show | SACREBLEU |
+| 25. No tree at the Ritz | NOEL |
+| 26. A letter to Père Noël | SAPIN |
+| 27. The man in red | FACTEUR |
+| 28. The Christmas market | BARBE |
+| 29. A gift for Monsieur Noir | GUIRLANDE |
+| 30. The cake and the roofs | ENCRE |
+| 31. Christmas Eve | CLOCHETTE |
+| 32. The cake of kings | MINUIT |
+| 33. Breakfast at the crêperie | GALETTE |
+| 34. The missing Renoir | BANANE |
+| 35. The mirrors of Versailles | SONNETTE |
+| 36. The Pont du Gard | MIROIR |
+| 37. The train to Chartres | CANOE |
+| 38. Mont-Saint-Michel | LABYRINTHE |
+| 39. The messages laid out | MAREE |
+| 40. The trap | ALPHABET |
 
 A code marks the earlier units' words as met and their tips and facts as
 found, so later units can bring those words back. It does not change the
@@ -101,13 +143,13 @@ stars or the notebook's record of wrong answers. The codes are also in
 `docs/STORY.md`, at the top of each unit. A new unit gets its own code in its
 JSON file (`"code"`).
 
-A save from the last build loads as it is: chapter 1 did not change shape.
+A save from the last build loads as it is: chapters 1 to 3 did not change.
 
 English fades as the plan says. Units 1 and 2 show English under every French
 line. From unit 3 the help shows only when she taps the line. From unit 5 a
 line made of words she knows has no help at all, and a new word gets a short
 word list in place of a full translation. In units 7 and 8 the storyteller
-uses French where she knows the words. Chapters 2 and 3 work the same way as
+uses French where she knows the words. The later chapters work the same way as
 units 7 and 8. Buttons and menus stay in English throughout.
 
 ## Build it for a Fire tablet
@@ -131,7 +173,7 @@ download the Android build tools. Here is what was and was not checked:
 
 | Part | Checked how |
 | --- | --- |
-| `core` (the whole game, about 10,000 lines) | Compiled with Kotlin 2.0.21. All twenty-four units played start to finish by script |
+| `core` (the whole game, about 14,000 lines) | Compiled with Kotlin 2.0.21. All forty units played start to finish by script |
 | `desktop` | Compiled and run |
 | `app` (about 520 lines, with the Vosk microphone code) | Type-checked against hand-written stand-ins for the Android and Vosk classes. Never built into an APK or run on a device |
 | Gradle files | Written by hand; you upgraded them in Android Studio. Never run here |
@@ -166,7 +208,7 @@ Things to look at on the first run on a real tablet:
 - The frame rate in the walking scenes on an old tablet. The dark museum in
   unit 8 and the dark sewers in unit 13 draw one shaded square for each tile
   and are the heaviest.
-- The sound files come to about 33 MB, so the app is about 35 MB.
+- The sound files come to about 91 MB.
 
 Nobody has played this with a child yet. The scripted player proves every
 scene can be finished; it cannot say whether a chase is too hard or a page of
@@ -217,7 +259,8 @@ to the end with no person at the controls. It gets some answers wrong on
 purpose, bumps into things, takes a wrong turn in the taxi, puts a wrong word
 in the police sketch, says "Pardon !" to people in the way, walks into a
 guard's beam once, taps a wrong vehicle in the telescope and a wrong shelf on
-the cheese belt, and in unit 1 stops at a checkpoint and comes back. It fails if a button is missing, a scene
+the cheese belt, makes one mistake in each game of chapters 4 and 5 that has
+one to make, and in unit 1 stops at a checkpoint and comes back. It fails if a button is missing, a scene
 never ends, the save does not load back, or any French line has no sound
 file. It saves a picture of each screen in `desktop/build/playthrough/`, drawn
 at 1024 x 600, the size of a Fire 7.
@@ -249,8 +292,12 @@ game already has:
   someone who wants them, sun and shade that soften and firm up what she
   carries.
 - **A taxi ride** and **a police sketch**.
-- **Small games**: the protest map (fill streets until a truck has one way
-  out), pétanque, a telescope over Paris, and a sorting belt.
+- **Small games**: the protest map (fill streets until a truck, or a man, has
+  one way out), pétanque, a telescope over Paris, a sorting belt, the metro,
+  dressing models, and fourteen more from chapters 4 and 5: a long thing to
+  carry, a post round, a face in a crowd, shopping with a budget, sliding on
+  ice, roofs and a bell, giving things back, under the table, crêpes, a bike,
+  mirror writing, a canoe, a labyrinth and a bay at low tide.
 
 `docs/UNIT_FORMAT.md` lists every field. The steps:
 
@@ -261,10 +308,12 @@ game already has:
 
 New places, people and pictures need art: tiles and sprites are text in
 `art/sprites.txt` (one letter is one pixel), and icons are drawn in
-`MoreIcons.kt` or `Icons2.kt`. `./gradlew :desktop:sheet` draws all of it on
+the `Icons*.kt` files (add new ones to `Icons5.kt`). `./gradlew :desktop:sheet` draws all of it on
 one picture. There are tile sets for an airport, a hotel, a street, a shop, a
-church, a museum, the Eiffel Tower, the sewers, the mouse hall and a cabaret.
-Faces can be people or mice (`"kind": "mouse"`), with eleven moods.
+church, a museum, the Eiffel Tower, the sewers, the mouse hall, a cabaret, a
+jeweller's, the metro, a bookshop, a garden, a park, a snowy square, roofs, a
+palace, a station and a beach. Faces can be people, mice (`"kind": "mouse"`)
+or a cat, with eleven moods.
 
 ## Where things are
 
@@ -280,8 +329,10 @@ core/      the game, in plain Kotlin. No Android code and no libraries.
   SketchScreen.kt  the police sketch
   Games.kt         the small games: protest map, pétanque, telescope, cheese belt
   Games3.kt        the metro ride and dressing the models
+  Games4.kt        the eight games of chapter 4, and PlayGame, the base for new ones
+  Games5.kt        the six games of chapter 5
   NotebookScreen.kt  the word list that opens over any scene
-  Ui.kt, Icons.kt, MoreIcons.kt, Icons2.kt, Icons3.kt, Art.kt  buttons, text, icons, pixel art, faces
+  Ui.kt, Icons.kt, MoreIcons.kt, Icons2.kt to Icons5.kt, Art.kt  buttons, text, icons, pixel art, faces
   Json.kt          a small JSON reader and writer
 app/       the Android app: one activity, one view, a painter, sound, save
   src/main/assets/units/      index.json and one file for each unit
@@ -306,6 +357,7 @@ that is 2.5 screen pixels to the unit.
 - **The name aloud.** The name is typed freely, so the voice says "Je
   m'appelle" and stops. The name shows on screen.
 - **Other maps for route questions.** There is one, the island of Notre-Dame.
+  A plan question can sit on any icon, such as the map of France in unit 36.
 - **Saying a score or a year aloud from numbers.** Each spoken number is a
   clip made ahead of time, so pétanque reads the score on screen in French
   words and the voice only says "Un point pour nous !".
@@ -398,6 +450,36 @@ that is 2.5 screen pixels to the unit.
   are an icon. The chase has six corners, with the Arc de Triomphe, a bridge
   and the Eiffel Tower out of the window.
 
+- Chapters 4 and 5: in French the thief's letters go to "le Père Noël", with
+  the article; "Cher Père Noël" has none. Nothing in the game says that Père
+  Noël is not real. The other men in red are his helpers.
+- Unit 25: the toilets in the Tuileries are out of order, so that she pays at
+  the Madeleine, as the plan drafts it. The walk through the park is the first
+  conversation, in three short parts.
+- Unit 26: the post round has five letters. The sixth, to "Le roi, sous les
+  toits", is handled in the story and comes back in unit 31.
+- Unit 28: the list costs 51 euros at the cheapest stalls and 75 at the
+  dearest, so she must compare prices once or twice. She can give a thing
+  back at any time and gets the money back.
+- Unit 29: she can start each ice map again with one tap. Wrong exits lead to
+  a cat or a pigeon.
+- Unit 30: rings round the bell show how loud it is, so the game works with
+  the sound off.
+- Unit 31: six people give two desserts each; the baker's log cake is one of
+  them. The thirteenth is Loir's brie.
+- Unit 33: chocolate spread is "la pâte à tartiner", with no brand name.
+- Unit 34: the bike never crashes. If she does nothing it stops in front of
+  the thing and waits.
+- Unit 36: the clerk points to Chartres, Mont Blanc, the Pont du Gard and an
+  island that is "not always an island".
+- Unit 37: the direct train leaves at 9 and arrives at 10; the slow one leaves
+  at 8 and arrives at 11. The times are invented.
+- Unit 39: the song is named, never quoted. The metro train stops at
+  Champs-Élysées – Clemenceau, and she goes on by bike.
+- Unit 40: the street game from unit 9 comes back with a man on foot and her
+  friends in place of the truck and the signs. The spoken battle comes after
+  the net: she wins it by giving Jo Dessin courage.
+
 ## Credits and licences
 
 The code is under the MIT licence (`LICENSE`). The story, unit files, art,
@@ -419,7 +501,7 @@ Characters share the two voices at different pitches.
 That is fine for a family game. Read the licences before giving the app to
 anyone else; the AGPL voice is the one to replace first.
 
-Nobody has listened to these clips. They were checked by having a speech
+Nobody has listened to these clips. Those of chapters 1 to 3 were checked by having a speech
 recogniser (Whisper small) write down each clip and comparing that with the
 text. The voice varies a little from take to take, so a line that did not
 come back right was made again, up to four more times, and the best take
@@ -438,6 +520,14 @@ as "bruit"). The ones worth a human ear:
 - Chapter 3: **Parfait. Allez-y !** and **Hmm… vous êtes sûre ?** (unit 18),
   **Non, votre badge !** (unit 22), **Il lit. Chut !** (unit 21), and the
   metro station names in unit 20 (Odéon, Maubert – Mutualité, Jussieu).
+
+The clips for chapters 4 and 5 are in the same two voices, and were checked
+less, because new voices are planned (branch `phonon-voices`, which has yet to
+give units 25 to 40 their speakers). The 262 new word cards were read back, and
+the ones that came out wrong were made again up to four times. Of the other
+lines only a sample was read back. Word cards to listen to: **cassé**,
+**effacer**, **l'est**, **l'alphabet**, **le labyrinthe**, **payer** and
+**J'ai été sage**.
 
 To replace a clip, delete its two `.ogg` files (normal and `_slow`) from
 `app/src/main/assets/audio/` and run `tools/make_audio.R`; it makes a fresh

@@ -1,0 +1,668 @@
+{
+  "id": "unit36",
+  "number": 36,
+  "title": "The Pont du Gard",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "MIROIR",
+  "voices": {"teacher": "siwis", "hero": "siwis", "clerk": "tom_high", "caller": "tom_low", "noir": "tom", "guide": "siwis_low"},
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "The map of France",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Le nord, le sud, la mer, la montagne. Next: the tourist office."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "The tourist office",
+      "icon": "france",
+      "steps": [{"story": "toOffice"}, {"talk": "office"}],
+      "done": "A cathedral, a mountain, a bridge, an island. Next: the Romans."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Romans and rivers",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Les Romains, la pierre, le canoë. Next: the phone rings."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The phone rings",
+      "icon": "phone",
+      "steps": [{"talk": "call"}, {"story": "night"}],
+      "done": "Someone is moving stones at the Roman bridge! Go!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Under the bridge",
+      "icon": "canoe",
+      "steps": [{"story": "toRiver"}, {"game": "canoe"}, {"story": "outro"}],
+      "done": "“Mettez vos belles chaussures.” Next: the train to Chartres."
+    }
+  ],
+  "case": [
+    "At the Pont du Gard someone laid a message in pebbles on the river bank: “Mettez vos belles chaussures.” (Put on your good shoes.)",
+    "That is the fourth message. The Roman bridge itself is quite safe.",
+    "The man in the blue hat dropped a train timetable, with Chartres underlined."
+  ],
+  "words": [
+    {"id": "nord", "fr": "le nord", "en": "the north", "icon": "north", "note": ""},
+    {"id": "sud", "fr": "le sud", "en": "the south", "icon": "south", "note": ""},
+    {"id": "est_mot", "fr": "l'est", "en": "the east", "icon": "east", "note": ""},
+    {"id": "ouest", "fr": "l'ouest", "en": "the west", "icon": "west", "note": "On a French compass the letter is O."},
+    {"id": "mer", "fr": "la mer", "en": "the sea", "icon": "sea", "note": ""},
+    {"id": "montagne", "fr": "la montagne", "en": "the mountain", "icon": "mountain", "note": ""},
+    {"id": "ville", "fr": "la ville", "en": "the town, the city", "icon": "city", "note": ""},
+    {"id": "village", "fr": "le village", "en": "the village", "icon": "village", "note": ""},
+    {
+      "id": "je_vais_visiter",
+      "fr": "Je vais visiter…",
+      "en": "I'm going to visit…",
+      "icon": "will_visit",
+      "note": "",
+      "say": "Je vais visiter"
+    },
+    {"id": "romains", "fr": "les Romains", "en": "the Romans", "icon": "romans", "note": ""},
+    {"id": "pierre", "fr": "la pierre", "en": "the stone", "icon": "stone", "note": ""},
+    {"id": "construire", "fr": "construire", "en": "to build", "icon": "build", "note": ""},
+    {
+      "id": "vieux",
+      "fr": "vieux / vieille",
+      "en": "old",
+      "icon": "old",
+      "note": "Un vieux pont, une vieille ville.",
+      "say": "vieux, vieille"
+    },
+    {"id": "solide", "fr": "solide", "en": "strong, solid", "icon": "solid", "note": ""},
+    {
+      "id": "il_y_a_ans",
+      "fr": "il y a deux mille ans",
+      "en": "two thousand years ago",
+      "icon": "long_ago",
+      "note": "Learn it whole."
+    },
+    {"id": "canoe", "fr": "le canoë", "en": "the canoe", "icon": "canoe", "note": ""},
+    {"id": "rive", "fr": "la rive", "en": "the river bank", "icon": "bank", "note": ""}
+  ],
+  "bonus": [
+    {"id": "canards", "fr": "les canards", "en": "the ducks", "icon": "canoe", "note": ""},
+    {"id": "horaire", "fr": "l'horaire", "en": "the timetable", "icon": "timetable", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "pontdugard",
+      "title": "Le pont du Gard",
+      "text": "The Romans built it about 2,000 years ago. It is 49 metres high, the tallest bridge they ever made for water."
+    },
+    {
+      "id": "aqueduc",
+      "title": "A bridge for water",
+      "text": "It carried water to the city of Nîmes from a spring about 50 kilometres away. Water ran in it for five hundred years."
+    },
+    {
+      "id": "officetourisme",
+      "title": "L'office de tourisme",
+      "text": "Nearly every town in France has a tourist office. Ask there for a map. It is free."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "North, south, east, west",
+        "words": ["nord", "sud", "est_mot", "ouest"],
+        "bringBack": ["loin", "pres"],
+        "builds": [
+          {
+            "en": "Paris is in the north.",
+            "tiles": ["Paris", "est", "au nord."],
+            "extra": ["au sud.", "sont"],
+            "say": "Paris est au nord."
+          }
+        ],
+        "quiz": {"en": "Le sud is at the … of the map.", "options": ["bottom", "top", "left"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Places to see",
+        "words": ["mer", "montagne", "ville", "village", "je_vais_visiter"],
+        "tip": "officetourisme",
+        "bringBack": ["ile", "pont", "cathedrale"],
+        "builds": [
+          {
+            "en": "I'm going to visit the mountain.",
+            "tiles": ["Je vais", "visiter", "la montagne."],
+            "extra": ["manger", "J'ai vu"],
+            "say": "Je vais visiter la montagne."
+          },
+          {
+            "en": "The village is near the sea.",
+            "tiles": ["Le village", "est près de", "la mer."],
+            "extra": ["est sous", "la ville."],
+            "say": "Le village est près de la mer."
+          }
+        ],
+        "quiz": {"en": "Which one is smaller?", "options": ["le village", "la ville"], "answer": 0, "speak": true}
+      },
+      {
+        "title": "The Romans",
+        "words": ["romains", "pierre", "construire", "vieux", "solide", "il_y_a_ans"],
+        "tip": "pontdugard",
+        "bringBack": ["grand", "cent", "mille"],
+        "builds": [
+          {
+            "en": "The bridge is old and strong.",
+            "tiles": ["Le pont", "est vieux", "et solide."],
+            "extra": ["est sale", "et petit."],
+            "say": "Le pont est vieux et solide."
+          }
+        ],
+        "quiz": {
+          "en": "Il y a deux mille ans was…",
+          "options": ["very long ago", "yesterday", "2,000 days ago"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "On the river",
+        "words": ["canoe", "rive"],
+        "tip": "aqueduc",
+        "bringBack": ["riviere", "sous", "a_travers"],
+        "builds": [
+          {
+            "en": "The canoe goes under the bridge.",
+            "tiles": ["Le canoë", "passe sous", "le pont."],
+            "extra": ["dort sur", "la mer."],
+            "say": "Le canoë passe sous le pont."
+          }
+        ],
+        "quiz": {
+          "en": "Where can you stand and stay dry?",
+          "options": ["sur la rive", "dans la rivière"],
+          "answer": 0,
+          "speak": true
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "office": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", "....CCCC....", "............", "............", "P..........P"],
+      "signs": [{"x": 3.6, "y": 0.35, "text": "OFFICE DE TOURISME", "dir": ""}],
+      "sprites": [{"look": "clerk_m", "x": 5.4, "y": 1.5, "scale": 1.2}, {"look": "hero", "x": 5.4, "y": 3.4, "scale": 1.2}],
+      "icons": [{"name": "france", "x": 0.6, "y": 0.4, "size": 42}, {"name": "mont", "x": 9.4, "y": 0.6, "size": 38}]
+    },
+    "drive": {
+      "tileset": "street",
+      "rows": ["            ", "            ", "t...t...t..t", "rrrrrrrrrrrr", "rrrrrrrrrrrr", "............"],
+      "night": true,
+      "sprites": [{"look": "car_green_side", "x": 4.4, "y": 2.9, "scale": 1.3}],
+      "icons": [{"name": "moon", "x": 9.4, "y": 0.2, "size": 32}]
+    },
+    "bridge": {
+      "tileset": "beach",
+      "rows": ["            ", "            ", "~~~~~~~~~~~~", "~~~~~~~~~~~~", "............", ".t........t."],
+      "sky": true,
+      "sprites": [{"look": "hero", "x": 1.6, "y": 3.6, "scale": 1.2}],
+      "icons": [{"name": "roman_bridge", "x": 3.4, "y": -0.2, "size": 106}]
+    },
+    "bank": {
+      "tileset": "beach",
+      "rows": ["            ", ",,t,,,t,,,t,", "............", "~~~~~~~~~~~~", "~~~~~~~~~~~~", "............"],
+      "sky": true,
+      "sprites": [{"look": "blue_hat", "x": 6.8, "y": 0.9, "scale": 1.2}, {"look": "hero", "x": 3.0, "y": 4.4, "scale": 1.2}],
+      "icons": [{"name": "timetable", "x": 8.4, "y": 1.6, "size": 20}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "office",
+        "text": "Three messages, and no idea where the next one will be. If you want to know what there is to see in France, ask at the tourist office."
+      },
+      {"scene": "icon:france", "text": "France is big. {name} learns how to find her way on the map."}
+    ],
+    "toOffice": [{"scene": "office", "text": "Behind the counter stands a man who loves France, and who loves to talk about it."}],
+    "night": [
+      {
+        "scene": "drive",
+        "text": "Monsieur Noir's green car drives south, all through the night.",
+        "line": {"who": "noir", "fr": "On va dans le sud ! C'est loin !"}
+      }
+    ],
+    "toRiver": [
+      {
+        "scene": "bridge",
+        "text": "In the morning sun stands the Pont du Gard. It is huge, and golden, and quite all right."
+      },
+      {
+        "scene": "icon:stone",
+        "text": "The “stones” are only pebbles on the river bank. Someone has laid them out as giant letters. You can read them only from the water. So {name} hires a canoe."
+      }
+    ],
+    "outro": [
+      {"scene": "bank", "text": "On the far bank a blue hat goes behind a tree. A scooter starts. He is gone again!"},
+      {
+        "scene": "icon:timetable",
+        "text": "But he has dropped something: a train timetable. One name is underlined in red.",
+        "line": {"who": "hero", "fr": "Chartres ! Je vais prendre le train !", "gloss": ["le train = the train"]}
+      }
+    ]
+  },
+  "talks": {
+    "office": {
+      "board": "TOURISME",
+      "name": "The tourist office",
+      "who": "clerk",
+      "wall": "9fd3f2",
+      "face": {"hair": "7a3e1d", "hairStyle": "short", "clothes": "3a9e6a", "scarf": "f2b233", "glasses": true},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He wants to finish his story about cheese first. Win him over!",
+          "npc": {
+            "fr": "Et le fromage du nord… Et le fromage du sud…",
+            "en": "And the cheese of the north… And the cheese of the south…",
+            "mood": "busy"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le roi des touristes",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Je peux avoir une carte de France ?", "en": "May I have a map of France?"},
+              {"kind": "insist", "fr": "Je vais visiter la France !", "en": "I am going to visit France!"},
+              {"kind": "who", "fr": "Je suis détective. Aidez-moi !", "en": "I am a detective. Help me!"}
+            ]
+          },
+          "next": "cath"
+        },
+        "cath": {
+          "npc": {
+            "fr": "Une carte ? Avec plaisir ! D'abord, une belle cathédrale, près de Paris, à Chartres.",
+            "gloss": ["avec plaisir = with pleasure"],
+            "mood": "smile"
+          },
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "paris", "x": 44, "y": 17, "w": 17, "h": 13, "label": "Paris", "icon": "eiffel", "fixed": true},
+              {
+                "id": "cath",
+                "x": 37,
+                "y": 37,
+                "w": 19,
+                "h": 15,
+                "label": "la cathédrale",
+                "icon": "cathedral",
+                "fixed": false
+              },
+              {
+                "id": "mont",
+                "x": 72,
+                "y": 50,
+                "w": 19,
+                "h": 15,
+                "label": "la montagne",
+                "icon": "mountain",
+                "fixed": false
+              },
+              {
+                "id": "pontg",
+                "x": 57,
+                "y": 69,
+                "w": 19,
+                "h": 15,
+                "label": "le pont",
+                "icon": "roman_bridge",
+                "fixed": false
+              },
+              {"id": "ile", "x": 10, "y": 17, "w": 19, "h": 15, "label": "l'île", "icon": "mont", "fixed": false}
+            ],
+            "answer": "cath",
+            "prompt": "Tap the place on the map of France.",
+            "picture": "france"
+          },
+          "tip": "Near Paris, just below it.",
+          "next": "mont"
+        },
+        "mont": {
+          "npc": {
+            "fr": "Puis la montagne ! Le mont Blanc, à l'est. Il est très haut !",
+            "gloss": ["haut = high"],
+            "mood": "smile"
+          },
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "paris", "x": 44, "y": 17, "w": 17, "h": 13, "label": "Paris", "icon": "eiffel", "fixed": true},
+              {
+                "id": "cath",
+                "x": 37,
+                "y": 37,
+                "w": 19,
+                "h": 15,
+                "label": "la cathédrale",
+                "icon": "cathedral",
+                "fixed": true
+              },
+              {
+                "id": "mont",
+                "x": 72,
+                "y": 50,
+                "w": 19,
+                "h": 15,
+                "label": "la montagne",
+                "icon": "mountain",
+                "fixed": false
+              },
+              {
+                "id": "pontg",
+                "x": 57,
+                "y": 69,
+                "w": 19,
+                "h": 15,
+                "label": "le pont",
+                "icon": "roman_bridge",
+                "fixed": false
+              },
+              {"id": "ile", "x": 10, "y": 17, "w": 19, "h": 15, "label": "l'île", "icon": "mont", "fixed": false}
+            ],
+            "answer": "mont",
+            "prompt": "Tap the place on the map of France.",
+            "picture": "france"
+          },
+          "tip": "À l'est: on the right side of the map.",
+          "next": "pontg"
+        },
+        "pontg": {
+          "npc": {"fr": "Au sud, le pont du Gard ! Les Romains, Madame !", "mood": "smile"},
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "paris", "x": 44, "y": 17, "w": 17, "h": 13, "label": "Paris", "icon": "eiffel", "fixed": true},
+              {
+                "id": "cath",
+                "x": 37,
+                "y": 37,
+                "w": 19,
+                "h": 15,
+                "label": "la cathédrale",
+                "icon": "cathedral",
+                "fixed": true
+              },
+              {
+                "id": "mont",
+                "x": 72,
+                "y": 50,
+                "w": 19,
+                "h": 15,
+                "label": "la montagne",
+                "icon": "mountain",
+                "fixed": true
+              },
+              {
+                "id": "pontg",
+                "x": 57,
+                "y": 69,
+                "w": 19,
+                "h": 15,
+                "label": "le pont",
+                "icon": "roman_bridge",
+                "fixed": false
+              },
+              {"id": "ile", "x": 10, "y": 17, "w": 19, "h": 15, "label": "l'île", "icon": "mont", "fixed": false}
+            ],
+            "answer": "pontg",
+            "prompt": "Tap the place on the map of France.",
+            "picture": "france"
+          },
+          "tip": "Au sud: at the bottom of the map.",
+          "next": "ile"
+        },
+        "ile": {
+          "npc": {
+            "fr": "Et à l'ouest, une île… mais pas toujours une île !",
+            "gloss": ["mais = but", "pas toujours = not always"],
+            "mood": "curious"
+          },
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "paris", "x": 44, "y": 17, "w": 17, "h": 13, "label": "Paris", "icon": "eiffel", "fixed": true},
+              {
+                "id": "cath",
+                "x": 37,
+                "y": 37,
+                "w": 19,
+                "h": 15,
+                "label": "la cathédrale",
+                "icon": "cathedral",
+                "fixed": true
+              },
+              {
+                "id": "mont",
+                "x": 72,
+                "y": 50,
+                "w": 19,
+                "h": 15,
+                "label": "la montagne",
+                "icon": "mountain",
+                "fixed": true
+              },
+              {
+                "id": "pontg",
+                "x": 57,
+                "y": 69,
+                "w": 19,
+                "h": 15,
+                "label": "le pont",
+                "icon": "roman_bridge",
+                "fixed": true
+              },
+              {"id": "ile", "x": 10, "y": 17, "w": 19, "h": 15, "label": "l'île", "icon": "mont", "fixed": false}
+            ],
+            "answer": "ile",
+            "prompt": "Tap the place on the map of France.",
+            "picture": "france"
+          },
+          "tip": "À l'ouest: on the left side of the map.",
+          "next": "which"
+        },
+        "which": {
+          "narr": "What a lot to see! What do you tell him?",
+          "npc": {"fr": "Alors ? C'est beau, la France ?", "gloss": ["alors = so", "beau = beautiful"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais visiter tout ça !", "next": "bye"},
+            {
+              "fr": "Je vais manger tout ça !",
+              "react": {"fr": "Manger une montagne ?", "mood": "confused"},
+              "narr": "Visiter: to visit."
+            },
+            {
+              "fr": "Je vais acheter tout ça !",
+              "react": {"fr": "La France ? C'est trop cher !", "mood": "smile"},
+              "narr": "Visiter: to visit."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Bravo ! Voilà votre carte. C'est gratuit !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "call": {
+      "board": "TOURISME",
+      "name": "The tourist office",
+      "who": "clerk",
+      "wall": "9fd3f2",
+      "face": {"hair": "7a3e1d", "hairStyle": "short", "clothes": "3a9e6a", "scarf": "f2b233", "glasses": true},
+      "start": "a",
+      "nodes": {
+        "a": {
+          "narr": "The telephone rings. You can hear only his side.",
+          "npc": {"fr": "Un instant… Allô ? Oui, l'office de tourisme.", "mood": "neutral"},
+          "ask": "auto",
+          "next": "b"
+        },
+        "b": {
+          "npc": {"fr": "Quoi ? Des pierres ? Quelles pierres ?", "gloss": ["quelles = which"], "mood": "scared"},
+          "ask": "auto",
+          "next": "c"
+        },
+        "c": {
+          "npc": {
+            "fr": "Au pont du Gard ?! Oh non ! Il est si vieux !",
+            "gloss": ["si = so"],
+            "mood": "scared",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where is the trouble?",
+            "options": ["at the Pont du Gard", "in Chartres", "in Paris"],
+            "answer": "at the Pont du Gard",
+            "hint": "Au pont du Gard !",
+            "key": "t1",
+            "label": "Où :",
+            "card": "hear"
+          },
+          "next": "d"
+        },
+        "d": {
+          "npc": {
+            "fr": "Un homme prend les pierres ? Il fait des tas sur la rive ?",
+            "gloss": ["fait des tas = makes piles"],
+            "mood": "confused",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is the man doing?",
+            "options": ["moving stones on the river bank", "building a house", "swimming"],
+            "answer": "moving stones on the river bank",
+            "hint": "Un homme prend les pierres.",
+            "key": "t2",
+            "label": "Quoi :",
+            "card": "hear"
+          },
+          "next": "e"
+        },
+        "e": {"npc": {"fr": "Un chapeau ? Bleu ? Merci. Au revoir !", "mood": "curious"}, "ask": "auto", "next": "ask"},
+        "ask": {
+          "narr": "You have heard enough. What do you do?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais au pont du Gard !", "next": "old"},
+            {
+              "fr": "Je vais au cinéma !",
+              "react": {"fr": "Maintenant ? Et le pont ?", "mood": "confused"},
+              "narr": "A blue hat! Go to the bridge."
+            },
+            {
+              "fr": "Je vais à la montagne !",
+              "react": {"fr": "Non, le pont est au sud !", "mood": "confused"},
+              "narr": "A blue hat! Go to the bridge."
+            }
+          ]
+        },
+        "old": {
+          "npc": {
+            "fr": "Vite ! Les Romains ont construit ce pont il y a deux mille ans !",
+            "gloss": ["ont construit = built"],
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "How old is the bridge?",
+            "options": ["2,000 years", "200 years", "20 years"],
+            "answer": "2,000 years",
+            "hint": "Il y a deux mille ans.",
+            "key": "t3",
+            "label": "Le pont :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {
+            "fr": "Il est vieux, mais il est solide. Bonne chance !",
+            "gloss": ["mais = but", "bonne chance = good luck"],
+            "mood": "neutral"
+          },
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "canoe": {
+      "kind": "canoe",
+      "who": "guide",
+      "tip": "Hold your finger where the canoe should go. Keep away from the rocks. At each bend, read the word on the bank.",
+      "hint": "",
+      "found": ["canards", "horaire"],
+      "length": 2150,
+      "rock": {"who": "hero", "fr": "Attention à la pierre !"},
+      "ducks": {"who": "hero", "fr": "Coin, coin !"},
+      "words": [
+        {
+          "y": 420,
+          "text": "METTEZ",
+          "side": "left",
+          "line": {"who": "hero", "fr": "« Mettez… »", "say": "Mettez…", "gloss": ["mettez = put on"]}
+        },
+        {
+          "y": 900,
+          "text": "VOS",
+          "side": "right",
+          "line": {"who": "hero", "fr": "« …vos… »", "say": "vos", "gloss": ["vos = your"]}
+        },
+        {
+          "y": 1380,
+          "text": "BELLES",
+          "side": "left",
+          "bridge": true,
+          "line": {"who": "hero", "fr": "« …belles… »", "say": "belles", "gloss": ["belles = beautiful"]}
+        },
+        {
+          "y": 1880,
+          "text": "CHAUSSURES",
+          "side": "right",
+          "line": {"who": "hero", "fr": "« …chaussures. »", "say": "chaussures."}
+        }
+      ],
+      "things": [
+        {"kind": "rock", "y": 170, "x": 0.5},
+        {"kind": "rock", "y": 300, "x": -0.5},
+        {"kind": "ducks", "y": 560, "x": 0.0},
+        {"kind": "rock", "y": 700, "x": 0.6},
+        {"kind": "rock", "y": 800, "x": -0.6},
+        {"kind": "rock", "y": 1040, "x": 0.0},
+        {"kind": "ducks", "y": 1160, "x": 0.5},
+        {"kind": "rock", "y": 1260, "x": -0.4},
+        {"kind": "rock", "y": 1520, "x": 0.5},
+        {"kind": "rock", "y": 1640, "x": -0.3},
+        {"kind": "ducks", "y": 1760, "x": -0.4},
+        {"kind": "rock", "y": 2030, "x": 0.4}
+      ],
+      "done": {
+        "who": "hero",
+        "fr": "« Mettez vos belles chaussures. »",
+        "say": "Mettez vos belles chaussures.",
+        "gloss": ["mettez = put on", "belles = beautiful"]
+      },
+      "doneNarr": "Put on your good shoes? With a hat?"
+    }
+  },
+  "names": {"clerk": "The tourist office clerk", "caller": "A caller", "guide": "The boat woman"}
+}

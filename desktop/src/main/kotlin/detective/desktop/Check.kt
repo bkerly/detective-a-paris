@@ -4,6 +4,8 @@ import detective.core.BeltScreen
 import detective.core.BlockScreen
 import detective.core.BoulesScreen
 import detective.core.DressScreen
+import detective.core.PlayGame
+import detective.core.MirrorScreen
 import detective.core.MetroScreen
 import detective.core.CodeScreen
 import detective.core.Games
@@ -18,6 +20,7 @@ import detective.core.Flow
 import detective.core.Game
 import detective.core.HubScreen
 import detective.core.Icons
+import detective.core.J
 import detective.core.Looks
 import detective.core.NameScreen
 import detective.core.NotebookScreen
@@ -220,6 +223,7 @@ class Check(assetDir: File, private val outDir: File, private val only: Set<Stri
                             val q = n.plan
                             if (q == null || q.rooms.none { it.id == q.answer } || nx == null) nodeBad("plan needs its answer among its rooms, and \"next\"")
                             else {
+                                if (q.picture.isNotEmpty() && !Icons.known(q.picture)) nodeBad("unknown icon \"${q.picture}\"")
                                 if (q.rooms.first { it.id == q.answer }.fixed) nodeBad("plan answer \"${q.answer}\" is already marked (fixed)")
                                 for (r in q.rooms) if (r.icon.isNotEmpty() && !Icons.known(r.icon)) nodeBad("room \"${r.id}\" has unknown icon \"${r.icon}\"")
                             }
@@ -336,6 +340,7 @@ class Check(assetDir: File, private val outDir: File, private val only: Set<Stri
                         for (r in gj.list("racks")) for (it in r.strings("items")) { all.add(it); if (!Icons.known(it)) gameBad("unknown icon \"$it\"") }
                         for (m in gj.list("models")) for (w in m.list("wants")) if (w.str("item") !in all) gameBad("model \"${m.str("name")}\" wants \"${w.str("item")}\", which is on no rack")
                     }
+                    "tree", "post", "store", "market", "ice", "roofs", "returns", "table", "crepe", "bike", "mirror", "canoe", "labyrinth", "tide" -> checkPlayGame(gj, gd.kind) { gameBad(it) }
                     "belt" -> {
                         val n = gj.list("shelves").size
                         if (n < 2) gameBad("needs two or more shelves")
@@ -357,6 +362,55 @@ class Check(assetDir: File, private val outDir: File, private val only: Set<Stri
             throw IllegalStateException("${problems.distinct().size} problems in the unit files")
         }
         println("unit files are consistent: ${game.unitList.size} units, ${wordOwner.size} words")
+    }
+
+    /** Checks for the games of chapters 4 and 5: icons, looks, tile maps, and answers that exist. */
+    private fun checkPlayGame(gj: J, kind: String, bad: (String) -> Unit) {
+        fun icon(n: String) { if (!Icons.known(n)) bad("unknown icon \"$n\"") }
+        fun look(n: String) { if (!Looks.known(game, n)) bad("unknown look \"$n\"") }
+        // every "icon" anywhere in the game
+        fun walk(v: J) { for (q in v.list()) walk(q); for (k in v.keys()) { if (k == "icon") icon(v.str(k)); if (k == "look" && v[k].v is String) look(v.str(k)); walk(v[k]) } }
+        walk(gj)
+        when (kind) {
+            "tree" -> {
+                val set = game.tilesets[gj.str("tileset", "street")]
+                if (set == null) bad("unknown tile set") else for (r in gj.strings("map")) for (c in r) if (c != '.' && c != ' ' && !set.defs.containsKey(c)) bad("the tile set has no '$c'")
+                if (gj.strings("map").map { it.length }.toSet().size != 1) bad("the map's rows differ in length")
+                if (gj.strings("map").size > 11 || gj.strings("map").any { it.length > 25 }) bad("the map is larger than 25 by 11")
+            }
+            "post" -> for (l in gj.list("letters")) {
+                if (l.str("street") !in l.strings("streets")) bad("letter to ${l.strings("to")}: its street is not among the choices")
+                if (l.strings("streets").size > 3) bad("letter to ${l.strings("to")}: at most three streets")
+                if (l.int("no") !in l.list("nos").map { it.asInt() }) bad("letter to ${l.strings("to")}: its number is not among the choices")
+                if (l.int("floor", -1) !in 0..4) bad("letter to ${l.strings("to")}: floor 0 to 4")
+            }
+            "store" -> for ((i, r) in gj.list("rounds").withIndex()) {
+                if (r.list("men").count { it.bool("right") } != 1) bad("round ${i + 1} needs exactly one right man")
+                if (r.int("floor", -1) !in gj.list("floors").indices) bad("round ${i + 1}: no such floor")
+            }
+            "market" -> {
+                val best = HashMap<String, Int>()
+                for (s in gj.list("stalls")) { if (s.list("goods").size != 3) bad("stall ${s.str("name")} needs three goods"); for (x in s.list("goods")) best[x.str("id")] = Math.min(best[x.str("id")] ?: 999, x.int("price")) }
+                val sum = gj.list("list").map { best[it.str("id")] ?: 999 }.sum()
+                if (sum > gj.int("budget")) bad("the list costs at least $sum, more than the budget")
+            }
+            "returns" -> {
+                val n = gj.list("people").map { it.list("gifts").size }.sum() + 1
+                if (gj.list("numbers").size < n) bad("needs the numbers up to $n")
+            }
+            "table" -> {
+                val n = gj.list("guests").size
+                if (n > 8) bad("at most eight guests")
+                for (r in gj.list("rounds")) { if (r.int("guest", -1) !in 0 until n) bad("a round names a guest who is not there"); if (!r.bool("feet") && r.list("others").size != 2) bad("a round needs two other names") }
+            }
+            "crepe" -> { val f = gj.list("fillings").map { it.str("icon") }; if (f.size > 6) bad("at most six fillings"); for (o in gj.list("orders")) for (w in o.strings("wants")) if (w !in f) bad("\"${o.str("name")}\" wants \"$w\", which is not on the counter") }
+            "bike" -> for (e in gj.list("events")) {
+                if (e.str("type") !in setOf("lane", "light", "sign", "people", "turn", "slow")) bad("unknown bike event \"${e.str("type")}\"")
+                if (e.str("need") !in setOf("left", "right", "bell", "brake")) bad("bike event needs left, right, bell or brake")
+            }
+            "mirror" -> { val n = gj.strings("chunks").size; if (gj.list("places").map { it.asInt() }.sorted() != (0 until n).toList()) bad("\"places\" must name each mirror once"); for (c in gj.strings("chunks")) if (!MirrorScreen.canWrite(c)) bad("the mirror cannot write \"$c\"") }
+            "roofs" -> for (h in gj.list("hops")) { icon(h.str("a")); icon(h.str("b")) }
+        }
     }
 
     // ---------- the playthrough ----------
@@ -520,6 +574,7 @@ class Check(assetDir: File, private val outDir: File, private val only: Set<Stri
                 is BeltScreen -> belt()
                 is MetroScreen -> metro()
                 is DressScreen -> dress()
+                is PlayGame -> playGame()
                 is StageDoneScreen -> {
                     val done = game.save.stage(u.id)
                     step(0.6f); shot("stage${done}_done")
@@ -956,6 +1011,42 @@ class Check(assetDir: File, private val outDir: File, private val only: Set<Stri
             step(0.3f)
         }
         if (s.misses != 1) fail("expected one wrong item, got ${s.misses}")
+    }
+
+    /**
+     * The games of chapters 4 and 5 say themselves what comes next (PlayGame.advice).
+     * This player follows that, after one deliberate mistake where the game offers one.
+     */
+    private fun playGame() {
+        val s = game.screen as PlayGame
+        val name = s.javaClass.simpleName.removeSuffix("Screen").lowercase()
+        gameStart(s, name)
+        var guard = 0
+        var panels = 0
+        var wrong = 0
+        var down = false
+        var idle = 0f
+        fun touch(cmd: String): List<Float> = cmd.substringAfter(':').split(',').map { it.toFloat() }
+        while (game.screen === s) {
+            if (++guard > 60000) fail("$name never ends: ${s.describe()}")
+            if (s.dialogShowing()) { if (down) { game.up(0f, 0f); down = false }; closePanels(s, name, panels++); continue }
+            shotOnce(name + "_" + s.stageName().replace(Regex("(at |money=).*"), "").trim())
+            if (game.screen !== s || s.dialogShowing()) continue
+            var cmd = if (wrong < 200 && s.misses == 0) s.mistake() else null
+            if (cmd != null) wrong++ else cmd = s.advice()
+            if (cmd == null) { step(1f / 30f); idle += 1f / 30f; if (idle > 60f) fail("$name waits for ever: ${s.describe()}"); continue }
+            idle = 0f
+            when {
+                cmd.startsWith("tap:") -> { if (down) { game.up(0f, 0f); down = false }; tap(cmd.substring(4)); step(0.1f) }
+                cmd.startsWith("touch:") -> { val q = touch(cmd); game.down(q[0], q[1]); step(1f / 30f); if (game.screen === s) game.up(q[0], q[1]); step(0.1f) }
+                cmd.startsWith("hold:") -> { val q = touch(cmd); if (down) game.move(q[0], q[1]) else { game.down(q[0], q[1]); game.move(q[0], q[1]); down = true }; step(1f / 30f) }
+                cmd == "up" -> { game.up(0f, 0f); down = false; step(1f / 30f) }
+                else -> fail("$name gave odd advice: $cmd")
+            }
+            if (wrong > 0 && s.misses > 0) shotOnce(name + "_wrong")
+        }
+        if (down) game.up(0f, 0f)
+        if (wrong > 0 && s.misses == 0) fail("$name did not notice the mistake")
     }
 
     // ---------- walking scenes ----------

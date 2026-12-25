@@ -8644,6 +8644,6996 @@
       "f": "tom_low_regardez-madame-la-police",
       "ms": 2441,
       "slow": 3054
+    },
+    "siwis|le jardin": {
+      "f": "siwis_le-jardin",
+      "ms": 968,
+      "slow": 1178
+    },
+    "siwis|le banc": {
+      "f": "siwis_le-banc",
+      "ms": 747,
+      "slow": 886
+    },
+    "siwis|l'arbre": {
+      "f": "siwis_l-arbre",
+      "ms": 924,
+      "slow": 1108
+    },
+    "siwis|la fontaine": {
+      "f": "siwis_la-fontaine",
+      "ms": 1128,
+      "slow": 1361
+    },
+    "siwis|le manège": {
+      "f": "siwis_le-manege",
+      "ms": 1093,
+      "slow": 1321
+    },
+    "siwis|C'est urgent !": {
+      "f": "siwis_c-est-urgent",
+      "ms": 1001,
+      "slow": 1201
+    },
+    "siwis|la pièce": {
+      "f": "siwis_la-piece",
+      "ms": 1012,
+      "slow": 1220
+    },
+    "siwis|la monnaie": {
+      "f": "siwis_la-monnaie",
+      "ms": 851,
+      "slow": 1011
+    },
+    "siwis|payer": {
+      "f": "siwis_payer",
+      "ms": 788,
+      "slow": 928
+    },
+    "siwis|libre": {
+      "f": "siwis_libre",
+      "ms": 859,
+      "slow": 1029
+    },
+    "siwis|occupé": {
+      "f": "siwis_occupe",
+      "ms": 847,
+      "slow": 1012
+    },
+    "siwis|le sapin": {
+      "f": "siwis_le-sapin",
+      "ms": 939,
+      "slow": 1125
+    },
+    "siwis|J'ai entendu": {
+      "f": "siwis_j-ai-entendu",
+      "ms": 1022,
+      "slow": 1227
+    },
+    "siwis|la branche": {
+      "f": "siwis_la-branche",
+      "ms": 1019,
+      "slow": 1228
+    },
+    "siwis|la place": {
+      "f": "siwis_la-place",
+      "ms": 988,
+      "slow": 1184
+    },
+    "siwis|Le banc est près de la fontaine.": {
+      "f": "siwis_le-banc-est-pres-de-la-fontaine",
+      "ms": 1799,
+      "slow": 2223
+    },
+    "siwis|Pour aller aux toilettes, s'il vous plaît ?": {
+      "f": "siwis_pour-aller-aux-toilettes-s-il-vous-plait",
+      "ms": 2032,
+      "slow": 2523
+    },
+    "siwis|Les toilettes sont en panne.": {
+      "f": "siwis_les-toilettes-sont-en-panne",
+      "ms": 1586,
+      "slow": 1962
+    },
+    "siwis|Les toilettes sont libres.": {
+      "f": "siwis_les-toilettes-sont-libres",
+      "ms": 1423,
+      "slow": 1751
+    },
+    "siwis|Il n'y a pas de sapin au Ritz.": {
+      "f": "siwis_il-n-y-a-pas-de-sapin-au-ritz",
+      "ms": 1597,
+      "slow": 1969
+    },
+    "siwis|J'ai entendu le directeur.": {
+      "f": "siwis_j-ai-entendu-le-directeur",
+      "ms": 1665,
+      "slow": 2059
+    },
+    "tom_high|Il est parfait ! Merci, Madame !": {
+      "f": "tom_high_il-est-parfait-merci-madame",
+      "ms": 2188,
+      "slow": 2736
+    },
+    "tom_high|Madame ! L'étoile ! Il n'y a plus d'étoile !": {
+      "f": "tom_high_madame-l-etoile-il-n-y-a-plus-d-etoile",
+      "ms": 3056,
+      "slow": 3849
+    },
+    "siwis_high|Bonjour ! Je m'appelle Noisette.": {
+      "f": "siwis_high_bonjour-je-m-appelle-noisette",
+      "ms": 2317,
+      "slow": 2893
+    },
+    "siwis_low|Au revoir ?": {
+      "f": "siwis_low_au-revoir-2",
+      "ms": 1022,
+      "slow": 1233
+    },
+    "siwis|Au revoir, Madame.": {
+      "f": "siwis_au-revoir-madame-2",
+      "ms": 1663,
+      "slow": 2058
+    },
+    "siwis_low|Bonjour, Madame.": {
+      "f": "siwis_low_bonjour-madame-2",
+      "ms": 1476,
+      "slow": 1808
+    },
+    "siwis_low|Les toilettes ? Allez à la fontaine. Puis demandez au garçon, près du manège.": {
+      "f": "siwis_low_les-toilettes-allez-a-la-fontaine-puis-deman",
+      "ms": 4668,
+      "slow": 5906
+    },
+    "siwis_low|Bonne journée !": {
+      "f": "siwis_low_bonne-journee",
+      "ms": 1055,
+      "slow": 1275
+    },
+    "siwis_high|Bonsoir ? C'est le matin !": {
+      "f": "siwis_high_bonsoir-c-est-le-matin",
+      "ms": 2190,
+      "slow": 2731
+    },
+    "siwis_high|Oui… Bonjour, Madame ?": {
+      "f": "siwis_high_oui-bonjour-madame",
+      "ms": 1683,
+      "slow": 2081
+    },
+    "siwis|Le manège !": {
+      "f": "siwis_le-manege-2",
+      "ms": 1106,
+      "slow": 1336
+    },
+    "siwis_high|Un tour, deux tours, trois tours !": {
+      "f": "siwis_high_un-tour-deux-tours-trois-tours",
+      "ms": 2381,
+      "slow": 2968
+    },
+    "siwis|Où sont les toilettes ? C'est urgent !": {
+      "f": "siwis_ou-sont-les-toilettes-c-est-urgent",
+      "ms": 2211,
+      "slow": 2754
+    },
+    "siwis_high|Le musée ? Là-bas. Il est très grand.": {
+      "f": "siwis_high_le-musee-la-bas-il-est-tres-grand",
+      "ms": 2700,
+      "slow": 3377
+    },
+    "siwis|Où est le musée ?": {
+      "f": "siwis_ou-est-le-musee",
+      "ms": 1017,
+      "slow": 1233
+    },
+    "siwis_high|Une glace ? En décembre ?": {
+      "f": "siwis_high_une-glace-en-decembre",
+      "ms": 2079,
+      "slow": 2591
+    },
+    "siwis_high|Bonjour, Madame.": {
+      "f": "siwis_high_bonjour-madame",
+      "ms": 1332,
+      "slow": 1626
+    },
+    "siwis_high|Oh ! Derrière les arbres, à droite. Vite, vite !": {
+      "f": "siwis_high_oh-derriere-les-arbres-a-droite-vite-vite",
+      "ms": 3464,
+      "slow": 4364
+    },
+    "siwis_high|Vite, Madame !": {
+      "f": "siwis_high_vite-madame",
+      "ms": 1144,
+      "slow": 1386
+    },
+    "tom_low|Bonjour d'abord, Madame !": {
+      "f": "tom_low_bonjour-d-abord-madame",
+      "ms": 1831,
+      "slow": 2268
+    },
+    "siwis|C'est en panne !": {
+      "f": "siwis_c-est-en-panne",
+      "ms": 1089,
+      "slow": 1317
+    },
+    "tom_low|Merci ? Pour quoi ?": {
+      "f": "tom_low_merci-pour-quoi",
+      "ms": 1574,
+      "slow": 1938
+    },
+    "siwis|Les toilettes sont en panne !": {
+      "f": "siwis_les-toilettes-sont-en-panne-2",
+      "ms": 1631,
+      "slow": 2018
+    },
+    "tom_low|Oui, je suis désolé. C'est la glace dans les tuyaux.": {
+      "f": "tom_low_oui-je-suis-desole-c-est-la-glace-dans-les-t",
+      "ms": 3560,
+      "slow": 4497
+    },
+    "siwis|Pour aller à d'autres toilettes ?": {
+      "f": "siwis_pour-aller-a-d-autres-toilettes",
+      "ms": 1591,
+      "slow": 1964
+    },
+    "tom_low|C'est gratuit. Mais c'est en panne.": {
+      "f": "tom_low_c-est-gratuit-mais-c-est-en-panne",
+      "ms": 1947,
+      "slow": 2433
+    },
+    "tom_low|Oui… Mais… C'est urgent, non ?": {
+      "f": "tom_low_oui-mais-c-est-urgent-non",
+      "ms": 1865,
+      "slow": 2314
+    },
+    "siwis|Vous aimez le manège ?": {
+      "f": "siwis_vous-aimez-le-manege",
+      "ms": 1574,
+      "slow": 1935
+    },
+    "tom_low|Prenez la rue, tout droit, jusqu'à la Madeleine. Les toilettes sont sous la place.": {
+      "f": "tom_low_prenez-la-rue-tout-droit-jusqu-a-la-madelein",
+      "ms": 4631,
+      "slow": 5853
+    },
+    "tom_low|C'est deux euros. Bonne chance !": {
+      "f": "tom_low_c-est-deux-euros-bonne-chance",
+      "ms": 2508,
+      "slow": 3133
+    },
+    "siwis|C'est très, très urgent !": {
+      "f": "siwis_c-est-tres-tres-urgent",
+      "ms": 1738,
+      "slow": 2152
+    },
+    "siwis|Je suis détective. Voilà une pièce !": {
+      "f": "siwis_je-suis-detective-voila-une-piece",
+      "ms": 2657,
+      "slow": 3328
+    },
+    "siwis_low|Un… deux… trois… quatre…": {
+      "f": "siwis_low_un-deux-trois-quatre",
+      "ms": 1323,
+      "slow": 1626
+    },
+    "siwis_low|C'est ici, Madame !": {
+      "f": "siwis_low_c-est-ici-madame",
+      "ms": 1625,
+      "slow": 2010
+    },
+    "siwis|C'est où ?": {
+      "f": "siwis_c-est-ou",
+      "ms": 681,
+      "slow": 793
+    },
+    "siwis_low|C'est moi !": {
+      "f": "siwis_low_c-est-moi",
+      "ms": 821,
+      "slow": 974
+    },
+    "siwis|C'est qui ?": {
+      "f": "siwis_c-est-qui",
+      "ms": 768,
+      "slow": 910
+    },
+    "siwis_low|Oui, Madame ?": {
+      "f": "siwis_low_oui-madame",
+      "ms": 1259,
+      "slow": 1544
+    },
+    "siwis_low|C'est deux euros.": {
+      "f": "siwis_low_c-est-deux-euros",
+      "ms": 1114,
+      "slow": 1347
+    },
+    "siwis_low|Non, deux euros !": {
+      "f": "siwis_low_non-deux-euros",
+      "ms": 1496,
+      "slow": 1840
+    },
+    "siwis_low|Merci. La porte à gauche est occupée. La porte à droite est libre.": {
+      "f": "siwis_low_merci-la-porte-a-gauche-est-occupee-la-porte",
+      "ms": 4432,
+      "slow": 5603
+    },
+    "siwis_low|Voilà ! Bonne journée, Madame !": {
+      "f": "siwis_low_voila-bonne-journee-madame",
+      "ms": 2449,
+      "slow": 3064
+    },
+    "tom_high|Allô ? Oui, c'est le directeur du Ritz.": {
+      "f": "tom_high_allo-oui-c-est-le-directeur-du-ritz",
+      "ms": 3051,
+      "slow": 3846
+    },
+    "tom_high|C'est terrible ! Il n'y a pas de sapin au Ritz ! Pas de sapin !": {
+      "f": "tom_high_c-est-terrible-il-n-y-a-pas-de-sapin-au-ritz",
+      "ms": 4069,
+      "slow": 5136
+    },
+    "tom_high|Le camion des sapins est en panne. Noël sans sapin ! Oh, mon Dieu !": {
+      "f": "tom_high_le-camion-des-sapins-est-en-panne-noel-sans-",
+      "ms": 4381,
+      "slow": 5537
+    },
+    "tom_high|Au revoir. Je suis très triste.": {
+      "f": "tom_high_au-revoir-je-suis-tres-triste",
+      "ms": 2755,
+      "slow": 3449
+    },
+    "tom_high|Bonsoir ? Non, c'est le matin…": {
+      "f": "tom_high_bonsoir-non-c-est-le-matin",
+      "ms": 2691,
+      "slow": 3368
+    },
+    "tom_high|Pardon ?": {
+      "f": "tom_high_pardon",
+      "ms": 609,
+      "slow": 704
+    },
+    "siwis|Joyeux… euh…": {
+      "f": "siwis_joyeux-euh",
+      "ms": 897,
+      "slow": 1073
+    },
+    "tom_high|Bonjour, Madame. Je suis triste.": {
+      "f": "tom_high_bonjour-madame-je-suis-triste",
+      "ms": 2900,
+      "slow": 3641
+    },
+    "siwis|J'ai entendu : il n'y a pas de sapin au Ritz.": {
+      "f": "siwis_j-ai-entendu-il-n-y-a-pas-de-sapin-au-ritz",
+      "ms": 2611,
+      "slow": 3272
+    },
+    "siwis|Je vais acheter un sapin !": {
+      "f": "siwis_je-vais-acheter-un-sapin",
+      "ms": 1630,
+      "slow": 2021
+    },
+    "tom_high|Une glace ? Non, un sapin !": {
+      "f": "tom_high_une-glace-non-un-sapin",
+      "ms": 2151,
+      "slow": 2676
+    },
+    "siwis|Je vais acheter une glace !": {
+      "f": "siwis_je-vais-acheter-une-glace",
+      "ms": 1729,
+      "slow": 2139
+    },
+    "tom_high|Manger un sapin ?": {
+      "f": "tom_high_manger-un-sapin",
+      "ms": 1392,
+      "slow": 1705
+    },
+    "siwis|Je vais manger un sapin !": {
+      "f": "siwis_je-vais-manger-un-sapin",
+      "ms": 1574,
+      "slow": 1942
+    },
+    "tom_high|Oui ! Et Noël, c'est dans trois semaines !": {
+      "f": "tom_high_oui-et-noel-c-est-dans-trois-semaines",
+      "ms": 2467,
+      "slow": 3088
+    },
+    "tom_high|Vous ? C'est vrai ? Oh, merci, Madame !": {
+      "f": "tom_high_vous-c-est-vrai-oh-merci-madame",
+      "ms": 2737,
+      "slow": 3434
+    },
+    "tom_high|Voilà cinquante euros. Un sapin pas trop grand, pas trop petit !": {
+      "f": "tom_high_voila-cinquante-euros-un-sapin-pas-trop-gran",
+      "ms": 3757,
+      "slow": 4735
+    },
+    "siwis|Bonjour, Monsieur. Je voudrais un sapin.": {
+      "f": "siwis_bonjour-monsieur-je-voudrais-un-sapin",
+      "ms": 2553,
+      "slow": 3194
+    },
+    "tom|Bonjour, Madame. Bonjour !": {
+      "f": "tom_bonjour-madame-bonjour",
+      "ms": 2295,
+      "slow": 2866
+    },
+    "siwis|Je voudrais un sapin.": {
+      "f": "siwis_je-voudrais-un-sapin",
+      "ms": 1362,
+      "slow": 1665
+    },
+    "tom|Un banc ? Ici, ce sont des sapins !": {
+      "f": "tom_un-banc-ici-ce-sont-des-sapins",
+      "ms": 2212,
+      "slow": 2753
+    },
+    "siwis|Bonjour. Je voudrais un banc.": {
+      "f": "siwis_bonjour-je-voudrais-un-banc",
+      "ms": 2253,
+      "slow": 2805
+    },
+    "siwis|Non, il est trop grand.": {
+      "f": "siwis_non-il-est-trop-grand",
+      "ms": 1635,
+      "slow": 2015
+    },
+    "tom|Petit ? Il est énorme !": {
+      "f": "tom_petit-il-est-enorme",
+      "ms": 1461,
+      "slow": 1796
+    },
+    "siwis|Non, il est trop petit.": {
+      "f": "siwis_non-il-est-trop-petit",
+      "ms": 1514,
+      "slow": 1858
+    },
+    "tom|Et la porte du Ritz ? Elle est petite !": {
+      "f": "tom_et-la-porte-du-ritz-elle-est-petite",
+      "ms": 2792,
+      "slow": 3499
+    },
+    "tom|Celui-ci ? Il a cinq mètres !": {
+      "f": "tom_celui-ci-il-a-cinq-metres",
+      "ms": 2136,
+      "slow": 2655
+    },
+    "tom|Grand ? C'est un sapin pour une souris !": {
+      "f": "tom_grand-c-est-un-sapin-pour-une-souris",
+      "ms": 2474,
+      "slow": 3092
+    },
+    "tom|On ne mange pas les sapins !": {
+      "f": "tom_on-ne-mange-pas-les-sapins",
+      "ms": 1634,
+      "slow": 2012
+    },
+    "tom|Et celui-là ? Il a trente centimètres.": {
+      "f": "tom_et-celui-la-il-a-trente-centimetres",
+      "ms": 2672,
+      "slow": 3342
+    },
+    "siwis|Oui, il est parfait !": {
+      "f": "siwis_oui-il-est-parfait",
+      "ms": 1295,
+      "slow": 1575
+    },
+    "tom|Fermé ? Un sapin ?": {
+      "f": "tom_ferme-un-sapin",
+      "ms": 1489,
+      "slow": 1824
+    },
+    "siwis|Non, il est fermé.": {
+      "f": "siwis_non-il-est-ferme",
+      "ms": 1209,
+      "slow": 1477
+    },
+    "tom|Un sapin en panne ? Ha, ha !": {
+      "f": "tom_un-sapin-en-panne-ha-ha",
+      "ms": 2176,
+      "slow": 2716
+    },
+    "siwis|Non, il est en panne.": {
+      "f": "siwis_non-il-est-en-panne",
+      "ms": 1450,
+      "slow": 1787
+    },
+    "tom|Et ce sapin ? Il est grand comme vous.": {
+      "f": "tom_et-ce-sapin-il-est-grand-comme-vous",
+      "ms": 2280,
+      "slow": 2848
+    },
+    "tom|Quarante-cinq euros, s'il vous plaît.": {
+      "f": "tom_quarante-cinq-euros-s-il-vous-plait",
+      "ms": 2168,
+      "slow": 2711
+    },
+    "tom|Non, quarante-cinq euros !": {
+      "f": "tom_non-quarante-cinq-euros",
+      "ms": 1699,
+      "slow": 2106
+    },
+    "tom|Merci ! Attention aux tables !": {
+      "f": "tom_merci-attention-aux-tables",
+      "ms": 1912,
+      "slow": 2389
+    },
+    "siwis_high|Le manège ! Un tour, deux tours !": {
+      "f": "siwis_high_le-manege-un-tour-deux-tours",
+      "ms": 2656,
+      "slow": 3333
+    },
+    "siwis_low|Pardon !": {
+      "f": "siwis_low_pardon-2",
+      "ms": 724,
+      "slow": 855
+    },
+    "siwis|Voilà la fontaine !": {
+      "f": "siwis_voila-la-fontaine",
+      "ms": 1394,
+      "slow": 1707
+    },
+    "siwis|Oh non ! En panne !": {
+      "f": "siwis_oh-non-en-panne",
+      "ms": 1542,
+      "slow": 1901
+    },
+    "siwis|Oh, pardon !": {
+      "f": "siwis_oh-pardon-2",
+      "ms": 1132,
+      "slow": 1365
+    },
+    "tom|Oh ! Passez, Madame !": {
+      "f": "tom_oh-passez-madame",
+      "ms": 1585,
+      "slow": 1968
+    },
+    "siwis|Il n'y a pas de place !": {
+      "f": "siwis_il-n-y-a-pas-de-place",
+      "ms": 1407,
+      "slow": 1727
+    },
+    "siwis|Et voilà le sapin !": {
+      "f": "siwis_et-voila-le-sapin",
+      "ms": 1257,
+      "slow": 1528
+    },
+    "siwis|la lettre": {
+      "f": "siwis_la-lettre",
+      "ms": 1017,
+      "slow": 1223
+    },
+    "siwis|l'enveloppe": {
+      "f": "siwis_l-enveloppe",
+      "ms": 859,
+      "slow": 1024
+    },
+    "siwis|le timbre": {
+      "f": "siwis_le-timbre",
+      "ms": 985,
+      "slow": 1182
+    },
+    "siwis|l'adresse": {
+      "f": "siwis_l-adresse",
+      "ms": 962,
+      "slow": 1152
+    },
+    "siwis|Cher Père Noël": {
+      "f": "siwis_cher-pere-noel",
+      "ms": 1465,
+      "slow": 1798
+    },
+    "siwis|J'ai été sage.": {
+      "f": "siwis_j-ai-ete-sage",
+      "ms": 1233,
+      "slow": 1506
+    },
+    "siwis|le jouet": {
+      "f": "siwis_le-jouet",
+      "ms": 785,
+      "slow": 938
+    },
+    "siwis|la poste": {
+      "f": "siwis_la-poste",
+      "ms": 1054,
+      "slow": 1267
+    },
+    "siwis|la factrice": {
+      "f": "siwis_la-factrice",
+      "ms": 1298,
+      "slow": 1591
+    },
+    "siwis|la boîte aux lettres": {
+      "f": "siwis_la-boite-aux-lettres",
+      "ms": 1406,
+      "slow": 1731
+    },
+    "siwis|envoyer": {
+      "f": "siwis_envoyer",
+      "ms": 910,
+      "slow": 1092
+    },
+    "siwis|Il manque": {
+      "f": "siwis_il-manque",
+      "ms": 864,
+      "slow": 1040
+    },
+    "siwis|la noix": {
+      "f": "siwis_la-noix",
+      "ms": 793,
+      "slow": 946
+    },
+    "siwis|J'ai perdu": {
+      "f": "siwis_j-ai-perdu",
+      "ms": 915,
+      "slow": 1098
+    },
+    "siwis|sous les toits": {
+      "f": "siwis_sous-les-toits",
+      "ms": 947,
+      "slow": 1135
+    },
+    "siwis|le troisième étage": {
+      "f": "siwis_le-troisieme-etage",
+      "ms": 1518,
+      "slow": 1868
+    },
+    "siwis|Le timbre est sur l'enveloppe.": {
+      "f": "siwis_le-timbre-est-sur-l-enveloppe",
+      "ms": 1670,
+      "slow": 2063
+    },
+    "siwis|Je voudrais un jouet, s'il vous plaît.": {
+      "f": "siwis_je-voudrais-un-jouet-s-il-vous-plait",
+      "ms": 1876,
+      "slow": 2335
+    },
+    "siwis|Je voudrais envoyer une lettre.": {
+      "f": "siwis_je-voudrais-envoyer-une-lettre",
+      "ms": 2074,
+      "slow": 2576
+    },
+    "siwis|Il manque un sac !": {
+      "f": "siwis_il-manque-un-sac",
+      "ms": 1333,
+      "slow": 1626
+    },
+    "siwis|J'ai perdu l'adresse.": {
+      "f": "siwis_j-ai-perdu-l-adresse",
+      "ms": 1515,
+      "slow": 1864
+    },
+    "siwis_high|Je veux écrire une lettre !": {
+      "f": "siwis_high_je-veux-ecrire-une-lettre",
+      "ms": 1781,
+      "slow": 2207
+    },
+    "siwis_low|Merci, Madame ! Lisez bien l'adresse !": {
+      "f": "siwis_low_merci-madame-lisez-bien-l-adresse",
+      "ms": 2775,
+      "slow": 3483
+    },
+    "siwis|Il n'y a pas de roi à Paris…": {
+      "f": "siwis_il-n-y-a-pas-de-roi-a-paris",
+      "ms": 1547,
+      "slow": 1917
+    },
+    "siwis_high|Bonjour ! Je veux écrire au Père Noël. Vous aidez ?": {
+      "f": "siwis_high_bonjour-je-veux-ecrire-au-pere-noel-vous-aid",
+      "ms": 3970,
+      "slow": 5015
+    },
+    "siwis|Cher Père Noël,": {
+      "f": "siwis_cher-pere-noel-2",
+      "ms": 1350,
+      "slow": 1645
+    },
+    "siwis_high|Non ! Je n'ai pas perdu !": {
+      "f": "siwis_high_non-je-n-ai-pas-perdu",
+      "ms": 1727,
+      "slow": 2135
+    },
+    "siwis|J'ai perdu.": {
+      "f": "siwis_j-ai-perdu-2",
+      "ms": 1000,
+      "slow": 1202
+    },
+    "siwis_high|Un peu… Mais pas dans la lettre !": {
+      "f": "siwis_high_un-peu-mais-pas-dans-la-lettre",
+      "ms": 1649,
+      "slow": 2035
+    },
+    "siwis_high|Ooh ! Et après ?": {
+      "f": "siwis_high_ooh-et-apres",
+      "ms": 1367,
+      "slow": 1669
+    },
+    "siwis|Je voudrais un petit vélo.": {
+      "f": "siwis_je-voudrais-un-petit-velo",
+      "ms": 1517,
+      "slow": 1864
+    },
+    "siwis|Je voudrais un livre.": {
+      "f": "siwis_je-voudrais-un-livre",
+      "ms": 1435,
+      "slow": 1761
+    },
+    "siwis|Je voudrais une écharpe rouge.": {
+      "f": "siwis_je-voudrais-une-echarpe-rouge",
+      "ms": 1862,
+      "slow": 2311
+    },
+    "siwis_high|J'ai été sage ! Oui ! Et maintenant, un jouet ?": {
+      "f": "siwis_high_j-ai-ete-sage-oui-et-maintenant-un-jouet",
+      "ms": 3134,
+      "slow": 3947
+    },
+    "siwis_high|Un petit vélo ! Oh oui ! Pour aller très vite !": {
+      "f": "siwis_high_un-petit-velo-oh-oui-pour-aller-tres-vite",
+      "ms": 3226,
+      "slow": 4060
+    },
+    "siwis_high|Un livre ! Oh oui ! Avec des chats gentils !": {
+      "f": "siwis_high_un-livre-oh-oui-avec-des-chats-gentils",
+      "ms": 2798,
+      "slow": 3525
+    },
+    "siwis_high|Une écharpe rouge ! Oh oui ! J'ai froid !": {
+      "f": "siwis_high_une-echarpe-rouge-oh-oui-j-ai-froid",
+      "ms": 2832,
+      "slow": 3553
+    },
+    "siwis|Merci, Père Noël !": {
+      "f": "siwis_merci-pere-noel",
+      "ms": 1575,
+      "slow": 1937
+    },
+    "siwis_high|Voilà la lettre ! Et maintenant ?": {
+      "f": "siwis_high_voila-la-lettre-et-maintenant",
+      "ms": 2156,
+      "slow": 2693
+    },
+    "siwis_high|Non, pas ça !": {
+      "f": "siwis_high_non-pas-ca",
+      "ms": 1110,
+      "slow": 1340
+    },
+    "siwis_high|L'enveloppe ! Et il manque… ?": {
+      "f": "siwis_high_l-enveloppe-et-il-manque",
+      "ms": 1802,
+      "slow": 2229
+    },
+    "siwis_high|Le timbre ! Merci ! À la poste, vite !": {
+      "f": "siwis_high_le-timbre-merci-a-la-poste-vite",
+      "ms": 3249,
+      "slow": 4106
+    },
+    "siwis|Je voudrais envoyer une lettre !": {
+      "f": "siwis_je-voudrais-envoyer-une-lettre-2",
+      "ms": 1745,
+      "slow": 2157
+    },
+    "siwis|C'est pour le Père Noël !": {
+      "f": "siwis_c-est-pour-le-pere-noel",
+      "ms": 1482,
+      "slow": 1844
+    },
+    "siwis|Je suis détective. Il y a un problème ?": {
+      "f": "siwis_je-suis-detective-il-y-a-un-probleme",
+      "ms": 2601,
+      "slow": 3266
+    },
+    "tom_high|Cent un timbres… cent deux timbres… Chute !": {
+      "f": "tom_high_cent-un-timbres-cent-deux-timbres-chute",
+      "ms": 2796,
+      "slow": 3506
+    },
+    "tom_high|Le Père Noël ? Oh, Madame… J'ai perdu un sac ! Un sac de lettres pour le Père Noël !": {
+      "f": "tom_high_le-pere-noel-oh-madame-j-ai-perdu-un-sac-un-",
+      "ms": 5754,
+      "slow": 7299
+    },
+    "tom_high|La noix ? Elle n'est pas à moi !": {
+      "f": "tom_high_la-noix-elle-n-est-pas-a-moi",
+      "ms": 2016,
+      "slow": 2504
+    },
+    "tom_high|Ce n'est pas une personne…": {
+      "f": "tom_high_ce-n-est-pas-une-personne",
+      "ms": 1688,
+      "slow": 2093
+    },
+    "siwis|Qui est-ce ?": {
+      "f": "siwis_qui-est-ce",
+      "ms": 877,
+      "slow": 1045
+    },
+    "tom_high|Ici, il y a une petite chose…": {
+      "f": "tom_high_ici-il-y-a-une-petite-chose",
+      "ms": 2346,
+      "slow": 2925
+    },
+    "tom_high|C'est une noix. Avec un papier en or. Mais il n'y a pas de mots…": {
+      "f": "tom_high_c-est-une-noix-avec-un-papier-en-or-mais-il-",
+      "ms": 4629,
+      "slow": 5854
+    },
+    "siwis|Qui était ici ?": {
+      "f": "siwis_qui-etait-ici",
+      "ms": 1055,
+      "slow": 1284
+    },
+    "tom_high|Le chat ? Quel chat ?": {
+      "f": "tom_high_le-chat-quel-chat",
+      "ms": 1239,
+      "slow": 1517
+    },
+    "siwis|Où était le chat ?": {
+      "f": "siwis_ou-etait-le-chat",
+      "ms": 960,
+      "slow": 1158
+    },
+    "tom_high|Je ne sais pas !": {
+      "f": "tom_high_je-ne-sais-pas",
+      "ms": 1087,
+      "slow": 1321
+    },
+    "siwis|Pourquoi une noix ?": {
+      "f": "siwis_pourquoi-une-noix",
+      "ms": 1121,
+      "slow": 1368
+    },
+    "tom_high|Un homme en rouge, avec une barbe blanche !": {
+      "f": "tom_high_un-homme-en-rouge-avec-une-barbe-blanche",
+      "ms": 3131,
+      "slow": 3931
+    },
+    "siwis|Je peux aider ?": {
+      "f": "siwis_je-peux-aider",
+      "ms": 1127,
+      "slow": 1362
+    },
+    "tom_high|Dormir ? Non ! Il y a trop de lettres !": {
+      "f": "tom_high_dormir-non-il-y-a-trop-de-lettres",
+      "ms": 2796,
+      "slow": 3500
+    },
+    "siwis|Je peux dormir ici ?": {
+      "f": "siwis_je-peux-dormir-ici",
+      "ms": 1309,
+      "slow": 1593
+    },
+    "tom_high|Non ! C'est important !": {
+      "f": "tom_high_non-c-est-important",
+      "ms": 1658,
+      "slow": 2051
+    },
+    "siwis|Je peux manger la noix ?": {
+      "f": "siwis_je-peux-manger-la-noix",
+      "ms": 1307,
+      "slow": 1598
+    },
+    "tom_high|Et il y a six lettres ici. Et il manque une factrice !": {
+      "f": "tom_high_et-il-y-a-six-lettres-ici-et-il-manque-une-f",
+      "ms": 3702,
+      "slow": 4667
+    },
+    "tom_high|Oh oui, merci ! Voilà six lettres !": {
+      "f": "tom_high_oh-oui-merci-voila-six-lettres",
+      "ms": 2675,
+      "slow": 3353
+    },
+    "siwis|Non, ce n'est pas ici.": {
+      "f": "siwis_non-ce-n-est-pas-ici",
+      "ms": 1475,
+      "slow": 1811
+    },
+    "siwis|Cinq lettres ! Et la sixième ?": {
+      "f": "siwis_cinq-lettres-et-la-sixieme",
+      "ms": 2145,
+      "slow": 2674
+    },
+    "siwis|Madame Petit, douze, rue de la Paix, premier étage.": {
+      "f": "siwis_madame-petit-douze-rue-de-la-paix-premier-et",
+      "ms": 3635,
+      "slow": 4583
+    },
+    "siwis_low|Une lettre ! Merci, Madame !": {
+      "f": "siwis_low_une-lettre-merci-madame",
+      "ms": 2175,
+      "slow": 2712
+    },
+    "siwis|Monsieur Max, six, rue du Chat, troisième étage.": {
+      "f": "siwis_monsieur-max-six-rue-du-chat-troisieme-etage",
+      "ms": 3754,
+      "slow": 4734
+    },
+    "tom|Pour moi ? Merci beaucoup !": {
+      "f": "tom_pour-moi-merci-beaucoup",
+      "ms": 1731,
+      "slow": 2144
+    },
+    "siwis|Monsieur Blanc, quinze, quai du Louvre, rez-de-chaussée.": {
+      "f": "siwis_monsieur-blanc-quinze-quai-du-louvre-rez-de-",
+      "ms": 3226,
+      "slow": 4061
+    },
+    "tom_low|Ah ! Enfin ! Bonne journée !": {
+      "f": "tom_low_ah-enfin-bonne-journee",
+      "ms": 1873,
+      "slow": 2321
+    },
+    "siwis|Léa Moreau, quarante-deux, rue des Bons-Enfants.": {
+      "f": "siwis_lea-moreau-quarante-deux-rue-des-bons-enfant",
+      "ms": 2775,
+      "slow": 3480
+    },
+    "tom_low|Léa ? Elle est au quatrième étage !": {
+      "f": "tom_low_lea-elle-est-au-quatrieme-etage",
+      "ms": 2661,
+      "slow": 3334
+    },
+    "siwis_high|C'est du Père Noël ? Oh, merci !": {
+      "f": "siwis_high_c-est-du-pere-noel-oh-merci",
+      "ms": 2363,
+      "slow": 2948
+    },
+    "siwis|Madame Duval, trente et un, rue Saint-Honoré.": {
+      "f": "siwis_madame-duval-trente-et-un-rue-saint-honore",
+      "ms": 3157,
+      "slow": 3970
+    },
+    "tom|Madame Duval ? Au deuxième étage. Elle danse !": {
+      "f": "tom_madame-duval-au-deuxieme-etage-elle-danse",
+      "ms": 4172,
+      "slow": 5268
+    },
+    "siwis_low|Plié ! Une lettre ! Merci !": {
+      "f": "siwis_low_plie-une-lettre-merci",
+      "ms": 2629,
+      "slow": 3295
+    },
+    "siwis|la barbe": {
+      "f": "siwis_la-barbe",
+      "ms": 1002,
+      "slow": 1221
+    },
+    "siwis|la hotte": {
+      "f": "siwis_la-hotte",
+      "ms": 1054,
+      "slow": 1275
+    },
+    "siwis|les bottes": {
+      "f": "siwis_les-bottes",
+      "ms": 1042,
+      "slow": 1268
+    },
+    "siwis|la ceinture": {
+      "f": "siwis_la-ceinture",
+      "ms": 1094,
+      "slow": 1325
+    },
+    "siwis|le bonnet": {
+      "f": "siwis_le-bonnet",
+      "ms": 872,
+      "slow": 1056
+    },
+    "siwis|les gants": {
+      "f": "siwis_les-gants",
+      "ms": 796,
+      "slow": 941
+    },
+    "siwis|J'ai vu": {
+      "f": "siwis_j-ai-vu",
+      "ms": 774,
+      "slow": 916
+    },
+    "siwis|le grand magasin": {
+      "f": "siwis_le-grand-magasin",
+      "ms": 1187,
+      "slow": 1455
+    },
+    "siwis|la vitrine": {
+      "f": "siwis_la-vitrine",
+      "ms": 1026,
+      "slow": 1230
+    },
+    "siwis|le rayon des jouets": {
+      "f": "siwis_le-rayon-des-jouets",
+      "ms": 1245,
+      "slow": 1520
+    },
+    "siwis|l'escalier roulant": {
+      "f": "siwis_l-escalier-roulant",
+      "ms": 1318,
+      "slow": 1609
+    },
+    "siwis|hier": {
+      "f": "siwis_hier",
+      "ms": 619,
+      "slow": 714
+    },
+    "siwis|J'étais à": {
+      "f": "siwis_j-etais-a",
+      "ms": 947,
+      "slow": 1134
+    },
+    "siwis|le lutin": {
+      "f": "siwis_le-lutin",
+      "ms": 911,
+      "slow": 1088
+    },
+    "siwis|le rayon des livres": {
+      "f": "siwis_le-rayon-des-livres",
+      "ms": 1417,
+      "slow": 1736
+    },
+    "siwis|Il a une barbe blanche.": {
+      "f": "siwis_il-a-une-barbe-blanche",
+      "ms": 1551,
+      "slow": 1916
+    },
+    "siwis|J'ai vu un homme en rouge.": {
+      "f": "siwis_j-ai-vu-un-homme-en-rouge",
+      "ms": 1630,
+      "slow": 2016
+    },
+    "siwis|Il porte des gants verts.": {
+      "f": "siwis_il-porte-des-gants-verts",
+      "ms": 1552,
+      "slow": 1905
+    },
+    "siwis|Le rayon des jouets est au troisième étage.": {
+      "f": "siwis_le-rayon-des-jouets-est-au-troisieme-etage",
+      "ms": 2382,
+      "slow": 2972
+    },
+    "siwis|Hier, j'étais à la poste.": {
+      "f": "siwis_hier-j-etais-a-la-poste",
+      "ms": 1940,
+      "slow": 2405
+    },
+    "siwis|J'étais ici.": {
+      "f": "siwis_j-etais-ici",
+      "ms": 1013,
+      "slow": 1230
+    },
+    "siwis|Oh là là…": {
+      "f": "siwis_oh-la-la-2",
+      "ms": 858,
+      "slow": 1037
+    },
+    "siwis|Attendez, Monsieur !": {
+      "f": "siwis_attendez-monsieur",
+      "ms": 1250,
+      "slow": 1524
+    },
+    "tom_low|Bonjour.": {
+      "f": "tom_low_bonjour-2",
+      "ms": 1127,
+      "slow": 1358
+    },
+    "tom_low|J'étais à la poste pour mes lettres. Mais il manque un sac !": {
+      "f": "tom_low_j-etais-a-la-poste-pour-mes-lettres-mais-il-",
+      "ms": 4132,
+      "slow": 5218
+    },
+    "siwis|Je vais trouver les lettres !": {
+      "f": "siwis_je-vais-trouver-les-lettres",
+      "ms": 1574,
+      "slow": 1939
+    },
+    "siwis|S'il vous plaît, j'ai une question !": {
+      "f": "siwis_s-il-vous-plait-j-ai-une-question",
+      "ms": 1944,
+      "slow": 2414
+    },
+    "siwis|Je cherche un homme en rouge !": {
+      "f": "siwis_je-cherche-un-homme-en-rouge",
+      "ms": 1943,
+      "slow": 2413
+    },
+    "tom_low|Où est mon gant ? Où est le petit garçon ?": {
+      "f": "tom_low_ou-est-mon-gant-ou-est-le-petit-garcon",
+      "ms": 2294,
+      "slow": 2855
+    },
+    "tom_low|Un homme en rouge ? Il y a dix hommes en rouge ici ! Ce sont des lutins du Père Noël.": {
+      "f": "tom_low_un-homme-en-rouge-il-y-a-dix-hommes-en-rouge",
+      "ms": 5632,
+      "slow": 7138
+    },
+    "siwis|Je peux parler aux lutins ?": {
+      "f": "siwis_je-peux-parler-aux-lutins",
+      "ms": 1405,
+      "slow": 1722
+    },
+    "tom_low|Manger ? Oh, mon Dieu !": {
+      "f": "tom_low_manger-oh-mon-dieu",
+      "ms": 1623,
+      "slow": 2011
+    },
+    "siwis|Je peux manger les lutins ?": {
+      "f": "siwis_je-peux-manger-les-lutins",
+      "ms": 1482,
+      "slow": 1827
+    },
+    "tom_low|Quelle robe ?": {
+      "f": "tom_low_quelle-robe",
+      "ms": 748,
+      "slow": 880
+    },
+    "siwis|Je peux essayer la robe ?": {
+      "f": "siwis_je-peux-essayer-la-robe",
+      "ms": 1657,
+      "slow": 2042
+    },
+    "tom_low|Oui, oui. Mais vite ! C'est Noël !": {
+      "f": "tom_low_oui-oui-mais-vite-c-est-noel",
+      "ms": 2781,
+      "slow": 3493
+    },
+    "siwis|Bonjour. Où étiez-vous hier ?": {
+      "f": "siwis_bonjour-ou-etiez-vous-hier",
+      "ms": 2038,
+      "slow": 2542
+    },
+    "tom_high|Demain ? Je ne sais pas encore !": {
+      "f": "tom_high_demain-je-ne-sais-pas-encore",
+      "ms": 2372,
+      "slow": 2959
+    },
+    "siwis|Bonjour. Où êtes-vous demain ?": {
+      "f": "siwis_bonjour-ou-etes-vous-demain",
+      "ms": 1918,
+      "slow": 2385
+    },
+    "tom_high|Bonjour d'abord ! Ho, ho !": {
+      "f": "tom_high_bonjour-d-abord-ho-ho",
+      "ms": 2047,
+      "slow": 2547
+    },
+    "siwis|Où étiez-vous hier ?": {
+      "f": "siwis_ou-etiez-vous-hier",
+      "ms": 1144,
+      "slow": 1392
+    },
+    "tom_high|Ho, ho, ho !": {
+      "f": "tom_high_ho-ho-ho",
+      "ms": 868,
+      "slow": 1039
+    },
+    "tom_high|Hier ? J'étais ici, au rayon des jouets.": {
+      "f": "tom_high_hier-j-etais-ici-au-rayon-des-jouets",
+      "ms": 3337,
+      "slow": 4203
+    },
+    "tom_high|Joyeux Noël ! Ho, ho !": {
+      "f": "tom_high_joyeux-noel-ho-ho",
+      "ms": 1812,
+      "slow": 2242
+    },
+    "tom|Bonjour, Madame !": {
+      "f": "tom_bonjour-madame",
+      "ms": 1473,
+      "slow": 1828
+    },
+    "tom|J'étais ici aussi. Au premier étage, avec les livres.": {
+      "f": "tom_j-etais-ici-aussi-au-premier-etage-avec-les-",
+      "ms": 4285,
+      "slow": 5405
+    },
+    "siwis|Vous portez des gants blancs.": {
+      "f": "siwis_vous-portez-des-gants-blancs",
+      "ms": 1643,
+      "slow": 2030
+    },
+    "tom|Verts ? Non. Regardez !": {
+      "f": "tom_verts-non-regardez",
+      "ms": 2144,
+      "slow": 2674
+    },
+    "siwis|Vous portez des gants verts.": {
+      "f": "siwis_vous-portez-des-gants-verts",
+      "ms": 1626,
+      "slow": 2011
+    },
+    "tom|Une robe ? C'est un manteau !": {
+      "f": "tom_une-robe-c-est-un-manteau",
+      "ms": 1747,
+      "slow": 2164
+    },
+    "siwis|Vous portez une robe.": {
+      "f": "siwis_vous-portez-une-robe",
+      "ms": 1499,
+      "slow": 1847
+    },
+    "tom|Oui ! Des gants verts ? Demandez là-bas !": {
+      "f": "tom_oui-des-gants-verts-demandez-la-bas",
+      "ms": 2638,
+      "slow": 3303
+    },
+    "siwis|Bonjour, Monsieur. Où étiez-vous hier ?": {
+      "f": "siwis_bonjour-monsieur-ou-etiez-vous-hier",
+      "ms": 2337,
+      "slow": 2921
+    },
+    "tom_low|Ils ne sont pas à vendre !": {
+      "f": "tom_low_ils-ne-sont-pas-a-vendre",
+      "ms": 1422,
+      "slow": 1752
+    },
+    "siwis|Bonjour. C'est combien, les gants ?": {
+      "f": "siwis_bonjour-c-est-combien-les-gants",
+      "ms": 2418,
+      "slow": 3023
+    },
+    "tom_low|Moi ? Oh non, Madame.": {
+      "f": "tom_low_moi-oh-non-madame",
+      "ms": 1667,
+      "slow": 2065
+    },
+    "tom_low|Hier ? J'étais à la poste.": {
+      "f": "tom_low_hier-j-etais-a-la-poste",
+      "ms": 2468,
+      "slow": 3085
+    },
+    "siwis|Pourquoi étiez-vous à la poste ?": {
+      "f": "siwis_pourquoi-etiez-vous-a-la-poste",
+      "ms": 1763,
+      "slow": 2180
+    },
+    "tom_low|Le vingt-cinq décembre ! Tout le monde sait ça !": {
+      "f": "tom_low_le-vingt-cinq-decembre-tout-le-monde-sait-ca",
+      "ms": 3149,
+      "slow": 3961
+    },
+    "siwis|Quand est-ce, Noël ?": {
+      "f": "siwis_quand-est-ce-noel",
+      "ms": 1218,
+      "slow": 1499
+    },
+    "tom_low|Bien, merci. Très occupé !": {
+      "f": "tom_low_bien-merci-tres-occupe",
+      "ms": 2059,
+      "slow": 2568
+    },
+    "tom_low|Pour… Pardon, Madame. Je suis en retard !": {
+      "f": "tom_low_pour-pardon-madame-je-suis-en-retard",
+      "ms": 3136,
+      "slow": 3946
+    },
+    "siwis|Il porte un manteau bleu.": {
+      "f": "siwis_il-porte-un-manteau-bleu",
+      "ms": 1578,
+      "slow": 1946
+    },
+    "siwis|Il porte un manteau rouge.": {
+      "f": "siwis_il-porte-un-manteau-rouge",
+      "ms": 1648,
+      "slow": 2031
+    },
+    "siwis|Il porte un manteau vert.": {
+      "f": "siwis_il-porte-un-manteau-vert",
+      "ms": 1517,
+      "slow": 1868
+    },
+    "siwis|Il a une barbe noire.": {
+      "f": "siwis_il-a-une-barbe-noire",
+      "ms": 1401,
+      "slow": 1719
+    },
+    "siwis|Il a une barbe rousse.": {
+      "f": "siwis_il-a-une-barbe-rousse",
+      "ms": 1486,
+      "slow": 1828
+    },
+    "siwis|Il porte un bonnet jaune.": {
+      "f": "siwis_il-porte-un-bonnet-jaune",
+      "ms": 1693,
+      "slow": 2089
+    },
+    "siwis|Il porte un bonnet rouge.": {
+      "f": "siwis_il-porte-un-bonnet-rouge",
+      "ms": 1825,
+      "slow": 2270
+    },
+    "siwis|Il porte un bonnet noir.": {
+      "f": "siwis_il-porte-un-bonnet-noir",
+      "ms": 1649,
+      "slow": 2035
+    },
+    "tom|J'ai vu un homme en rouge !": {
+      "f": "tom_j-ai-vu-un-homme-en-rouge",
+      "ms": 2308,
+      "slow": 2889
+    },
+    "siwis_low|J'ai vu un homme en rouge aussi !": {
+      "f": "siwis_low_j-ai-vu-un-homme-en-rouge-aussi",
+      "ms": 1669,
+      "slow": 2064
+    },
+    "siwis|Il porte des gants blancs !": {
+      "f": "siwis_il-porte-des-gants-blancs",
+      "ms": 1552,
+      "slow": 1904
+    },
+    "siwis|Il porte des gants verts !": {
+      "f": "siwis_il-porte-des-gants-verts-2",
+      "ms": 1585,
+      "slow": 1952
+    },
+    "siwis|Il porte des gants jaunes !": {
+      "f": "siwis_il-porte-des-gants-jaunes",
+      "ms": 1711,
+      "slow": 2123
+    },
+    "siwis_high|Il porte des gants verts !": {
+      "f": "siwis_high_il-porte-des-gants-verts",
+      "ms": 1616,
+      "slow": 1994
+    },
+    "siwis_low|Non, pas ça !": {
+      "f": "siwis_low_non-pas-ca",
+      "ms": 1121,
+      "slow": 1366
+    },
+    "siwis_low|Oui ! C'est lui !": {
+      "f": "siwis_low_oui-c-est-lui",
+      "ms": 1229,
+      "slow": 1499
+    },
+    "tom_high|Ho, ho ! Ce n'est pas moi !": {
+      "f": "tom_high_ho-ho-ce-n-est-pas-moi",
+      "ms": 1489,
+      "slow": 1829
+    },
+    "siwis_high|Non, pas cet étage !": {
+      "f": "siwis_high_non-pas-cet-etage",
+      "ms": 1548,
+      "slow": 1917
+    },
+    "siwis|Où est l'homme aux gants verts ?": {
+      "f": "siwis_ou-est-l-homme-aux-gants-verts",
+      "ms": 1467,
+      "slow": 1804
+    },
+    "siwis_high|Il est au premier étage, au rayon des livres !": {
+      "f": "siwis_high_il-est-au-premier-etage-au-rayon-des-livres",
+      "ms": 2795,
+      "slow": 3506
+    },
+    "siwis|Des gants verts ! Pas une écharpe verte !": {
+      "f": "siwis_des-gants-verts-pas-une-echarpe-verte",
+      "ms": 2455,
+      "slow": 3080
+    },
+    "siwis_low|Il est au deuxième étage. Vite, l'escalier roulant !": {
+      "f": "siwis_low_il-est-au-deuxieme-etage-vite-l-escalier-rou",
+      "ms": 3336,
+      "slow": 4197
+    },
+    "siwis|Des gants verts ! Pas des bottes vertes, pas un bonnet vert !": {
+      "f": "siwis_des-gants-verts-pas-des-bottes-vertes-pas-un",
+      "ms": 3297,
+      "slow": 4152
+    },
+    "tom_high|Il est au troisième étage, avec les jouets !": {
+      "f": "tom_high_il-est-au-troisieme-etage-avec-les-jouets",
+      "ms": 2964,
+      "slow": 3720
+    },
+    "siwis|Le voilà ! Attendez, Monsieur !": {
+      "f": "siwis_le-voila-attendez-monsieur",
+      "ms": 2072,
+      "slow": 2577
+    },
+    "siwis|la guirlande": {
+      "f": "siwis_la-guirlande",
+      "ms": 1262,
+      "slow": 1541
+    },
+    "siwis|l'étoile": {
+      "f": "siwis_l-etoile",
+      "ms": 996,
+      "slow": 1204
+    },
+    "siwis|la bougie": {
+      "f": "siwis_la-bougie",
+      "ms": 890,
+      "slow": 1068
+    },
+    "siwis|le ruban": {
+      "f": "siwis_le-ruban",
+      "ms": 925,
+      "slow": 1102
+    },
+    "siwis|accrocher": {
+      "f": "siwis_accrocher",
+      "ms": 975,
+      "slow": 1173
+    },
+    "siwis|la liste": {
+      "f": "siwis_la-liste",
+      "ms": 992,
+      "slow": 1200
+    },
+    "siwis|moins cher": {
+      "f": "siwis_moins-cher",
+      "ms": 1047,
+      "slow": 1276
+    },
+    "siwis|Je prends": {
+      "f": "siwis_je-prends",
+      "ms": 798,
+      "slow": 949
+    },
+    "siwis|J'ai acheté": {
+      "f": "siwis_j-ai-achete",
+      "ms": 893,
+      "slow": 1072
+    },
+    "siwis|le pain d'épices": {
+      "f": "siwis_le-pain-d-epices",
+      "ms": 1314,
+      "slow": 1618
+    },
+    "siwis|les marrons chauds": {
+      "f": "siwis_les-marrons-chauds",
+      "ms": 1235,
+      "slow": 1506
+    },
+    "siwis|le santon": {
+      "f": "siwis_le-santon",
+      "ms": 999,
+      "slow": 1203
+    },
+    "siwis|la lanterne": {
+      "f": "siwis_la-lanterne",
+      "ms": 1102,
+      "slow": 1345
+    },
+    "siwis|On a volé": {
+      "f": "siwis_on-a-vole",
+      "ms": 962,
+      "slow": 1158
+    },
+    "siwis|la neige": {
+      "f": "siwis_la-neige",
+      "ms": 1016,
+      "slow": 1222
+    },
+    "siwis|la luge": {
+      "f": "siwis_la-luge",
+      "ms": 1012,
+      "slow": 1221
+    },
+    "siwis|L'étoile est en haut.": {
+      "f": "siwis_l-etoile-est-en-haut",
+      "ms": 1246,
+      "slow": 1531
+    },
+    "siwis|Je vais accrocher la guirlande.": {
+      "f": "siwis_je-vais-accrocher-la-guirlande",
+      "ms": 1989,
+      "slow": 2472
+    },
+    "siwis|Trois boules rouges, s'il vous plaît.": {
+      "f": "siwis_trois-boules-rouges-s-il-vous-plait",
+      "ms": 2053,
+      "slow": 2548
+    },
+    "siwis|Je prends le ruban.": {
+      "f": "siwis_je-prends-le-ruban",
+      "ms": 1234,
+      "slow": 1503
+    },
+    "siwis|J'ai acheté les boules.": {
+      "f": "siwis_j-ai-achete-les-boules",
+      "ms": 1376,
+      "slow": 1683
+    },
+    "siwis|très cher": {
+      "f": "siwis_tres-cher",
+      "ms": 920,
+      "slow": 1092
+    },
+    "siwis|On a volé ma lanterne !": {
+      "f": "siwis_on-a-vole-ma-lanterne",
+      "ms": 1512,
+      "slow": 1865
+    },
+    "tom_high|Il faut une étoile, des boules, des bougies !": {
+      "f": "tom_high_il-faut-une-etoile-des-boules-des-bougies",
+      "ms": 2676,
+      "slow": 3359
+    },
+    "siwis|J'ai acheté les boules, l'étoile, la guirlande… C'est fini !": {
+      "f": "siwis_j-ai-achete-les-boules-l-etoile-la-guirlande",
+      "ms": 3168,
+      "slow": 3984
+    },
+    "siwis|Bonjour, Madame ! Je voudrais des boules.": {
+      "f": "siwis_bonjour-madame-je-voudrais-des-boules",
+      "ms": 2633,
+      "slow": 3300
+    },
+    "siwis_low|On dit bonjour, Madame.": {
+      "f": "siwis_low_on-dit-bonjour-madame",
+      "ms": 1792,
+      "slow": 2219
+    },
+    "siwis|Des boules !": {
+      "f": "siwis_des-boules",
+      "ms": 994,
+      "slow": 1197
+    },
+    "siwis_low|Des bus ? Au marché ?": {
+      "f": "siwis_low_des-bus-au-marche",
+      "ms": 1762,
+      "slow": 2185
+    },
+    "siwis|Bonjour ! Je voudrais des bus.": {
+      "f": "siwis_bonjour-je-voudrais-des-bus",
+      "ms": 2105,
+      "slow": 2613
+    },
+    "siwis_low|Entrez, entrez !": {
+      "f": "siwis_low_entrez-entrez",
+      "ms": 1415,
+      "slow": 1733
+    },
+    "siwis|Trois boules rouges.": {
+      "f": "siwis_trois-boules-rouges",
+      "ms": 1223,
+      "slow": 1483
+    },
+    "siwis_low|Treize ? Oh là là ! Pour un petit sapin ?": {
+      "f": "siwis_low_treize-oh-la-la-pour-un-petit-sapin",
+      "ms": 2714,
+      "slow": 3400
+    },
+    "siwis|Treize boules rouges.": {
+      "f": "siwis_treize-boules-rouges",
+      "ms": 1378,
+      "slow": 1694
+    },
+    "siwis_low|Les bleues ? Et la liste ?": {
+      "f": "siwis_low_les-bleues-et-la-liste",
+      "ms": 1699,
+      "slow": 2105
+    },
+    "siwis|Trois boules bleues.": {
+      "f": "siwis_trois-boules-bleues",
+      "ms": 1177,
+      "slow": 1431
+    },
+    "siwis_low|Bonjour ! Combien ? De quelle couleur ?": {
+      "f": "siwis_low_bonjour-combien-de-quelle-couleur",
+      "ms": 2839,
+      "slow": 3562
+    },
+    "siwis_low|Et maintenant, le petit sapin ! L'étoile ? En haut !": {
+      "f": "siwis_low_et-maintenant-le-petit-sapin-l-etoile-en-hau",
+      "ms": 3440,
+      "slow": 4343
+    },
+    "siwis_low|La guirlande ? Au milieu !": {
+      "f": "siwis_low_la-guirlande-au-milieu",
+      "ms": 1955,
+      "slow": 2423
+    },
+    "siwis_low|Et les boules ? En bas !": {
+      "f": "siwis_low_et-les-boules-en-bas",
+      "ms": 1675,
+      "slow": 2067
+    },
+    "siwis|Une bougie ? Oui, merci !": {
+      "f": "siwis_une-bougie-oui-merci",
+      "ms": 1916,
+      "slow": 2385
+    },
+    "siwis_low|Non, ce n'est pas un ruban !": {
+      "f": "siwis_low_non-ce-n-est-pas-un-ruban",
+      "ms": 1608,
+      "slow": 1986
+    },
+    "siwis|Un ruban ? Oui, merci !": {
+      "f": "siwis_un-ruban-oui-merci",
+      "ms": 1835,
+      "slow": 2272
+    },
+    "siwis_low|Un poisson ? Ha, ha !": {
+      "f": "siwis_low_un-poisson-ha-ha",
+      "ms": 1593,
+      "slow": 1963
+    },
+    "siwis|Un poisson ? Non, merci !": {
+      "f": "siwis_un-poisson-non-merci",
+      "ms": 2010,
+      "slow": 2498
+    },
+    "siwis_low|Et ça ? C'est un cadeau.": {
+      "f": "siwis_low_et-ca-c-est-un-cadeau",
+      "ms": 1765,
+      "slow": 2184
+    },
+    "siwis_low|Revenez avec la liste ! Bonne journée !": {
+      "f": "siwis_low_revenez-avec-la-liste-bonne-journee",
+      "ms": 2717,
+      "slow": 3406
+    },
+    "siwis|Des marrons, s'il vous plaît !": {
+      "f": "siwis_des-marrons-s-il-vous-plait",
+      "ms": 1747,
+      "slow": 2176
+    },
+    "siwis|Je prends les marrons !": {
+      "f": "siwis_je-prends-les-marrons",
+      "ms": 1261,
+      "slow": 1545
+    },
+    "siwis|Je cherche un voleur !": {
+      "f": "siwis_je-cherche-un-voleur",
+      "ms": 1426,
+      "slow": 1763
+    },
+    "tom_low|Marrons chauds ! Pas de questions ! Marrons chauds !": {
+      "f": "tom_low_marrons-chauds-pas-de-questions-marrons-chau",
+      "ms": 2975,
+      "slow": 3733
+    },
+    "tom_low|Ah, une cliente ! Quatre euros.": {
+      "f": "tom_low_ah-une-cliente-quatre-euros",
+      "ms": 2178,
+      "slow": 2715
+    },
+    "tom_low|Non, quatre euros !": {
+      "f": "tom_low_non-quatre-euros",
+      "ms": 1392,
+      "slow": 1707
+    },
+    "tom_low|Un voleur ? Oui, oui. Parlez à la dame des santons. On a volé un santon !": {
+      "f": "tom_low_un-voleur-oui-oui-parlez-a-la-dame-des-santo",
+      "ms": 5188,
+      "slow": 6576
+    },
+    "tom_low|Attention, les marrons sont chauds !": {
+      "f": "tom_low_attention-les-marrons-sont-chauds",
+      "ms": 2080,
+      "slow": 2594
+    },
+    "siwis|Bonjour ! C'est combien, le pain d'épices ?": {
+      "f": "siwis_bonjour-c-est-combien-le-pain-d-epices",
+      "ms": 2743,
+      "slow": 3451
+    },
+    "tom|Ici ! Devant vous !": {
+      "f": "tom_ici-devant-vous",
+      "ms": 1503,
+      "slow": 1843
+    },
+    "siwis|Bonjour ! C'est où, le pain ?": {
+      "f": "siwis_bonjour-c-est-ou-le-pain",
+      "ms": 2210,
+      "slow": 2757
+    },
+    "tom|Ah non, pas encore !": {
+      "f": "tom_ah-non-pas-encore",
+      "ms": 1736,
+      "slow": 2146
+    },
+    "siwis|Bonjour ! J'ai acheté le pain d'épices.": {
+      "f": "siwis_bonjour-j-ai-achete-le-pain-d-epices",
+      "ms": 2559,
+      "slow": 3204
+    },
+    "tom|Goûtez ! Goûtez !": {
+      "f": "tom_goutez-goutez",
+      "ms": 1166,
+      "slow": 1414
+    },
+    "tom|Dix euros, Madame !": {
+      "f": "tom_dix-euros-madame",
+      "ms": 1520,
+      "slow": 1873
+    },
+    "siwis_high|Ici, c'est six euros !": {
+      "f": "siwis_high_ici-c-est-six-euros",
+      "ms": 1432,
+      "slow": 1764
+    },
+    "siwis|Six euros ? C'est moins cher ! Je prends ça.": {
+      "f": "siwis_six-euros-c-est-moins-cher-je-prends-ca",
+      "ms": 3006,
+      "slow": 3773
+    },
+    "tom|Euh… Dix, c'est plus que six.": {
+      "f": "tom_euh-dix-c-est-plus-que-six",
+      "ms": 2311,
+      "slow": 2875
+    },
+    "siwis|Dix euros ? C'est moins cher ! Je prends ça.": {
+      "f": "siwis_dix-euros-c-est-moins-cher-je-prends-ca",
+      "ms": 2784,
+      "slow": 3504
+    },
+    "tom|Oh… Et mon pain d'épices ?": {
+      "f": "tom_oh-et-mon-pain-d-epices",
+      "ms": 1824,
+      "slow": 2255
+    },
+    "siwis|C'est très cher. Je pars.": {
+      "f": "siwis_c-est-tres-cher-je-pars",
+      "ms": 2030,
+      "slow": 2529
+    },
+    "siwis_high|Le petit pain d'épices, six euros.": {
+      "f": "siwis_high_le-petit-pain-d-epices-six-euros",
+      "ms": 2328,
+      "slow": 2901
+    },
+    "siwis_high|Merci, Madame ! Il est délicieux !": {
+      "f": "siwis_high_merci-madame-il-est-delicieux",
+      "ms": 2354,
+      "slow": 2948
+    },
+    "siwis|Bonjour. Pourquoi êtes-vous triste ?": {
+      "f": "siwis_bonjour-pourquoi-etes-vous-triste",
+      "ms": 2476,
+      "slow": 3100
+    },
+    "tom|Je ne suis pas petit !": {
+      "f": "tom_je-ne-suis-pas-petit",
+      "ms": 1500,
+      "slow": 1845
+    },
+    "siwis|Bonjour. Pourquoi êtes-vous petit ?": {
+      "f": "siwis_bonjour-pourquoi-etes-vous-petit",
+      "ms": 2339,
+      "slow": 2916
+    },
+    "tom|Quelle lanterne ? Il n'y a plus de lanterne !": {
+      "f": "tom_quelle-lanterne-il-n-y-a-plus-de-lanterne",
+      "ms": 2869,
+      "slow": 3593
+    },
+    "siwis|Bonjour. Je prends la lanterne !": {
+      "f": "siwis_bonjour-je-prends-la-lanterne",
+      "ms": 2347,
+      "slow": 2942
+    },
+    "tom|On a volé ma lanterne ! Ma belle lanterne rouge !": {
+      "f": "tom_on-a-vole-ma-lanterne-ma-belle-lanterne-roug",
+      "ms": 3359,
+      "slow": 4234
+    },
+    "siwis|Il y a un petit cadeau ?": {
+      "f": "siwis_il-y-a-un-petit-cadeau",
+      "ms": 1300,
+      "slow": 1583
+    },
+    "tom|Un gâteau ? Non !": {
+      "f": "tom_un-gateau-non",
+      "ms": 1207,
+      "slow": 1467
+    },
+    "siwis|Il y a un petit gâteau ?": {
+      "f": "siwis_il-y-a-un-petit-gateau",
+      "ms": 1347,
+      "slow": 1649
+    },
+    "tom|Oui, là-bas. Pourquoi ?": {
+      "f": "tom_oui-la-bas-pourquoi",
+      "ms": 1703,
+      "slow": 2105
+    },
+    "siwis|Il y a un grand sapin ?": {
+      "f": "siwis_il-y-a-un-grand-sapin",
+      "ms": 1415,
+      "slow": 1749
+    },
+    "tom|Oui ! Un ruban, dans un papier en or. C'est bizarre !": {
+      "f": "tom_oui-un-ruban-dans-un-papier-en-or-c-est-biza",
+      "ms": 3800,
+      "slow": 4804
+    },
+    "siwis_low|Moi aussi ! On a volé mon santon ! Et voilà : une pièce.": {
+      "f": "siwis_low_moi-aussi-on-a-vole-mon-santon-et-voila-une-",
+      "ms": 3805,
+      "slow": 4807
+    },
+    "siwis|Je peux avoir les papiers, s'il vous plaît ?": {
+      "f": "siwis_je-peux-avoir-les-papiers-s-il-vous-plait",
+      "ms": 2135,
+      "slow": 2665
+    },
+    "tom|Ma barbe ? Non !": {
+      "f": "tom_ma-barbe-non",
+      "ms": 1265,
+      "slow": 1547
+    },
+    "siwis|Je peux avoir la barbe, s'il vous plaît ?": {
+      "f": "siwis_je-peux-avoir-la-barbe-s-il-vous-plait",
+      "ms": 2122,
+      "slow": 2637
+    },
+    "tom|Euh… Il fait froid, oui.": {
+      "f": "tom_euh-il-fait-froid-oui",
+      "ms": 1626,
+      "slow": 2006
+    },
+    "siwis|Je peux avoir froid ?": {
+      "f": "siwis_je-peux-avoir-froid",
+      "ms": 1246,
+      "slow": 1523
+    },
+    "tom|Les papiers ? Oui, voilà. Trouvez ma lanterne !": {
+      "f": "tom_les-papiers-oui-voila-trouvez-ma-lanterne",
+      "ms": 3134,
+      "slow": 3948
+    },
+    "siwis|Ce n'est pas sur la liste !": {
+      "f": "siwis_ce-n-est-pas-sur-la-liste",
+      "ms": 1465,
+      "slow": 1807
+    },
+    "siwis|Non, je l'ai déjà !": {
+      "f": "siwis_non-je-l-ai-deja",
+      "ms": 1340,
+      "slow": 1645
+    },
+    "siwis|J'ai les bras pleins !": {
+      "f": "siwis_j-ai-les-bras-pleins",
+      "ms": 1190,
+      "slow": 1447
+    },
+    "siwis|Je n'ai pas assez d'argent !": {
+      "f": "siwis_je-n-ai-pas-assez-d-argent",
+      "ms": 1667,
+      "slow": 2063
+    },
+    "siwis|Je rends ça. Pardon !": {
+      "f": "siwis_je-rends-ca-pardon",
+      "ms": 1717,
+      "slow": 2135
+    },
+    "tom_low|La liste est finie ! Bravo, Madame !": {
+      "f": "tom_low_la-liste-est-finie-bravo-madame",
+      "ms": 2802,
+      "slow": 3519
+    },
+    "siwis|Je prends les boules rouges.": {
+      "f": "siwis_je-prends-les-boules-rouges",
+      "ms": 1539,
+      "slow": 1896
+    },
+    "siwis|Je prends les boules bleues.": {
+      "f": "siwis_je-prends-les-boules-bleues",
+      "ms": 1331,
+      "slow": 1630
+    },
+    "siwis|Je prends l'étoile.": {
+      "f": "siwis_je-prends-l-etoile",
+      "ms": 1314,
+      "slow": 1603
+    },
+    "siwis|Je prends la guirlande.": {
+      "f": "siwis_je-prends-la-guirlande",
+      "ms": 1470,
+      "slow": 1800
+    },
+    "siwis|Je prends le bonnet.": {
+      "f": "siwis_je-prends-le-bonnet",
+      "ms": 1141,
+      "slow": 1382
+    },
+    "siwis|Je prends les bougies.": {
+      "f": "siwis_je-prends-les-bougies",
+      "ms": 1164,
+      "slow": 1417
+    },
+    "siwis|Je prends la lampe.": {
+      "f": "siwis_je-prends-la-lampe",
+      "ms": 1299,
+      "slow": 1594
+    },
+    "siwis|Je prends le ruban rouge.": {
+      "f": "siwis_je-prends-le-ruban-rouge",
+      "ms": 1659,
+      "slow": 2055
+    },
+    "siwis|Je prends le ruban bleu.": {
+      "f": "siwis_je-prends-le-ruban-bleu",
+      "ms": 1460,
+      "slow": 1804
+    },
+    "siwis|Je prends le pain d'épices.": {
+      "f": "siwis_je-prends-le-pain-d-epices",
+      "ms": 1620,
+      "slow": 1996
+    },
+    "siwis|Je prends les marrons.": {
+      "f": "siwis_je-prends-les-marrons-2",
+      "ms": 1280,
+      "slow": 1562
+    },
+    "siwis|Je prends un chocolat chaud.": {
+      "f": "siwis_je-prends-un-chocolat-chaud",
+      "ms": 1633,
+      "slow": 2011
+    },
+    "siwis|Je prends l'orange.": {
+      "f": "siwis_je-prends-l-orange",
+      "ms": 1373,
+      "slow": 1687
+    },
+    "siwis|l'espion, l'espionne": {
+      "f": "siwis_l-espion-l-espionne",
+      "ms": 1736,
+      "slow": 2153
+    },
+    "siwis|la loupe": {
+      "f": "siwis_la-loupe",
+      "ms": 981,
+      "slow": 1181
+    },
+    "siwis|les jumelles": {
+      "f": "siwis_les-jumelles",
+      "ms": 1111,
+      "slow": 1350
+    },
+    "siwis|l'appareil photo": {
+      "f": "siwis_l-appareil-photo",
+      "ms": 1297,
+      "slow": 1590
+    },
+    "siwis|le déguisement": {
+      "f": "siwis_le-deguisement",
+      "ms": 1104,
+      "slow": 1341
+    },
+    "siwis|Vous avez ?": {
+      "f": "siwis_vous-avez",
+      "ms": 880,
+      "slow": 1050
+    },
+    "siwis|la papeterie": {
+      "f": "siwis_la-papeterie",
+      "ms": 1026,
+      "slow": 1246
+    },
+    "siwis|le papier à lettres": {
+      "f": "siwis_le-papier-a-lettres",
+      "ms": 1388,
+      "slow": 1698
+    },
+    "siwis|le stylo": {
+      "f": "siwis_le-stylo",
+      "ms": 929,
+      "slow": 1122
+    },
+    "siwis|l'encre invisible": {
+      "f": "siwis_l-encre-invisible",
+      "ms": 1681,
+      "slow": 2075
+    },
+    "siwis|la lumière": {
+      "f": "siwis_la-lumiere",
+      "ms": 1074,
+      "slow": 1300
+    },
+    "siwis|C'est pour offrir ?": {
+      "f": "siwis_c-est-pour-offrir",
+      "ms": 1190,
+      "slow": 1454
+    },
+    "siwis|J'ai pris": {
+      "f": "siwis_j-ai-pris",
+      "ms": 837,
+      "slow": 998
+    },
+    "siwis|J'ai choisi": {
+      "f": "siwis_j-ai-choisi",
+      "ms": 1021,
+      "slow": 1239
+    },
+    "siwis|la glace": {
+      "f": "siwis_la-glace",
+      "ms": 1025,
+      "slow": 1231
+    },
+    "siwis|les traces": {
+      "f": "siwis_les-traces",
+      "ms": 1006,
+      "slow": 1220
+    },
+    "siwis|L'espion a des jumelles.": {
+      "f": "siwis_l-espion-a-des-jumelles",
+      "ms": 1509,
+      "slow": 1858
+    },
+    "siwis|l'espion": {
+      "f": "siwis_l-espion",
+      "ms": 882,
+      "slow": 1062
+    },
+    "siwis|Je cherche un cadeau.": {
+      "f": "siwis_je-cherche-un-cadeau-2",
+      "ms": 1413,
+      "slow": 1739
+    },
+    "siwis|Vous avez des jumelles ?": {
+      "f": "siwis_vous-avez-des-jumelles",
+      "ms": 1350,
+      "slow": 1653
+    },
+    "siwis|Vous avez des stylos ?": {
+      "f": "siwis_vous-avez-des-stylos",
+      "ms": 1207,
+      "slow": 1469
+    },
+    "siwis|Vous aimez les stylos ?": {
+      "f": "siwis_vous-aimez-les-stylos",
+      "ms": 1295,
+      "slow": 1588
+    },
+    "siwis|Où sont mes stylos ?": {
+      "f": "siwis_ou-sont-mes-stylos",
+      "ms": 1177,
+      "slow": 1433
+    },
+    "siwis|Le stylo est sur le papier.": {
+      "f": "siwis_le-stylo-est-sur-le-papier",
+      "ms": 1568,
+      "slow": 1925
+    },
+    "siwis|à la papeterie": {
+      "f": "siwis_a-la-papeterie",
+      "ms": 1095,
+      "slow": 1323
+    },
+    "siwis|à la librairie": {
+      "f": "siwis_a-la-librairie",
+      "ms": 1168,
+      "slow": 1425
+    },
+    "siwis|à la poste": {
+      "f": "siwis_a-la-poste",
+      "ms": 998,
+      "slow": 1204
+    },
+    "siwis|J'ai pris l'étoile. Pardon !": {
+      "f": "siwis_j-ai-pris-l-etoile-pardon",
+      "ms": 2082,
+      "slow": 2599
+    },
+    "siwis|J'ai choisi les stylos.": {
+      "f": "siwis_j-ai-choisi-les-stylos",
+      "ms": 1404,
+      "slow": 1722
+    },
+    "siwis|Oui !": {
+      "f": "siwis_oui-3",
+      "ms": 593,
+      "slow": 683
+    },
+    "siwis|Au revoir.": {
+      "f": "siwis_au-revoir-3",
+      "ms": 1024,
+      "slow": 1244
+    },
+    "siwis|De l'encre invisible !": {
+      "f": "siwis_de-l-encre-invisible",
+      "ms": 1437,
+      "slow": 1774
+    },
+    "siwis_low|On a volé une bouteille d'encre ! Et la bouteille coule !": {
+      "f": "siwis_low_on-a-vole-une-bouteille-d-encre-et-la-boutei",
+      "ms": 3274,
+      "slow": 4119
+    },
+    "siwis|Bonjour ! Je cherche un cadeau pour un espion.": {
+      "f": "siwis_bonjour-je-cherche-un-cadeau-pour-un-espion",
+      "ms": 3116,
+      "slow": 3922
+    },
+    "siwis_high|Un poisson ? Ici, ce sont des jouets !": {
+      "f": "siwis_high_un-poisson-ici-ce-sont-des-jouets",
+      "ms": 2356,
+      "slow": 2956
+    },
+    "siwis|Bonjour ! Je cherche un poisson.": {
+      "f": "siwis_bonjour-je-cherche-un-poisson",
+      "ms": 2337,
+      "slow": 2918
+    },
+    "siwis_high|Bonjour, Madame !": {
+      "f": "siwis_high_bonjour-madame-2",
+      "ms": 1463,
+      "slow": 1807
+    },
+    "siwis_high|Pouet, pouet !": {
+      "f": "siwis_high_pouet-pouet",
+      "ms": 892,
+      "slow": 1079
+    },
+    "siwis_high|Un espion ? J'ai une loupe ! Regardez !": {
+      "f": "siwis_high_un-espion-j-ai-une-loupe-regardez",
+      "ms": 2998,
+      "slow": 3760
+    },
+    "siwis_high|Oh… Avec cette loupe, tout est plus petit.": {
+      "f": "siwis_high_oh-avec-cette-loupe-tout-est-plus-petit",
+      "ms": 2043,
+      "slow": 2550
+    },
+    "siwis|Non, merci. Au revoir !": {
+      "f": "siwis_non-merci-au-revoir",
+      "ms": 2192,
+      "slow": 2734
+    },
+    "siwis_high|C'est vrai ? Mais elle ne marche pas !": {
+      "f": "siwis_high_c-est-vrai-mais-elle-ne-marche-pas",
+      "ms": 2027,
+      "slow": 2518
+    },
+    "siwis|Je prends la loupe !": {
+      "f": "siwis_je-prends-la-loupe",
+      "ms": 1226,
+      "slow": 1498
+    },
+    "siwis_high|Quoi ? Où ?": {
+      "f": "siwis_high_quoi-ou",
+      "ms": 1080,
+      "slow": 1304
+    },
+    "siwis_high|Au revoir ! Pouet !": {
+      "f": "siwis_high_au-revoir-pouet",
+      "ms": 1726,
+      "slow": 2133
+    },
+    "tom_low|Oui ? Je vous vois très bien.": {
+      "f": "tom_low_oui-je-vous-vois-tres-bien",
+      "ms": 1981,
+      "slow": 2474
+    },
+    "siwis|Bonjour, Monsieur. Vous avez des jumelles ?": {
+      "f": "siwis_bonjour-monsieur-vous-avez-des-jumelles",
+      "ms": 2534,
+      "slow": 3177
+    },
+    "tom_low|Des jumelles ? Bien sûr ! Voilà. C'est cinq cents euros.": {
+      "f": "tom_low_des-jumelles-bien-sur-voila-c-est-cinq-cents",
+      "ms": 3771,
+      "slow": 4758
+    },
+    "siwis|Oh ! C'est très cher !": {
+      "f": "siwis_oh-c-est-tres-cher",
+      "ms": 1895,
+      "slow": 2361
+    },
+    "tom_low|Moins cher ? Non, non…": {
+      "f": "tom_low_moins-cher-non-non",
+      "ms": 2097,
+      "slow": 2617
+    },
+    "siwis|Oh ! C'est moins cher !": {
+      "f": "siwis_oh-c-est-moins-cher",
+      "ms": 1755,
+      "slow": 2171
+    },
+    "tom_low|On ne mange pas les jumelles.": {
+      "f": "tom_low_on-ne-mange-pas-les-jumelles",
+      "ms": 1718,
+      "slow": 2128
+    },
+    "siwis|Oh ! C'est délicieux !": {
+      "f": "siwis_oh-c-est-delicieux",
+      "ms": 1706,
+      "slow": 2113
+    },
+    "tom_low|Oui. Mais on voit la lune !": {
+      "f": "tom_low_oui-mais-on-voit-la-lune",
+      "ms": 1811,
+      "slow": 2251
+    },
+    "siwis|Bonjour ! Vous avez un déguisement d'espion ?": {
+      "f": "siwis_bonjour-vous-avez-un-deguisement-d-espion",
+      "ms": 2597,
+      "slow": 3253
+    },
+    "tom_high|Oui, il dort. Mais il n'est pas à vendre !": {
+      "f": "tom_high_oui-il-dort-mais-il-n-est-pas-a-vendre",
+      "ms": 3193,
+      "slow": 4013
+    },
+    "siwis|Bonjour ! Vous avez un chat ?": {
+      "f": "siwis_bonjour-vous-avez-un-chat",
+      "ms": 2197,
+      "slow": 2739
+    },
+    "tom_high|Moi ? Chute !": {
+      "f": "tom_high_moi-chute",
+      "ms": 1258,
+      "slow": 1542
+    },
+    "siwis|Bonsoir ! Vous êtes un espion ?": {
+      "f": "siwis_bonsoir-vous-etes-un-espion",
+      "ms": 2211,
+      "slow": 2759
+    },
+    "tom_high|Bienvenue ! Roi ? Reine ? Fromage ?": {
+      "f": "tom_high_bienvenue-roi-reine-fromage",
+      "ms": 2943,
+      "slow": 3691
+    },
+    "tom_high|Oui ! J'ai une belle moustache !": {
+      "f": "tom_high_oui-j-ai-une-belle-moustache",
+      "ms": 2211,
+      "slow": 2752
+    },
+    "siwis|Non, merci. Il a une moustache !": {
+      "f": "siwis_non-merci-il-a-une-moustache",
+      "ms": 2465,
+      "slow": 3098
+    },
+    "tom_high|Ah bon ? Vous êtes sûre ?": {
+      "f": "tom_high_ah-bon-vous-etes-sure",
+      "ms": 1545,
+      "slow": 1905
+    },
+    "siwis|Oui ! Il n'a pas de moustache !": {
+      "f": "siwis_oui-il-n-a-pas-de-moustache",
+      "ms": 2022,
+      "slow": 2507
+    },
+    "tom_high|Une barbe ? Vous êtes sûre ?": {
+      "f": "tom_high_une-barbe-vous-etes-sure",
+      "ms": 1971,
+      "slow": 2454
+    },
+    "siwis|Non, merci. Il a une barbe !": {
+      "f": "siwis_non-merci-il-a-une-barbe",
+      "ms": 2269,
+      "slow": 2827
+    },
+    "tom_high|Alors, deux moustaches ? Non ? Au revoir !": {
+      "f": "tom_high_alors-deux-moustaches-non-au-revoir",
+      "ms": 3195,
+      "slow": 4010
+    },
+    "siwis|Vous avez un cadeau pour un espion ?": {
+      "f": "siwis_vous-avez-un-cadeau-pour-un-espion",
+      "ms": 1982,
+      "slow": 2470
+    },
+    "siwis|C'est pour un très bon espion !": {
+      "f": "siwis_c-est-pour-un-tres-bon-espion",
+      "ms": 1761,
+      "slow": 2182
+    },
+    "siwis|Je suis détective à Paris !": {
+      "f": "siwis_je-suis-detective-a-paris",
+      "ms": 1625,
+      "slow": 2005
+    },
+    "siwis_low|Ici, je n'ai pas de secrets. Au revoir.": {
+      "f": "siwis_low_ici-je-n-ai-pas-de-secrets-au-revoir",
+      "ms": 2540,
+      "slow": 3178
+    },
+    "siwis_low|Pour un espion ? Ah ! Voilà : du papier à lettres et deux stylos.": {
+      "f": "siwis_low_pour-un-espion-ah-voila-du-papier-a-lettres-",
+      "ms": 4411,
+      "slow": 5583
+    },
+    "siwis_low|Ces stylos ont une encre invisible. Avec cette lampe, on voit les mots.": {
+      "f": "siwis_low_ces-stylos-ont-une-encre-invisible-avec-cett",
+      "ms": 3967,
+      "slow": 5012
+    },
+    "siwis|Je peux essayer la lampe ?": {
+      "f": "siwis_je-peux-essayer-la-lampe",
+      "ms": 1528,
+      "slow": 1882
+    },
+    "siwis_low|Non, Madame.": {
+      "f": "siwis_low_non-madame",
+      "ms": 1138,
+      "slow": 1378
+    },
+    "siwis|Je peux manger la lampe ?": {
+      "f": "siwis_je-peux-manger-la-lampe",
+      "ms": 1438,
+      "slow": 1765
+    },
+    "siwis_low|Non ! Il n'y a qu'une lampe !": {
+      "f": "siwis_low_non-il-n-y-a-qu-une-lampe",
+      "ms": 1966,
+      "slow": 2439
+    },
+    "siwis|Je peux perdre la lampe ?": {
+      "f": "siwis_je-peux-perdre-la-lampe",
+      "ms": 1534,
+      "slow": 1889
+    },
+    "siwis_low|Bien sûr. Vous avez un papier ?": {
+      "f": "siwis_low_bien-sur-vous-avez-un-papier",
+      "ms": 2221,
+      "slow": 2773
+    },
+    "siwis_low|Regardez, des mots ! Lisez !": {
+      "f": "siwis_low_regardez-des-mots-lisez",
+      "ms": 2221,
+      "slow": 2762
+    },
+    "siwis_low|Et le deuxième papier ?": {
+      "f": "siwis_low_et-le-deuxieme-papier",
+      "ms": 1344,
+      "slow": 1649
+    },
+    "siwis_low|Et les deux autres ?": {
+      "f": "siwis_low_et-les-deux-autres",
+      "ms": 1240,
+      "slow": 1515
+    },
+    "siwis|Qui est L ?": {
+      "f": "siwis_qui-est-l",
+      "ms": 842,
+      "slow": 1002
+    },
+    "siwis_low|M ? Non. Regardez la lettre.": {
+      "f": "siwis_low_m-non-regardez-la-lettre",
+      "ms": 2615,
+      "slow": 3274
+    },
+    "siwis|Qui est M ?": {
+      "f": "siwis_qui-est-m",
+      "ms": 818,
+      "slow": 972
+    },
+    "siwis_low|Sur le papier ! Mais qui est-ce ?": {
+      "f": "siwis_low_sur-le-papier-mais-qui-est-ce",
+      "ms": 2135,
+      "slow": 2666
+    },
+    "siwis|Où est L ?": {
+      "f": "siwis_ou-est-l",
+      "ms": 839,
+      "slow": 1006
+    },
+    "siwis_low|Je ne sais pas. Un voleur très poli !": {
+      "f": "siwis_low_je-ne-sais-pas-un-voleur-tres-poli",
+      "ms": 2369,
+      "slow": 2964
+    },
+    "siwis_low|Alors, Madame ?": {
+      "f": "siwis_low_alors-madame",
+      "ms": 1268,
+      "slow": 1552
+    },
+    "siwis|J'ai choisi le papier et les stylos.": {
+      "f": "siwis_j-ai-choisi-le-papier-et-les-stylos",
+      "ms": 2177,
+      "slow": 2710
+    },
+    "siwis_low|Très bien. Trente-huit euros.": {
+      "f": "siwis_low_tres-bien-trente-huit-euros",
+      "ms": 1717,
+      "slow": 2130
+    },
+    "siwis_low|Non, trente-huit euros !": {
+      "f": "siwis_low_non-trente-huit-euros",
+      "ms": 1516,
+      "slow": 1869
+    },
+    "siwis|Oui, c'est pour offrir.": {
+      "f": "siwis_oui-c-est-pour-offrir",
+      "ms": 1522,
+      "slow": 1877
+    },
+    "siwis_low|Du papier ? Bon appétit !": {
+      "f": "siwis_low_du-papier-bon-appetit",
+      "ms": 2059,
+      "slow": 2565
+    },
+    "siwis|Non, c'est pour manger.": {
+      "f": "siwis_non-c-est-pour-manger",
+      "ms": 1403,
+      "slow": 1716
+    },
+    "siwis_low|Pour dormir ? Un stylo ?": {
+      "f": "siwis_low_pour-dormir-un-stylo",
+      "ms": 1862,
+      "slow": 2311
+    },
+    "siwis|Oui, c'est pour dormir.": {
+      "f": "siwis_oui-c-est-pour-dormir",
+      "ms": 1467,
+      "slow": 1797
+    },
+    "siwis_low|C'est pour offrir ?": {
+      "f": "siwis_low_c-est-pour-offrir",
+      "ms": 1080,
+      "slow": 1304
+    },
+    "siwis_low|Voilà, un beau paquet ! Oh… Mon encre ! Où est mon encre ?": {
+      "f": "siwis_low_voila-un-beau-paquet-oh-mon-encre-ou-est-mon",
+      "ms": 3900,
+      "slow": 4920
+    },
+    "siwis|Non, c'est un chat !": {
+      "f": "siwis_non-c-est-un-chat",
+      "ms": 1216,
+      "slow": 1473
+    },
+    "siwis|Non, c'est un pigeon !": {
+      "f": "siwis_non-c-est-un-pigeon",
+      "ms": 1336,
+      "slow": 1637
+    },
+    "siwis|Encore des gouttes !": {
+      "f": "siwis_encore-des-gouttes",
+      "ms": 1245,
+      "slow": 1519
+    },
+    "siwis|La porte de la boulangerie !": {
+      "f": "siwis_la-porte-de-la-boulangerie",
+      "ms": 1673,
+      "slow": 2070
+    },
+    "siwis|le gâteau": {
+      "f": "siwis_le-gateau",
+      "ms": 928,
+      "slow": 1127
+    },
+    "siwis|la bûche de Noël": {
+      "f": "siwis_la-buche-de-noel",
+      "ms": 1341,
+      "slow": 1660
+    },
+    "siwis|le chocolat": {
+      "f": "siwis_le-chocolat",
+      "ms": 982,
+      "slow": 1175
+    },
+    "siwis|la crème": {
+      "f": "siwis_la-creme",
+      "ms": 1070,
+      "slow": 1293
+    },
+    "siwis|la clochette": {
+      "f": "siwis_la-clochette",
+      "ms": 1197,
+      "slow": 1452
+    },
+    "siwis|le piège": {
+      "f": "siwis_le-piege",
+      "ms": 1044,
+      "slow": 1268
+    },
+    "siwis|Il a pris": {
+      "f": "siwis_il-a-pris",
+      "ms": 821,
+      "slow": 972
+    },
+    "siwis|le toit": {
+      "f": "siwis_le-toit",
+      "ms": 806,
+      "slow": 962
+    },
+    "siwis|la cheminée": {
+      "f": "siwis_la-cheminee",
+      "ms": 1020,
+      "slow": 1243
+    },
+    "siwis|la fenêtre": {
+      "f": "siwis_la-fenetre",
+      "ms": 1066,
+      "slow": 1292
+    },
+    "siwis|l'échelle": {
+      "f": "siwis_l-echelle",
+      "ms": 973,
+      "slow": 1170
+    },
+    "siwis|J'entends": {
+      "f": "siwis_j-entends",
+      "ms": 870,
+      "slow": 1035
+    },
+    "siwis|Il est parti par là.": {
+      "f": "siwis_il-est-parti-par-la",
+      "ms": 1380,
+      "slow": 1703
+    },
+    "siwis|la lune": {
+      "f": "siwis_la-lune",
+      "ms": 862,
+      "slow": 1025
+    },
+    "siwis|le grenier": {
+      "f": "siwis_le-grenier",
+      "ms": 940,
+      "slow": 1126
+    },
+    "siwis|La bûche est délicieuse.": {
+      "f": "siwis_la-buche-est-delicieuse",
+      "ms": 1937,
+      "slow": 2404
+    },
+    "siwis|Il a pris mon gâteau !": {
+      "f": "siwis_il-a-pris-mon-gateau",
+      "ms": 1327,
+      "slow": 1619
+    },
+    "siwis|D'abord le gâteau, puis la clochette.": {
+      "f": "siwis_d-abord-le-gateau-puis-la-clochette",
+      "ms": 2169,
+      "slow": 2697
+    },
+    "siwis|Le chat est près de la cheminée.": {
+      "f": "siwis_le-chat-est-pres-de-la-cheminee",
+      "ms": 1640,
+      "slow": 2032
+    },
+    "siwis|J'entends une clochette.": {
+      "f": "siwis_j-entends-une-clochette",
+      "ms": 1442,
+      "slow": 1760
+    },
+    "siwis|J'ai entendu une clochette.": {
+      "f": "siwis_j-ai-entendu-une-clochette",
+      "ms": 1493,
+      "slow": 1832
+    },
+    "tom_low|Ma bûche ! Ma plus belle bûche !": {
+      "f": "tom_low_ma-buche-ma-plus-belle-buche",
+      "ms": 2438,
+      "slow": 3046
+    },
+    "siwis|J'entends la clochette !": {
+      "f": "siwis_j-entends-la-clochette",
+      "ms": 1231,
+      "slow": 1507
+    },
+    "tom_low|Cher Père Noël, j'ai été sage…": {
+      "f": "tom_low_cher-pere-noel-j-ai-ete-sage",
+      "ms": 2607,
+      "slow": 3261
+    },
+    "siwis|Bonjour, Monsieur. Qu'est-ce qu'il a pris ?": {
+      "f": "siwis_bonjour-monsieur-qu-est-ce-qu-il-a-pris",
+      "ms": 2472,
+      "slow": 3098
+    },
+    "tom_low|Du pain ? Maintenant ? Oh, Madame…": {
+      "f": "tom_low_du-pain-maintenant-oh-madame",
+      "ms": 2281,
+      "slow": 2854
+    },
+    "siwis|Bonjour, Monsieur. Je voudrais du pain.": {
+      "f": "siwis_bonjour-monsieur-je-voudrais-du-pain",
+      "ms": 2586,
+      "slow": 3249
+    },
+    "tom_low|La poste ? Et ma bûche ?": {
+      "f": "tom_low_la-poste-et-ma-buche",
+      "ms": 2099,
+      "slow": 2618
+    },
+    "siwis|Bonsoir ! Où est la poste ?": {
+      "f": "siwis_bonsoir-ou-est-la-poste",
+      "ms": 2090,
+      "slow": 2606
+    },
+    "tom_low|Il a pris ma bûche de Noël ! Au chocolat, avec de la crème !": {
+      "f": "tom_low_il-a-pris-ma-buche-de-noel-au-chocolat-avec-",
+      "ms": 3868,
+      "slow": 4894
+    },
+    "siwis|un petit cadeau": {
+      "f": "siwis_un-petit-cadeau",
+      "ms": 1083,
+      "slow": 1320
+    },
+    "tom_low|L'étoile ?": {
+      "f": "tom_low_l-etoile",
+      "ms": 943,
+      "slow": 1126
+    },
+    "tom_low|La noix ?": {
+      "f": "tom_low_la-noix",
+      "ms": 749,
+      "slow": 895
+    },
+    "tom_low|Les lettres ?": {
+      "f": "tom_low_les-lettres",
+      "ms": 949,
+      "slow": 1136
+    },
+    "tom_low|Le ruban ?": {
+      "f": "tom_low_le-ruban",
+      "ms": 828,
+      "slow": 981
+    },
+    "tom_low|La lanterne ?": {
+      "f": "tom_low_la-lanterne",
+      "ms": 1225,
+      "slow": 1491
+    },
+    "tom_low|La bûche ?": {
+      "f": "tom_low_la-buche",
+      "ms": 987,
+      "slow": 1178
+    },
+    "tom_low|Vous avez des indices ? Regardez bien !": {
+      "f": "tom_low_vous-avez-des-indices-regardez-bien",
+      "ms": 2933,
+      "slow": 3675
+    },
+    "tom_low|Non, regardez votre carnet !": {
+      "f": "tom_low_non-regardez-votre-carnet",
+      "ms": 2126,
+      "slow": 2656
+    },
+    "siwis|Quelqu'un prépare Noël !": {
+      "f": "siwis_quelqu-un-prepare-noel",
+      "ms": 1583,
+      "slow": 1965
+    },
+    "tom_low|Avec une étoile et une bûche ?": {
+      "f": "tom_low_avec-une-etoile-et-une-buche",
+      "ms": 2350,
+      "slow": 2946
+    },
+    "siwis|Quelqu'un prépare une voiture !": {
+      "f": "siwis_quelqu-un-prepare-une-voiture",
+      "ms": 1871,
+      "slow": 2331
+    },
+    "tom_low|Aux pieds ? Et l'étoile ?": {
+      "f": "tom_low_aux-pieds-et-l-etoile",
+      "ms": 1575,
+      "slow": 1945
+    },
+    "siwis|Quelqu'un a froid aux pieds !": {
+      "f": "siwis_quelqu-un-a-froid-aux-pieds",
+      "ms": 1403,
+      "slow": 1718
+    },
+    "tom_low|Une étoile, des lettres, une lanterne, un gâteau… Pourquoi ?": {
+      "f": "tom_low_une-etoile-des-lettres-une-lanterne-un-gatea",
+      "ms": 3521,
+      "slow": 4449
+    },
+    "siwis|On met un gâteau à la fenêtre.": {
+      "f": "siwis_on-met-un-gateau-a-la-fenetre",
+      "ms": 1781,
+      "slow": 2220
+    },
+    "siwis|On accroche une clochette.": {
+      "f": "siwis_on-accroche-une-clochette",
+      "ms": 1496,
+      "slow": 1845
+    },
+    "siwis|On attend. Chut !": {
+      "f": "siwis_on-attend-chut",
+      "ms": 1243,
+      "slow": 1526
+    },
+    "tom_low|Noël ! Bien sûr ! Et votre plan ?": {
+      "f": "tom_low_noel-bien-sur-et-votre-plan",
+      "ms": 2857,
+      "slow": 3581
+    },
+    "tom_low|Un piège ! J'ai une autre bûche. Vite !": {
+      "f": "tom_low_un-piege-j-ai-une-autre-buche-vite",
+      "ms": 3241,
+      "slow": 4074
+    },
+    "siwis|Bonsoir, Monsieur le chat !": {
+      "f": "siwis_bonsoir-monsieur-le-chat",
+      "ms": 1423,
+      "slow": 1747
+    },
+    "siwis|J'ai de la crème pour vous !": {
+      "f": "siwis_j-ai-de-la-creme-pour-vous",
+      "ms": 1571,
+      "slow": 1942
+    },
+    "siwis|Je suis détective. Je cherche un gâteau !": {
+      "f": "siwis_je-suis-detective-je-cherche-un-gateau",
+      "ms": 2864,
+      "slow": 3593
+    },
+    "tom_low|Miaou. Je dors. Revenez demain.": {
+      "f": "tom_low_miaou-je-dors-revenez-demain",
+      "ms": 2874,
+      "slow": 3610
+    },
+    "tom_low|De la crème ? Ah. Bonsoir, Madame.": {
+      "f": "tom_low_de-la-creme-ah-bonsoir-madame",
+      "ms": 2862,
+      "slow": 3606
+    },
+    "tom_low|Non. La crème !": {
+      "f": "tom_low_non-la-creme",
+      "ms": 1352,
+      "slow": 1659
+    },
+    "tom_low|J'ai vu un gâteau. Il est parti par là, vers la lumière.": {
+      "f": "tom_low_j-ai-vu-un-gateau-il-est-parti-par-la-vers-l",
+      "ms": 4034,
+      "slow": 5092
+    },
+    "siwis|les deux cheminées": {
+      "f": "siwis_les-deux-cheminees",
+      "ms": 1257,
+      "slow": 1544
+    },
+    "siwis|la petite fenêtre": {
+      "f": "siwis_la-petite-fenetre",
+      "ms": 1382,
+      "slow": 1708
+    },
+    "tom_low|D'abord, passez deux cheminées. Puis montez l'échelle. Après, allez à la petite fenêtre.": {
+      "f": "tom_low_d-abord-passez-deux-cheminees-puis-montez-l-",
+      "ms": 5880,
+      "slow": 7457
+    },
+    "tom_low|Bonne nuit, Madame. Mmm… la crème…": {
+      "f": "tom_low_bonne-nuit-madame-mmm-la-creme",
+      "ms": 2575,
+      "slow": 3234
+    },
+    "siwis|Je saute !": {
+      "f": "siwis_je-saute",
+      "ms": 907,
+      "slow": 1082
+    },
+    "tom_low|Non, elle est loin !": {
+      "f": "tom_low_non-elle-est-loin",
+      "ms": 1184,
+      "slow": 1435
+    },
+    "tom_low|Oups ! Doucement !": {
+      "f": "tom_low_oups-doucement",
+      "ms": 1369,
+      "slow": 1678
+    },
+    "tom_low|Montez l'échelle !": {
+      "f": "tom_low_montez-l-echelle",
+      "ms": 1191,
+      "slow": 1455
+    },
+    "tom_low|La petite fenêtre, avec la lumière !": {
+      "f": "tom_low_la-petite-fenetre-avec-la-lumiere",
+      "ms": 2696,
+      "slow": 3379
+    },
+    "siwis|J'entends une voix…": {
+      "f": "siwis_j-entends-une-voix",
+      "ms": 1163,
+      "slow": 1411
+    },
+    "siwis|la famille": {
+      "f": "siwis_la-famille",
+      "ms": 1091,
+      "slow": 1320
+    },
+    "siwis|la mère": {
+      "f": "siwis_la-mere",
+      "ms": 924,
+      "slow": 1108
+    },
+    "siwis|le père": {
+      "f": "siwis_le-pere",
+      "ms": 882,
+      "slow": 1047
+    },
+    "siwis|le frère": {
+      "f": "siwis_le-frere",
+      "ms": 948,
+      "slow": 1134
+    },
+    "siwis|la sœur": {
+      "f": "siwis_la-soeur",
+      "ms": 965,
+      "slow": 1160
+    },
+    "siwis|les enfants": {
+      "f": "siwis_les-enfants",
+      "ms": 986,
+      "slow": 1181
+    },
+    "siwis|ensemble": {
+      "f": "siwis_ensemble",
+      "ms": 962,
+      "slow": 1153
+    },
+    "siwis|le premier Noël": {
+      "f": "siwis_le-premier-noel",
+      "ms": 1371,
+      "slow": 1672
+    },
+    "siwis|rendre": {
+      "f": "siwis_rendre",
+      "ms": 970,
+      "slow": 1167
+    },
+    "siwis|J'ai rendu": {
+      "f": "siwis_j-ai-rendu",
+      "ms": 992,
+      "slow": 1195
+    },
+    "siwis|partager": {
+      "f": "siwis_partager",
+      "ms": 942,
+      "slow": 1125
+    },
+    "siwis|le réveillon": {
+      "f": "siwis_le-reveillon",
+      "ms": 1052,
+      "slow": 1270
+    },
+    "siwis|la figue": {
+      "f": "siwis_la-figue",
+      "ms": 992,
+      "slow": 1201
+    },
+    "siwis|la datte": {
+      "f": "siwis_la-datte",
+      "ms": 857,
+      "slow": 1021
+    },
+    "siwis|l'orange": {
+      "f": "siwis_l-orange",
+      "ms": 971,
+      "slow": 1170
+    },
+    "siwis|le nougat": {
+      "f": "siwis_le-nougat",
+      "ms": 844,
+      "slow": 1009
+    },
+    "siwis|les treize desserts": {
+      "f": "siwis_les-treize-desserts",
+      "ms": 1368,
+      "slow": 1687
+    },
+    "siwis|l'histoire": {
+      "f": "siwis_l-histoire",
+      "ms": 1015,
+      "slow": 1229
+    },
+    "siwis|La mère et les enfants.": {
+      "f": "siwis_la-mere-et-les-enfants",
+      "ms": 1401,
+      "slow": 1735
+    },
+    "siwis|sœur": {
+      "f": "siwis_soeur",
+      "ms": 859,
+      "slow": 1029
+    },
+    "siwis|frère": {
+      "f": "siwis_frere",
+      "ms": 675,
+      "slow": 779
+    },
+    "siwis|père": {
+      "f": "siwis_pere",
+      "ms": 570,
+      "slow": 648
+    },
+    "siwis|C'est leur premier Noël.": {
+      "f": "siwis_c-est-leur-premier-noel",
+      "ms": 1629,
+      "slow": 2006
+    },
+    "siwis|Ils ont peur la nuit.": {
+      "f": "siwis_ils-ont-peur-la-nuit",
+      "ms": 1186,
+      "slow": 1452
+    },
+    "siwis|J'ai rendu l'étoile.": {
+      "f": "siwis_j-ai-rendu-l-etoile",
+      "ms": 1473,
+      "slow": 1805
+    },
+    "siwis|On partage les desserts.": {
+      "f": "siwis_on-partage-les-desserts",
+      "ms": 1756,
+      "slow": 2172
+    },
+    "tom|De l'encre invisible ! Oh, Madame… Merci !": {
+      "f": "tom_de-l-encre-invisible-oh-madame-merci",
+      "ms": 2778,
+      "slow": 3490
+    },
+    "tom_low|Bonsoir ! J'entends que mes lettres sont ici !": {
+      "f": "tom_low_bonsoir-j-entends-que-mes-lettres-sont-ici",
+      "ms": 3081,
+      "slow": 3879
+    },
+    "siwis_high|Joyeux Noël !": {
+      "f": "siwis_high_joyeux-noel",
+      "ms": 1216,
+      "slow": 1482
+    },
+    "siwis|Bonsoir, Monsieur Loir.": {
+      "f": "siwis_bonsoir-monsieur-loir",
+      "ms": 1456,
+      "slow": 1807
+    },
+    "tom_low|Bonjour ? Il fait nuit !": {
+      "f": "tom_low_bonjour-il-fait-nuit",
+      "ms": 1973,
+      "slow": 2452
+    },
+    "siwis|Bonjour, Monsieur Loir.": {
+      "f": "siwis_bonjour-monsieur-loir",
+      "ms": 1456,
+      "slow": 1789
+    },
+    "tom_low|Chute ! Les petits ont peur !": {
+      "f": "tom_low_chute-les-petits-ont-peur",
+      "ms": 2135,
+      "slow": 2657
+    },
+    "siwis|Pourquoi avez-vous pris l'étoile ?": {
+      "f": "siwis_pourquoi-avez-vous-pris-l-etoile",
+      "ms": 1692,
+      "slow": 2103
+    },
+    "tom_low|Le métro ? Jamais !": {
+      "f": "tom_low_le-metro-jamais",
+      "ms": 1671,
+      "slow": 2061
+    },
+    "siwis|Quand avez-vous pris le métro ?": {
+      "f": "siwis_quand-avez-vous-pris-le-metro",
+      "ms": 1626,
+      "slow": 2011
+    },
+    "tom_low|Le musée ? À cette heure ?": {
+      "f": "tom_low_le-musee-a-cette-heure",
+      "ms": 1709,
+      "slow": 2104
+    },
+    "tom_low|Bonsoir, Madame la détective. Oh là là…": {
+      "f": "tom_low_bonsoir-madame-la-detective-oh-la-la",
+      "ms": 3355,
+      "slow": 4218
+    },
+    "tom_low|Pour les enfants. C'est leur premier Noël.": {
+      "f": "tom_low_pour-les-enfants-c-est-leur-premier-noel",
+      "ms": 2480,
+      "slow": 3106
+    },
+    "siwis|les parents": {
+      "f": "siwis_les-parents",
+      "ms": 918,
+      "slow": 1096
+    },
+    "tom_low|Voilà Mimi. C'est la mère.": {
+      "f": "tom_low_voila-mimi-c-est-la-mere",
+      "ms": 2274,
+      "slow": 2834
+    },
+    "tom_low|Voilà Titi. C'est le petit frère.": {
+      "f": "tom_low_voila-titi-c-est-le-petit-frere",
+      "ms": 2794,
+      "slow": 3503
+    },
+    "tom_low|Voilà Gaston. C'est le père.": {
+      "f": "tom_low_voila-gaston-c-est-le-pere",
+      "ms": 2249,
+      "slow": 2809
+    },
+    "tom_low|Voilà Lili. C'est la petite sœur.": {
+      "f": "tom_low_voila-lili-c-est-la-petite-soeur",
+      "ms": 2568,
+      "slow": 3220
+    },
+    "tom_low|Voilà ma famille ! Écoutez bien.": {
+      "f": "tom_low_voila-ma-famille-ecoutez-bien",
+      "ms": 2463,
+      "slow": 3081
+    },
+    "tom_low|Non, écoutez bien !": {
+      "f": "tom_low_non-ecoutez-bien-2",
+      "ms": 1377,
+      "slow": 1682
+    },
+    "tom_low|Et j'ai pris la lanterne, parce qu'ils ont peur la nuit.": {
+      "f": "tom_low_et-j-ai-pris-la-lanterne-parce-qu-ils-ont-pe",
+      "ms": 2985,
+      "slow": 3746
+    },
+    "tom_low|Et les lettres ? Ce sont des histoires. Une par nuit.": {
+      "f": "tom_low_et-les-lettres-ce-sont-des-histoires-une-par",
+      "ms": 3504,
+      "slow": 4411
+    },
+    "tom_low|Vous êtes fâchée ?": {
+      "f": "tom_low_vous-etes-fachee",
+      "ms": 1216,
+      "slow": 1476
+    },
+    "siwis|Il faut rendre la lanterne.": {
+      "f": "siwis_il-faut-rendre-la-lanterne",
+      "ms": 1753,
+      "slow": 2172
+    },
+    "tom_low|Oui… Vous avez raison.": {
+      "f": "tom_low_oui-vous-avez-raison",
+      "ms": 1472,
+      "slow": 1804
+    },
+    "siwis|S'il vous plaît, Monsieur Loir !": {
+      "f": "siwis_s-il-vous-plait-monsieur-loir",
+      "ms": 1540,
+      "slow": 1899
+    },
+    "siwis|Il faut dire : je suis désolé !": {
+      "f": "siwis_il-faut-dire-je-suis-desole",
+      "ms": 2008,
+      "slow": 2501
+    },
+    "siwis|Je suis votre amie !": {
+      "f": "siwis_je-suis-votre-amie",
+      "ms": 1091,
+      "slow": 1330
+    },
+    "tom_low|Désolé ? Moi ? Jamais ! Un roi n'est pas désolé !": {
+      "f": "tom_low_desole-moi-jamais-un-roi-n-est-pas-desole",
+      "ms": 3463,
+      "slow": 4355
+    },
+    "siwis|J'ai pris votre lanterne.": {
+      "f": "siwis_j-ai-pris-votre-lanterne",
+      "ms": 1719,
+      "slow": 2130
+    },
+    "tom_low|J'ai vu… Non. Je l'ai prise.": {
+      "f": "tom_low_j-ai-vu-non-je-l-ai-prise",
+      "ms": 2092,
+      "slow": 2603
+    },
+    "siwis|J'ai vu votre lanterne.": {
+      "f": "siwis_j-ai-vu-votre-lanterne",
+      "ms": 1543,
+      "slow": 1904
+    },
+    "tom_low|Mangé ? Une lanterne ?": {
+      "f": "tom_low_mange-une-lanterne",
+      "ms": 1794,
+      "slow": 2220
+    },
+    "siwis|J'ai mangé votre lanterne.": {
+      "f": "siwis_j-ai-mange-votre-lanterne",
+      "ms": 1736,
+      "slow": 2157
+    },
+    "tom_low|Bon. Qu'est-ce que je dis ?": {
+      "f": "tom_low_bon-qu-est-ce-que-je-dis",
+      "ms": 1287,
+      "slow": 1569
+    },
+    "tom_low|Délicieux ? Oui, un peu…": {
+      "f": "tom_low_delicieux-oui-un-peu",
+      "ms": 1711,
+      "slow": 2121
+    },
+    "siwis|Je suis délicieux.": {
+      "f": "siwis_je-suis-delicieux",
+      "ms": 1225,
+      "slow": 1502
+    },
+    "tom_low|Oui ! Je suis le roi !": {
+      "f": "tom_low_oui-je-suis-le-roi",
+      "ms": 1676,
+      "slow": 2068
+    },
+    "siwis|Je suis le roi.": {
+      "f": "siwis_je-suis-le-roi",
+      "ms": 1052,
+      "slow": 1274
+    },
+    "tom_low|J'ai pris votre lanterne. Oui. Et après ?": {
+      "f": "tom_low_j-ai-pris-votre-lanterne-oui-et-apres",
+      "ms": 2860,
+      "slow": 3593
+    },
+    "tom_low|J'ai pris votre lanterne. Je suis… je suis… désolé !": {
+      "f": "tom_low_j-ai-pris-votre-lanterne-je-suis-je-suis-des",
+      "ms": 3471,
+      "slow": 4374
+    },
+    "siwis|Bravo ! C'est parfait !": {
+      "f": "siwis_bravo-c-est-parfait",
+      "ms": 1845,
+      "slow": 2290
+    },
+    "tom_low|Oh… C'est trop difficile !": {
+      "f": "tom_low_oh-c-est-trop-difficile",
+      "ms": 1602,
+      "slow": 1991
+    },
+    "siwis|Zut ! C'est mauvais !": {
+      "f": "siwis_zut-c-est-mauvais",
+      "ms": 1570,
+      "slow": 1937
+    },
+    "tom_low|Pardon… désolé… Oh ! Encore !": {
+      "f": "tom_low_pardon-desole-oh-encore",
+      "ms": 1764,
+      "slow": 2177
+    },
+    "siwis|Chute ! C'est la nuit !": {
+      "f": "siwis_chute-c-est-la-nuit",
+      "ms": 1466,
+      "slow": 1802
+    },
+    "tom_low|Ce n'est pas si difficile ! Allons-y !": {
+      "f": "tom_low_ce-n-est-pas-si-difficile-allons-y",
+      "ms": 2685,
+      "slow": 3359
+    },
+    "siwis_high|Non, ce n'est pas ça !": {
+      "f": "siwis_high_non-ce-n-est-pas-ca",
+      "ms": 1386,
+      "slow": 1700
+    },
+    "tom_high|Mon sapin est triste. Il n'y a pas d'étoile en haut.": {
+      "f": "tom_high_mon-sapin-est-triste-il-n-y-a-pas-d-etoile-e",
+      "ms": 3462,
+      "slow": 4355
+    },
+    "tom_low|J'ai pris votre étoile. Je suis désolé.": {
+      "f": "tom_low_j-ai-pris-votre-etoile-je-suis-desole",
+      "ms": 3171,
+      "slow": 3982
+    },
+    "tom_high|L'étoile ! Merci ! Voilà une orange et des dattes.": {
+      "f": "tom_high_l-etoile-merci-voila-une-orange-et-des-datte",
+      "ms": 3632,
+      "slow": 4578
+    },
+    "tom_high|Un sac de lettres ! J'ai perdu un sac de lettres !": {
+      "f": "tom_high_un-sac-de-lettres-j-ai-perdu-un-sac-de-lettr",
+      "ms": 3398,
+      "slow": 4291
+    },
+    "tom_low|J'ai pris vos lettres. Je suis désolé.": {
+      "f": "tom_low_j-ai-pris-vos-lettres-je-suis-desole",
+      "ms": 2805,
+      "slow": 3525
+    },
+    "tom_high|Mes lettres ! Voilà des noix et des figues !": {
+      "f": "tom_high_mes-lettres-voila-des-noix-et-des-figues",
+      "ms": 2679,
+      "slow": 3357
+    },
+    "tom|La nuit est noire. Où est ma lumière ?": {
+      "f": "tom_la-nuit-est-noire-ou-est-ma-lumiere",
+      "ms": 2941,
+      "slow": 3690
+    },
+    "tom_low|J'ai pris votre lanterne. Je suis désolé.": {
+      "f": "tom_low_j-ai-pris-votre-lanterne-je-suis-desole",
+      "ms": 3026,
+      "slow": 3801
+    },
+    "tom|Ma lanterne ! Tenez : du nougat et du chocolat.": {
+      "f": "tom_ma-lanterne-tenez-du-nougat-et-du-chocolat",
+      "ms": 3097,
+      "slow": 3899
+    },
+    "siwis_low|Il manque un petit santon dans mon village.": {
+      "f": "siwis_low_il-manque-un-petit-santon-dans-mon-village",
+      "ms": 2677,
+      "slow": 3360
+    },
+    "tom_low|J'ai pris votre santon. Je suis désolé.": {
+      "f": "tom_low_j-ai-pris-votre-santon-je-suis-desole",
+      "ms": 2829,
+      "slow": 3545
+    },
+    "siwis_low|C'est gentil ! Voilà une pomme et une poire.": {
+      "f": "siwis_low_c-est-gentil-voila-une-pomme-et-une-poire",
+      "ms": 2802,
+      "slow": 3518
+    },
+    "siwis_low|Je ne peux plus écrire mes secrets !": {
+      "f": "siwis_low_je-ne-peux-plus-ecrire-mes-secrets",
+      "ms": 1795,
+      "slow": 2223
+    },
+    "tom_low|J'ai pris votre encre. Je suis désolé.": {
+      "f": "tom_low_j-ai-pris-votre-encre-je-suis-desole",
+      "ms": 3311,
+      "slow": 4157
+    },
+    "siwis_low|Merci ! Voilà du pain d'épices et des marrons.": {
+      "f": "siwis_low_merci-voila-du-pain-d-epices-et-des-marrons",
+      "ms": 3036,
+      "slow": 3824
+    },
+    "tom_low|Il a pris deux bûches ! Deux !": {
+      "f": "tom_low_il-a-pris-deux-buches-deux",
+      "ms": 1880,
+      "slow": 2331
+    },
+    "tom_low|J'ai pris votre bûche. Et… l'autre est mangée. Désolé !": {
+      "f": "tom_low_j-ai-pris-votre-buche-et-l-autre-est-mangee-",
+      "ms": 3606,
+      "slow": 4542
+    },
+    "tom_low|Ha ! Alors, on partage ! Et voilà des croissants.": {
+      "f": "tom_low_ha-alors-on-partage-et-voila-des-croissants",
+      "ms": 3449,
+      "slow": 4340
+    },
+    "tom_low|Et treize : mon meilleur brie !": {
+      "f": "tom_low_et-treize-mon-meilleur-brie",
+      "ms": 2049,
+      "slow": 2545
+    },
+    "siwis|Joyeux Noël !": {
+      "f": "siwis_joyeux-noel",
+      "ms": 1224,
+      "slow": 1497
+    },
+    "siwis|Bonne année !": {
+      "f": "siwis_bonne-annee",
+      "ms": 905,
+      "slow": 1086
+    },
+    "siwis|Bonne santé !": {
+      "f": "siwis_bonne-sante",
+      "ms": 1179,
+      "slow": 1427
+    },
+    "siwis|janvier": {
+      "f": "siwis_janvier",
+      "ms": 848,
+      "slow": 1018
+    },
+    "siwis|décembre": {
+      "f": "siwis_decembre",
+      "ms": 1134,
+      "slow": 1368
+    },
+    "siwis|le jour de l'An": {
+      "f": "siwis_le-jour-de-l-an",
+      "ms": 1151,
+      "slow": 1391
+    },
+    "siwis|À vous aussi !": {
+      "f": "siwis_a-vous-aussi",
+      "ms": 1016,
+      "slow": 1228
+    },
+    "siwis|la galette des rois": {
+      "f": "siwis_la-galette-des-rois",
+      "ms": 1327,
+      "slow": 1614
+    },
+    "siwis|la part": {
+      "f": "siwis_la-part",
+      "ms": 947,
+      "slow": 1153
+    },
+    "siwis|la fève": {
+      "f": "siwis_la-feve",
+      "ms": 1036,
+      "slow": 1248
+    },
+    "siwis|la couronne": {
+      "f": "siwis_la-couronne",
+      "ms": 1022,
+      "slow": 1227
+    },
+    "siwis|C'est pour qui ?": {
+      "f": "siwis_c-est-pour-qui",
+      "ms": 998,
+      "slow": 1202
+    },
+    "siwis|J'ai trouvé": {
+      "f": "siwis_j-ai-trouve",
+      "ms": 960,
+      "slow": 1161
+    },
+    "siwis|J'ai gagné !": {
+      "f": "siwis_j-ai-gagne",
+      "ms": 971,
+      "slow": 1160
+    },
+    "siwis|l'Épiphanie": {
+      "f": "siwis_l-epiphanie",
+      "ms": 1063,
+      "slow": 1287
+    },
+    "siwis|la nappe": {
+      "f": "siwis_la-nappe",
+      "ms": 953,
+      "slow": 1151
+    },
+    "siwis|Bonne année, et bonne santé !": {
+      "f": "siwis_bonne-annee-et-bonne-sante",
+      "ms": 1963,
+      "slow": 2435
+    },
+    "siwis|Noël est en décembre.": {
+      "f": "siwis_noel-est-en-decembre",
+      "ms": 1572,
+      "slow": 1939
+    },
+    "siwis|La fève est dans la galette.": {
+      "f": "siwis_la-feve-est-dans-la-galette",
+      "ms": 1720,
+      "slow": 2120
+    },
+    "siwis|C'est pour le roi !": {
+      "f": "siwis_c-est-pour-le-roi",
+      "ms": 1139,
+      "slow": 1381
+    },
+    "siwis|J'ai trouvé la fève !": {
+      "f": "siwis_j-ai-trouve-la-feve",
+      "ms": 1630,
+      "slow": 2019
+    },
+    "tom_high|Un roi ? Dans un gâteau ? Non, non et non !": {
+      "f": "tom_high_un-roi-dans-un-gateau-non-non-et-non",
+      "ms": 2931,
+      "slow": 3680
+    },
+    "tom_low|J'ai trouvé la fève ! J'ai gagné !": {
+      "f": "tom_low_j-ai-trouve-la-feve-j-ai-gagne",
+      "ms": 2544,
+      "slow": 3182
+    },
+    "siwis_low|Vive le roi !": {
+      "f": "siwis_low_vive-le-roi",
+      "ms": 1097,
+      "slow": 1338
+    },
+    "siwis|Bonjour, Georges ! Bonne année !": {
+      "f": "siwis_bonjour-georges-bonne-annee",
+      "ms": 2523,
+      "slow": 3170
+    },
+    "tom_high|Joyeux Noël ? C'est trop tard !": {
+      "f": "tom_high_joyeux-noel-c-est-trop-tard",
+      "ms": 2139,
+      "slow": 2673
+    },
+    "siwis|Bonjour, Georges ! Joyeux Noël !": {
+      "f": "siwis_bonjour-georges-joyeux-noel",
+      "ms": 2639,
+      "slow": 3306
+    },
+    "tom_high|Bonjour d'abord, Madame !": {
+      "f": "tom_high_bonjour-d-abord-madame",
+      "ms": 1891,
+      "slow": 2353
+    },
+    "siwis|Bonne année, Georges !": {
+      "f": "siwis_bonne-annee-georges",
+      "ms": 1590,
+      "slow": 1962
+    },
+    "tom_high|Toc, toc, toc !": {
+      "f": "tom_high_toc-toc-toc",
+      "ms": 1521,
+      "slow": 1871
+    },
+    "tom_high|À vous aussi ! Et bonne santé !": {
+      "f": "tom_high_a-vous-aussi-et-bonne-sante",
+      "ms": 2041,
+      "slow": 2531
+    },
+    "siwis|Merci ! À vous aussi, bonne santé !": {
+      "f": "siwis_merci-a-vous-aussi-bonne-sante",
+      "ms": 2695,
+      "slow": 3374
+    },
+    "tom_high|Au revoir ? Mais j'ai faim !": {
+      "f": "tom_high_au-revoir-mais-j-ai-faim",
+      "ms": 1976,
+      "slow": 2454
+    },
+    "siwis|Non merci. Au revoir !": {
+      "f": "siwis_non-merci-au-revoir-2",
+      "ms": 1862,
+      "slow": 2313
+    },
+    "tom_high|Rien ! C'est un cadeau !": {
+      "f": "tom_high_rien-c-est-un-cadeau",
+      "ms": 1562,
+      "slow": 1928
+    },
+    "tom_high|Voilà un petit brie. Pour vous !": {
+      "f": "tom_high_voila-un-petit-brie-pour-vous",
+      "ms": 2216,
+      "slow": 2761
+    },
+    "tom_high|Où est la galette ? Mmm !": {
+      "f": "tom_high_ou-est-la-galette-mmm",
+      "ms": 2039,
+      "slow": 2536
+    },
+    "siwis|Bonjour ! Bonne année et bonne santé !": {
+      "f": "siwis_bonjour-bonne-annee-et-bonne-sante",
+      "ms": 3058,
+      "slow": 3846
+    },
+    "siwis_low|À vous aussi ! Mon anniversaire est en janvier aussi : le douze.": {
+      "f": "siwis_low_a-vous-aussi-mon-anniversaire-est-en-janvier",
+      "ms": 3813,
+      "slow": 4812
+    },
+    "siwis_low|On joue à la pétanque après ?": {
+      "f": "siwis_low_on-joue-a-la-petanque-apres",
+      "ms": 1598,
+      "slow": 1968
+    },
+    "siwis_high|Madame ! Madame ! Le Père Noël a lu ma lettre !": {
+      "f": "siwis_high_madame-madame-le-pere-noel-a-lu-ma-lettre",
+      "ms": 3417,
+      "slow": 4304
+    },
+    "siwis|Tu as le cadeau ?": {
+      "f": "siwis_tu-as-le-cadeau",
+      "ms": 1010,
+      "slow": 1219
+    },
+    "siwis_high|Non ! Elle est sur la table !": {
+      "f": "siwis_high_non-elle-est-sur-la-table",
+      "ms": 1932,
+      "slow": 2406
+    },
+    "siwis|Tu as la galette ?": {
+      "f": "siwis_tu-as-la-galette",
+      "ms": 1202,
+      "slow": 1463
+    },
+    "siwis_high|Un train ? Non, j'ai une couronne… demain !": {
+      "f": "siwis_high_un-train-non-j-ai-une-couronne-demain",
+      "ms": 2299,
+      "slow": 2873
+    },
+    "siwis|Tu as le train ?": {
+      "f": "siwis_tu-as-le-train",
+      "ms": 982,
+      "slow": 1179
+    },
+    "siwis_high|Oui ! Dans ma chaussure ! Il est parfait !": {
+      "f": "siwis_high_oui-dans-ma-chaussure-il-est-parfait",
+      "ms": 2817,
+      "slow": 3536
+    },
+    "siwis|Bonne année, Noisette !": {
+      "f": "siwis_bonne-annee-noisette",
+      "ms": 1698,
+      "slow": 2108
+    },
+    "siwis_high|Pas encore ! Après !": {
+      "f": "siwis_high_pas-encore-apres",
+      "ms": 1870,
+      "slow": 2326
+    },
+    "siwis|Bon appétit, Noisette !": {
+      "f": "siwis_bon-appetit-noisette",
+      "ms": 1807,
+      "slow": 2247
+    },
+    "siwis_high|La nuit ? Non, je veux la galette !": {
+      "f": "siwis_high_la-nuit-non-je-veux-la-galette",
+      "ms": 2245,
+      "slow": 2798
+    },
+    "siwis|Bonne nuit, Noisette !": {
+      "f": "siwis_bonne-nuit-noisette",
+      "ms": 1632,
+      "slow": 2013
+    },
+    "siwis_high|À vous aussi, Madame !": {
+      "f": "siwis_high_a-vous-aussi-madame",
+      "ms": 1454,
+      "slow": 1788
+    },
+    "siwis|Bonjour ! Bonne année !": {
+      "f": "siwis_bonjour-bonne-annee",
+      "ms": 1799,
+      "slow": 2228
+    },
+    "siwis|Une petite part, s'il vous plaît ?": {
+      "f": "siwis_une-petite-part-s-il-vous-plait",
+      "ms": 1928,
+      "slow": 2391
+    },
+    "siwis|C'est pour tout le monde !": {
+      "f": "siwis_c-est-pour-tout-le-monde",
+      "ms": 1346,
+      "slow": 1647
+    },
+    "siwis|Je suis une amie des souris !": {
+      "f": "siwis_je-suis-une-amie-des-souris",
+      "ms": 1529,
+      "slow": 1889
+    },
+    "tom_high|Pas de roi ! C'est la galette de l'égalité !": {
+      "f": "tom_high_pas-de-roi-c-est-la-galette-de-l-egalite",
+      "ms": 2840,
+      "slow": 3560
+    },
+    "siwis|Tout le monde peut trouver la fève !": {
+      "f": "siwis_tout-le-monde-peut-trouver-la-feve",
+      "ms": 1749,
+      "slow": 2156
+    },
+    "tom_high|Quoi ? À bas le roi !": {
+      "f": "tom_high_quoi-a-bas-le-roi",
+      "ms": 1473,
+      "slow": 1817
+    },
+    "siwis|Le roi mange toute la galette !": {
+      "f": "siwis_le-roi-mange-toute-la-galette",
+      "ms": 1851,
+      "slow": 2298
+    },
+    "tom_high|Pas de fève ? Alors, pourquoi une galette ?": {
+      "f": "tom_high_pas-de-feve-alors-pourquoi-une-galette",
+      "ms": 3175,
+      "slow": 3992
+    },
+    "siwis|Il n'y a pas de fève !": {
+      "f": "siwis_il-n-y-a-pas-de-feve",
+      "ms": 1391,
+      "slow": 1708
+    },
+    "tom_high|Et le roi, alors ?": {
+      "f": "tom_high_et-le-roi-alors",
+      "ms": 1613,
+      "slow": 1984
+    },
+    "siwis|Tout le monde peut être roi ou reine !": {
+      "f": "siwis_tout-le-monde-peut-etre-roi-ou-reine",
+      "ms": 2068,
+      "slow": 2569
+    },
+    "tom_high|Les chats ?! Au secours !": {
+      "f": "tom_high_les-chats-au-secours",
+      "ms": 1867,
+      "slow": 2317
+    },
+    "siwis|Seulement les chats peuvent être rois !": {
+      "f": "siwis_seulement-les-chats-peuvent-etre-rois",
+      "ms": 2054,
+      "slow": 2558
+    },
+    "tom_high|Oui ! Mais… et la couronne ?": {
+      "f": "tom_high_oui-mais-et-la-couronne",
+      "ms": 1990,
+      "slow": 2483
+    },
+    "siwis|Personne ne peut être roi !": {
+      "f": "siwis_personne-ne-peut-etre-roi",
+      "ms": 1591,
+      "slow": 1972
+    },
+    "tom_high|Tout le monde ? Même moi ?": {
+      "f": "tom_high_tout-le-monde-meme-moi",
+      "ms": 1612,
+      "slow": 1989
+    },
+    "siwis|Pour un jour seulement.": {
+      "f": "siwis_pour-un-jour-seulement",
+      "ms": 1315,
+      "slow": 1608
+    },
+    "tom_high|Cent ans ? La révolution !": {
+      "f": "tom_high_cent-ans-la-revolution",
+      "ms": 1869,
+      "slow": 2313
+    },
+    "siwis|Pour cent ans !": {
+      "f": "siwis_pour-cent-ans",
+      "ms": 883,
+      "slow": 1058
+    },
+    "tom_high|On ne paie pas ! C'est l'égalité !": {
+      "f": "tom_high_on-ne-paie-pas-c-est-l-egalite",
+      "ms": 2070,
+      "slow": 2582
+    },
+    "siwis|Pour deux euros !": {
+      "f": "siwis_pour-deux-euros",
+      "ms": 1180,
+      "slow": 1444
+    },
+    "tom_high|Et… pour combien de jours ?": {
+      "f": "tom_high_et-pour-combien-de-jours",
+      "ms": 1568,
+      "slow": 1924
+    },
+    "tom_high|Un jour… Bon. D'accord. Une grande part, s'il vous plaît !": {
+      "f": "tom_high_un-jour-bon-d-accord-une-grande-part-s-il-vo",
+      "ms": 4148,
+      "slow": 5245
+    },
+    "tom_low|Non ! Regardez les chaussures !": {
+      "f": "tom_low_non-regardez-les-chaussures",
+      "ms": 1886,
+      "slow": 2334
+    },
+    "siwis|C'est pour Monsieur Noir !": {
+      "f": "siwis_c-est-pour-monsieur-noir",
+      "ms": 1379,
+      "slow": 1692
+    },
+    "siwis|C'est pour Georges !": {
+      "f": "siwis_c-est-pour-georges",
+      "ms": 1313,
+      "slow": 1602
+    },
+    "siwis|C'est pour Madame Martin !": {
+      "f": "siwis_c-est-pour-madame-martin",
+      "ms": 1454,
+      "slow": 1798
+    },
+    "siwis|C'est pour le roi Loir !": {
+      "f": "siwis_c-est-pour-le-roi-loir",
+      "ms": 1381,
+      "slow": 1686
+    },
+    "siwis|C'est pour Paul !": {
+      "f": "siwis_c-est-pour-paul",
+      "ms": 1141,
+      "slow": 1390
+    },
+    "siwis|C'est pour Noisette !": {
+      "f": "siwis_c-est-pour-noisette",
+      "ms": 1254,
+      "slow": 1531
+    },
+    "siwis|C'est pour le boulanger !": {
+      "f": "siwis_c-est-pour-le-boulanger",
+      "ms": 1509,
+      "slow": 1861
+    },
+    "siwis|C'est pour Rongespierre !": {
+      "f": "siwis_c-est-pour-rongespierre",
+      "ms": 1452,
+      "slow": 1787
+    },
+    "tom_low|C'est pour qui ?": {
+      "f": "tom_low_c-est-pour-qui",
+      "ms": 1093,
+      "slow": 1323
+    },
+    "tom_low|Et cette part, c'est pour qui ?": {
+      "f": "tom_low_et-cette-part-c-est-pour-qui",
+      "ms": 1871,
+      "slow": 2318
+    },
+    "tom_high|Moi ! J'ai des chaussures bleues !": {
+      "f": "tom_high_moi-j-ai-des-chaussures-bleues",
+      "ms": 1953,
+      "slow": 2423
+    },
+    "tom_low|Et cette part ?": {
+      "f": "tom_low_et-cette-part",
+      "ms": 1238,
+      "slow": 1522
+    },
+    "tom_low|Et moi ? J'ai des chaussures grises.": {
+      "f": "tom_low_et-moi-j-ai-des-chaussures-grises",
+      "ms": 2411,
+      "slow": 3013
+    },
+    "tom_low|Une grande part ! C'est pour qui ?": {
+      "f": "tom_low_une-grande-part-c-est-pour-qui",
+      "ms": 2410,
+      "slow": 3017
+    },
+    "tom_low|La plus grande part ! J'ai des chaussures jaunes !": {
+      "f": "tom_low_la-plus-grande-part-j-ai-des-chaussures-jaun",
+      "ms": 3132,
+      "slow": 3956
+    },
+    "tom_low|Tout le monde a une part ! Bon appétit !": {
+      "f": "tom_low_tout-le-monde-a-une-part-bon-appetit",
+      "ms": 2572,
+      "slow": 3219
+    },
+    "siwis|la banane": {
+      "f": "siwis_la-banane",
+      "ms": 1043,
+      "slow": 1255
+    },
+    "siwis|la fraise": {
+      "f": "siwis_la-fraise",
+      "ms": 1023,
+      "slow": 1235
+    },
+    "siwis|la pomme": {
+      "f": "siwis_la-pomme",
+      "ms": 941,
+      "slow": 1131
+    },
+    "siwis|la poire": {
+      "f": "siwis_la-poire",
+      "ms": 990,
+      "slow": 1185
+    },
+    "siwis|le citron": {
+      "f": "siwis_le-citron",
+      "ms": 979,
+      "slow": 1175
+    },
+    "siwis|la cerise": {
+      "f": "siwis_la-cerise",
+      "ms": 1129,
+      "slow": 1380
+    },
+    "siwis|la pâte à tartiner": {
+      "f": "siwis_la-pate-a-tartiner",
+      "ms": 1403,
+      "slow": 1715
+    },
+    "siwis|Je vais prendre": {
+      "f": "siwis_je-vais-prendre",
+      "ms": 1205,
+      "slow": 1470
+    },
+    "siwis|coûter": {
+      "f": "siwis_couter",
+      "ms": 753,
+      "slow": 893
+    },
+    "siwis|trop cher": {
+      "f": "siwis_trop-cher",
+      "ms": 1046,
+      "slow": 1258
+    },
+    "siwis|gratuit": {
+      "f": "siwis_gratuit",
+      "ms": 812,
+      "slow": 962
+    },
+    "siwis|la facture": {
+      "f": "siwis_la-facture",
+      "ms": 1164,
+      "slow": 1416
+    },
+    "siwis|travailler": {
+      "f": "siwis_travailler",
+      "ms": 842,
+      "slow": 995
+    },
+    "siwis|une enquête": {
+      "f": "siwis_une-enquete",
+      "ms": 997,
+      "slow": 1195
+    },
+    "siwis|chercher": {
+      "f": "siwis_chercher",
+      "ms": 858,
+      "slow": 1022
+    },
+    "siwis|le chien": {
+      "f": "siwis_le-chien",
+      "ms": 847,
+      "slow": 1012
+    },
+    "siwis|la poêle": {
+      "f": "siwis_la-poele",
+      "ms": 985,
+      "slow": 1180
+    },
+    "siwis|Une pomme et une poire.": {
+      "f": "siwis_une-pomme-et-une-poire",
+      "ms": 1849,
+      "slow": 2294
+    },
+    "siwis|Je vais prendre une crêpe à la banane.": {
+      "f": "siwis_je-vais-prendre-une-crepe-a-la-banane",
+      "ms": 2081,
+      "slow": 2601
+    },
+    "siwis|Avec de la pâte à tartiner, s'il vous plaît.": {
+      "f": "siwis_avec-de-la-pate-a-tartiner-s-il-vous-plait",
+      "ms": 2573,
+      "slow": 3225
+    },
+    "siwis|La chambre est trop chère.": {
+      "f": "siwis_la-chambre-est-trop-chere",
+      "ms": 1548,
+      "slow": 1912
+    },
+    "siwis|Je cherche une enquête.": {
+      "f": "siwis_je-cherche-une-enquete",
+      "ms": 1367,
+      "slow": 1671
+    },
+    "siwis|Je vais travailler.": {
+      "f": "siwis_je-vais-travailler",
+      "ms": 1228,
+      "slow": 1510
+    },
+    "siwis|une cerise": {
+      "f": "siwis_une-cerise",
+      "ms": 1100,
+      "slow": 1341
+    },
+    "siwis|un citron": {
+      "f": "siwis_un-citron",
+      "ms": 933,
+      "slow": 1130
+    },
+    "siwis|J'ai faim !": {
+      "f": "siwis_j-ai-faim-2",
+      "ms": 800,
+      "slow": 951
+    },
+    "tom_high|Au secours ! Madame, vous pouvez m'aider ?": {
+      "f": "tom_high_au-secours-madame-vous-pouvez-m-aider",
+      "ms": 3058,
+      "slow": 3847
+    },
+    "siwis|Cherchez-moi !": {
+      "f": "siwis_cherchez-moi",
+      "ms": 1027,
+      "slow": 1241
+    },
+    "tom_high|Ce n'est pas moi !": {
+      "f": "tom_high_ce-n-est-pas-moi",
+      "ms": 1038,
+      "slow": 1251
+    },
+    "siwis|Je voudrais une crêpe, s'il vous plaît !": {
+      "f": "siwis_je-voudrais-une-crepe-s-il-vous-plait-2",
+      "ms": 2090,
+      "slow": 2612
+    },
+    "siwis|J'ai très, très faim !": {
+      "f": "siwis_j-ai-tres-tres-faim",
+      "ms": 1410,
+      "slow": 1729
+    },
+    "siwis|Je suis une amie de Monsieur Noir !": {
+      "f": "siwis_je-suis-une-amie-de-monsieur-noir",
+      "ms": 1778,
+      "slow": 2200
+    },
+    "tom_high|Ma poêle ! Ne touchez pas ma poêle !": {
+      "f": "tom_high_ma-poele-ne-touchez-pas-ma-poele",
+      "ms": 2484,
+      "slow": 3113
+    },
+    "tom_high|Ah ! Bon. Ce matin, j'ai des bananes, des fraises et des citrons.": {
+      "f": "tom_high_ah-bon-ce-matin-j-ai-des-bananes-des-fraises",
+      "ms": 3613,
+      "slow": 4558
+    },
+    "tom_high|Au citron ? Voilà !": {
+      "f": "tom_high_au-citron-voila",
+      "ms": 1468,
+      "slow": 1798
+    },
+    "siwis|Je vais prendre une crêpe au citron.": {
+      "f": "siwis_je-vais-prendre-une-crepe-au-citron",
+      "ms": 1787,
+      "slow": 2223
+    },
+    "tom_high|Au poisson ?! Ici, c'est sucré, Madame.": {
+      "f": "tom_high_au-poisson-ici-c-est-sucre-madame",
+      "ms": 2897,
+      "slow": 3643
+    },
+    "siwis|Je vais prendre une crêpe au poisson.": {
+      "f": "siwis_je-vais-prendre-une-crepe-au-poisson",
+      "ms": 2106,
+      "slow": 2621
+    },
+    "tom_high|Et pour vous ?": {
+      "f": "tom_high_et-pour-vous",
+      "ms": 918,
+      "slow": 1100
+    },
+    "tom_high|À la banane. Et avec ça ?": {
+      "f": "tom_high_a-la-banane-et-avec-ca",
+      "ms": 1974,
+      "slow": 2450
+    },
+    "tom_high|Très bien ! Ça coûte six euros.": {
+      "f": "tom_high_tres-bien-ca-coute-six-euros",
+      "ms": 2122,
+      "slow": 2645
+    },
+    "tom_high|Non, six euros !": {
+      "f": "tom_high_non-six-euros",
+      "ms": 1436,
+      "slow": 1762
+    },
+    "tom_high|Voilà ! Attention, c'est chaud !": {
+      "f": "tom_high_voila-attention-c-est-chaud",
+      "ms": 2070,
+      "slow": 2581
+    },
+    "siwis|Bonjour, Monsieur Noir. Vous êtes triste ?": {
+      "f": "siwis_bonjour-monsieur-noir-vous-etes-triste",
+      "ms": 2772,
+      "slow": 3483
+    },
+    "tom|Petit ? Non ! Triste !": {
+      "f": "tom_petit-non-triste",
+      "ms": 1627,
+      "slow": 2010
+    },
+    "siwis|Bonjour, Monsieur Noir. Vous êtes petit ?": {
+      "f": "siwis_bonjour-monsieur-noir-vous-etes-petit",
+      "ms": 2428,
+      "slow": 3030
+    },
+    "tom|Au revoir ? Attendez, attendez !": {
+      "f": "tom_au-revoir-attendez-attendez",
+      "ms": 2423,
+      "slow": 3027
+    },
+    "siwis|Bonsoir, Monsieur Noir. Au revoir !": {
+      "f": "siwis_bonsoir-monsieur-noir-au-revoir",
+      "ms": 2515,
+      "slow": 3143
+    },
+    "tom|Oui. Regardez : la facture du Ritz !": {
+      "f": "tom_oui-regardez-la-facture-du-ritz",
+      "ms": 3092,
+      "slow": 3890
+    },
+    "siwis|Ça coûte combien ?": {
+      "f": "siwis_ca-coute-combien",
+      "ms": 1205,
+      "slow": 1484
+    },
+    "tom|Lundi. Mais regardez la facture !": {
+      "f": "tom_lundi-mais-regardez-la-facture",
+      "ms": 2331,
+      "slow": 2912
+    },
+    "siwis|C'est quel jour ?": {
+      "f": "siwis_c-est-quel-jour",
+      "ms": 1142,
+      "slow": 1387
+    },
+    "tom|La facture ? Non !": {
+      "f": "tom_la-facture-non",
+      "ms": 1818,
+      "slow": 2256
+    },
+    "siwis|C'est délicieux ?": {
+      "f": "siwis_c-est-delicieux-2",
+      "ms": 1062,
+      "slow": 1291
+    },
+    "tom|Mille euros ! C'est trop cher pour moi.": {
+      "f": "tom_mille-euros-c-est-trop-cher-pour-moi",
+      "ms": 2219,
+      "slow": 2762
+    },
+    "tom|Et le directeur dit : pas d'enquête, pas de chambre !": {
+      "f": "tom_et-le-directeur-dit-pas-d-enquete-pas-de-cha",
+      "ms": 3244,
+      "slow": 4086
+    },
+    "siwis|Je vais chercher une enquête !": {
+      "f": "siwis_je-vais-chercher-une-enquete",
+      "ms": 1624,
+      "slow": 2006
+    },
+    "tom|Une cerise ? Maintenant ?": {
+      "f": "tom_une-cerise-maintenant",
+      "ms": 1960,
+      "slow": 2438
+    },
+    "siwis|Je vais chercher une cerise !": {
+      "f": "siwis_je-vais-chercher-une-cerise",
+      "ms": 1735,
+      "slow": 2148
+    },
+    "tom|Dormir ? Où ? Il n'y a plus de chambre !": {
+      "f": "tom_dormir-ou-il-n-y-a-plus-de-chambre",
+      "ms": 3050,
+      "slow": 3842
+    },
+    "siwis|Je vais dormir !": {
+      "f": "siwis_je-vais-dormir",
+      "ms": 1246,
+      "slow": 1525
+    },
+    "tom|Oui ! Mais vite. Vous avez une semaine.": {
+      "f": "tom_oui-mais-vite-vous-avez-une-semaine",
+      "ms": 2810,
+      "slow": 3534
+    },
+    "tom|Mangez votre crêpe. Ça, c'est gratuit !": {
+      "f": "tom_mangez-votre-crepe-ca-c-est-gratuit",
+      "ms": 3023,
+      "slow": 3801
+    },
+    "siwis|Hop !": {
+      "f": "siwis_hop",
+      "ms": 734,
+      "slow": 865
+    },
+    "tom_high|Non, ce n'est pas ça !": {
+      "f": "tom_high_non-ce-n-est-pas-ca",
+      "ms": 1344,
+      "slow": 1646
+    },
+    "siwis|Le chien est content !": {
+      "f": "siwis_le-chien-est-content",
+      "ms": 1348,
+      "slow": 1653
+    },
+    "siwis_low|Je vais prendre une crêpe au citron.": {
+      "f": "siwis_low_je-vais-prendre-une-crepe-au-citron",
+      "ms": 1845,
+      "slow": 2287
+    },
+    "siwis_low|Merci ! J'aime le citron !": {
+      "f": "siwis_low_merci-j-aime-le-citron",
+      "ms": 1909,
+      "slow": 2380
+    },
+    "tom_low|Pour moi, une crêpe à la fraise.": {
+      "f": "tom_low_pour-moi-une-crepe-a-la-fraise",
+      "ms": 2181,
+      "slow": 2710
+    },
+    "tom_low|Mmm ! Délicieux !": {
+      "f": "tom_low_mmm-delicieux",
+      "ms": 1667,
+      "slow": 2052
+    },
+    "siwis_high|Une crêpe à la banane, avec de la pâte à tartiner !": {
+      "f": "siwis_high_une-crepe-a-la-banane-avec-de-la-pate-a-tart",
+      "ms": 3179,
+      "slow": 4011
+    },
+    "siwis_high|Oh, merci, Madame !": {
+      "f": "siwis_high_oh-merci-madame",
+      "ms": 1605,
+      "slow": 1979
+    },
+    "tom|Je n'aime pas la banane. Je vais prendre une crêpe à la pomme.": {
+      "f": "tom_je-n-aime-pas-la-banane-je-vais-prendre-une-",
+      "ms": 3972,
+      "slow": 5023
+    },
+    "tom|Parfait ! C'est très bon.": {
+      "f": "tom_parfait-c-est-tres-bon",
+      "ms": 1428,
+      "slow": 1752
+    },
+    "siwis_low|Une crêpe à la poire, avec de la pâte à tartiner, s'il vous plaît.": {
+      "f": "siwis_low_une-crepe-a-la-poire-avec-de-la-pate-a-tarti",
+      "ms": 3530,
+      "slow": 4451
+    },
+    "siwis_low|C'est chic ! Merci !": {
+      "f": "siwis_low_c-est-chic-merci",
+      "ms": 1424,
+      "slow": 1752
+    },
+    "tom_high|Bravo ! Vous pouvez toucher ma poêle !": {
+      "f": "tom_high_bravo-vous-pouvez-toucher-ma-poele",
+      "ms": 2603,
+      "slow": 3267
+    },
+    "siwis|le journal": {
+      "f": "siwis_le-journal",
+      "ms": 1112,
+      "slow": 1340
+    },
+    "siwis|le titre": {
+      "f": "siwis_le-titre",
+      "ms": 1024,
+      "slow": 1247
+    },
+    "siwis|la une": {
+      "f": "siwis_la-une",
+      "ms": 1057,
+      "slow": 1270
+    },
+    "siwis|la statue": {
+      "f": "siwis_la-statue",
+      "ms": 990,
+      "slow": 1202
+    },
+    "siwis|disparu": {
+      "f": "siwis_disparu",
+      "ms": 950,
+      "slow": 1136
+    },
+    "siwis|hier soir": {
+      "f": "siwis_hier-soir",
+      "ms": 1054,
+      "slow": 1274
+    },
+    "siwis|le casque": {
+      "f": "siwis_le-casque",
+      "ms": 860,
+      "slow": 1021
+    },
+    "siwis|la sonnette": {
+      "f": "siwis_la-sonnette",
+      "ms": 1055,
+      "slow": 1278
+    },
+    "siwis|la piste cyclable": {
+      "f": "siwis_la-piste-cyclable",
+      "ms": 1705,
+      "slow": 2104
+    },
+    "siwis|le trottoir": {
+      "f": "siwis_le-trottoir",
+      "ms": 1220,
+      "slow": 1482
+    },
+    "siwis|le feu rouge": {
+      "f": "siwis_le-feu-rouge",
+      "ms": 1177,
+      "slow": 1439
+    },
+    "siwis|le feu vert": {
+      "f": "siwis_le-feu-vert",
+      "ms": 1100,
+      "slow": 1331
+    },
+    "siwis|freiner": {
+      "f": "siwis_freiner",
+      "ms": 749,
+      "slow": 889
+    },
+    "siwis|Je vais tourner à droite.": {
+      "f": "siwis_je-vais-tourner-a-droite",
+      "ms": 1687,
+      "slow": 2078
+    },
+    "siwis|la vigne": {
+      "f": "siwis_la-vigne",
+      "ms": 994,
+      "slow": 1201
+    },
+    "siwis|le placard": {
+      "f": "siwis_le-placard",
+      "ms": 1041,
+      "slow": 1255
+    },
+    "siwis|Le titre est à la une.": {
+      "f": "siwis_le-titre-est-a-la-une",
+      "ms": 1477,
+      "slow": 1813
+    },
+    "siwis|La statue a disparu hier soir.": {
+      "f": "siwis_la-statue-a-disparu-hier-soir",
+      "ms": 2448,
+      "slow": 3063
+    },
+    "siwis|On a volé une statue !": {
+      "f": "siwis_on-a-vole-une-statue",
+      "ms": 1435,
+      "slow": 1762
+    },
+    "siwis|Le vélo est sur la piste cyclable.": {
+      "f": "siwis_le-velo-est-sur-la-piste-cyclable",
+      "ms": 2226,
+      "slow": 2780
+    },
+    "siwis|Je vais tourner à gauche.": {
+      "f": "siwis_je-vais-tourner-a-gauche",
+      "ms": 1640,
+      "slow": 2039
+    },
+    "siwis|Bonjour ! Le journal, s'il vous plaît.": {
+      "f": "siwis_bonjour-le-journal-s-il-vous-plait",
+      "ms": 2711,
+      "slow": 3396
+    },
+    "siwis_high|Du jambon ? Ici, c'est un kiosque !": {
+      "f": "siwis_high_du-jambon-ici-c-est-un-kiosque",
+      "ms": 2547,
+      "slow": 3198
+    },
+    "siwis|Bonjour ! Le jambon, s'il vous plaît.": {
+      "f": "siwis_bonjour-le-jambon-s-il-vous-plait",
+      "ms": 2546,
+      "slow": 3188
+    },
+    "siwis_high|Bonjour, Madame. Bonjour !": {
+      "f": "siwis_high_bonjour-madame-bonjour",
+      "ms": 2372,
+      "slow": 2963
+    },
+    "siwis|Le journal !": {
+      "f": "siwis_le-journal-2",
+      "ms": 1099,
+      "slow": 1328
+    },
+    "siwis_high|Le journal ! Le journal !": {
+      "f": "siwis_high_le-journal-le-journal",
+      "ms": 2071,
+      "slow": 2586
+    },
+    "siwis_high|Voilà ! Oh là là, regardez le titre !": {
+      "f": "siwis_high_voila-oh-la-la-regardez-le-titre",
+      "ms": 2716,
+      "slow": 3421
+    },
+    "siwis_high|On a volé quoi ? Lisez !": {
+      "f": "siwis_high_on-a-vole-quoi-lisez",
+      "ms": 1663,
+      "slow": 2053
+    },
+    "siwis_high|Et où ?": {
+      "f": "siwis_high_et-ou",
+      "ms": 641,
+      "slow": 751
+    },
+    "siwis_high|Et quand ?": {
+      "f": "siwis_high_et-quand",
+      "ms": 754,
+      "slow": 897
+    },
+    "siwis|Je vais aller à Montmartre !": {
+      "f": "siwis_je-vais-aller-a-montmartre",
+      "ms": 1628,
+      "slow": 2006
+    },
+    "siwis_high|Non ! Lisez le journal !": {
+      "f": "siwis_high_non-lisez-le-journal",
+      "ms": 1914,
+      "slow": 2388
+    },
+    "siwis|Je vais manger le journal !": {
+      "f": "siwis_je-vais-manger-le-journal",
+      "ms": 1616,
+      "slow": 2004
+    },
+    "siwis_high|Au lit ? Et la statue ?": {
+      "f": "siwis_high_au-lit-et-la-statue",
+      "ms": 1562,
+      "slow": 1924
+    },
+    "siwis|Je vais aller au lit !": {
+      "f": "siwis_je-vais-aller-au-lit",
+      "ms": 1280,
+      "slow": 1556
+    },
+    "siwis_high|Pauvre statue !": {
+      "f": "siwis_high_pauvre-statue",
+      "ms": 1123,
+      "slow": 1366
+    },
+    "siwis_high|À vélo, c'est plus vite ! Bonne chance !": {
+      "f": "siwis_high_a-velo-c-est-plus-vite-bonne-chance",
+      "ms": 2614,
+      "slow": 3271
+    },
+    "siwis|Un vélo, s'il vous plaît !": {
+      "f": "siwis_un-velo-s-il-vous-plait",
+      "ms": 1576,
+      "slow": 1949
+    },
+    "siwis|Je freine très bien !": {
+      "f": "siwis_je-freine-tres-bien",
+      "ms": 1725,
+      "slow": 2134
+    },
+    "siwis|Je suis détective. C'est urgent !": {
+      "f": "siwis_je-suis-detective-c-est-urgent",
+      "ms": 2324,
+      "slow": 2900
+    },
+    "tom_low|Un vélo ? Vous ? Oh non, non, non !": {
+      "f": "tom_low_un-velo-vous-oh-non-non-non",
+      "ms": 2787,
+      "slow": 3492
+    },
+    "tom_low|Bon. D'abord, la tête !": {
+      "f": "tom_low_bon-d-abord-la-tete",
+      "ms": 2035,
+      "slow": 2529
+    },
+    "tom_low|Non ! Sur la tête, un casque !": {
+      "f": "tom_low_non-sur-la-tete-un-casque",
+      "ms": 2371,
+      "slow": 2953
+    },
+    "siwis|oui": {
+      "f": "siwis_oui-4",
+      "ms": 652,
+      "slow": 765
+    },
+    "siwis|non": {
+      "f": "siwis_non-3",
+      "ms": 592,
+      "slow": 683
+    },
+    "tom_low|Rouler sur la piste cyclable ?": {
+      "f": "tom_low_rouler-sur-la-piste-cyclable",
+      "ms": 2189,
+      "slow": 2727
+    },
+    "tom_low|Rouler sur le trottoir ?": {
+      "f": "tom_low_rouler-sur-le-trottoir",
+      "ms": 1702,
+      "slow": 2112
+    },
+    "tom_low|Freiner au feu rouge ?": {
+      "f": "tom_low_freiner-au-feu-rouge",
+      "ms": 1744,
+      "slow": 2162
+    },
+    "tom_low|Aller plus vite au feu rouge ?": {
+      "f": "tom_low_aller-plus-vite-au-feu-rouge",
+      "ms": 2177,
+      "slow": 2718
+    },
+    "tom_low|Sonner pour dire attention ?": {
+      "f": "tom_low_sonner-pour-dire-attention",
+      "ms": 2029,
+      "slow": 2522
+    },
+    "tom_low|Et les règles ? Oui ou non ?": {
+      "f": "tom_low_et-les-regles-oui-ou-non",
+      "ms": 2001,
+      "slow": 2488
+    },
+    "tom_low|Non, non ! Attention !": {
+      "f": "tom_low_non-non-attention",
+      "ms": 1790,
+      "slow": 2225
+    },
+    "tom_low|Très bien ! Et pour tourner ?": {
+      "f": "tom_low_tres-bien-et-pour-tourner",
+      "ms": 1768,
+      "slow": 2188
+    },
+    "tom_low|Parfait ! Et attention aux touristes !": {
+      "f": "tom_low_parfait-et-attention-aux-touristes",
+      "ms": 2387,
+      "slow": 2972
+    },
+    "siwis|Bonjour. Où est la statue ?": {
+      "f": "siwis_bonjour-ou-est-la-statue",
+      "ms": 1913,
+      "slow": 2379
+    },
+    "tom|Devant vous, Madame.": {
+      "f": "tom_devant-vous-madame",
+      "ms": 1360,
+      "slow": 1671
+    },
+    "siwis|Bonjour. Où est mon vélo ?": {
+      "f": "siwis_bonjour-ou-est-mon-velo",
+      "ms": 1894,
+      "slow": 2362
+    },
+    "tom|Euh… Au revoir ?": {
+      "f": "tom_euh-au-revoir",
+      "ms": 1200,
+      "slow": 1458
+    },
+    "siwis|Au revoir. Merci !": {
+      "f": "siwis_au-revoir-merci",
+      "ms": 1750,
+      "slow": 2179
+    },
+    "siwis|On a volé la statue ?": {
+      "f": "siwis_on-a-vole-la-statue",
+      "ms": 1343,
+      "slow": 1648
+    },
+    "tom|Mes chaussures ? Non, elles sont là.": {
+      "f": "tom_mes-chaussures-non-elles-sont-la",
+      "ms": 2487,
+      "slow": 3115
+    },
+    "siwis|On a volé vos chaussures ?": {
+      "f": "siwis_on-a-vole-vos-chaussures",
+      "ms": 1520,
+      "slow": 1867
+    },
+    "tom|Oui, oui, elle est belle…": {
+      "f": "tom_oui-oui-elle-est-belle",
+      "ms": 1642,
+      "slow": 2031
+    },
+    "siwis|Vous aimez la statue ?": {
+      "f": "siwis_vous-aimez-la-statue",
+      "ms": 1355,
+      "slow": 1666
+    },
+    "tom|La statue ? Euh… Quelle statue ?": {
+      "f": "tom_la-statue-euh-quelle-statue",
+      "ms": 1838,
+      "slow": 2276
+    },
+    "tom|Non… J'ai trouvé la statue… dans le placard.": {
+      "f": "tom_non-j-ai-trouve-la-statue-dans-le-placard",
+      "ms": 2452,
+      "slow": 3064
+    },
+    "siwis|Vous avez vu quelqu'un hier soir ?": {
+      "f": "siwis_vous-avez-vu-quelqu-un-hier-soir",
+      "ms": 1940,
+      "slow": 2404
+    },
+    "tom|Quel film ? Je travaille, moi !": {
+      "f": "tom_quel-film-je-travaille-moi",
+      "ms": 2358,
+      "slow": 2939
+    },
+    "siwis|Vous avez vu le film hier soir ?": {
+      "f": "siwis_vous-avez-vu-le-film-hier-soir",
+      "ms": 1826,
+      "slow": 2264
+    },
+    "tom|Oui, à la fraise. Pourquoi ?": {
+      "f": "tom_oui-a-la-fraise-pourquoi",
+      "ms": 2020,
+      "slow": 2505
+    },
+    "siwis|Vous avez mangé une crêpe ?": {
+      "f": "siwis_vous-avez-mange-une-crepe",
+      "ms": 1658,
+      "slow": 2042
+    },
+    "tom|Oui ! Un homme avec un chapeau bleu !": {
+      "f": "tom_oui-un-homme-avec-un-chapeau-bleu",
+      "ms": 2204,
+      "slow": 2753
+    },
+    "siwis|Je vais à gauche !": {
+      "f": "siwis_je-vais-a-gauche",
+      "ms": 1270,
+      "slow": 1549
+    },
+    "siwis|Je vais à droite !": {
+      "f": "siwis_je-vais-a-droite",
+      "ms": 1422,
+      "slow": 1742
+    },
+    "siwis|Dring !": {
+      "f": "siwis_dring",
+      "ms": 899,
+      "slow": 1076
+    },
+    "siwis|Je freine !": {
+      "f": "siwis_je-freine",
+      "ms": 1072,
+      "slow": 1301
+    },
+    "siwis_low|La piste cyclable est à droite !": {
+      "f": "siwis_low_la-piste-cyclable-est-a-droite",
+      "ms": 2401,
+      "slow": 2996
+    },
+    "siwis_low|Pas sur la route, Madame !": {
+      "f": "siwis_low_pas-sur-la-route-madame",
+      "ms": 1479,
+      "slow": 1812
+    },
+    "siwis_low|Attention, le feu est rouge !": {
+      "f": "siwis_low_attention-le-feu-est-rouge",
+      "ms": 2011,
+      "slow": 2498
+    },
+    "siwis_low|Stop ! Le feu est rouge !": {
+      "f": "siwis_low_stop-le-feu-est-rouge",
+      "ms": 2086,
+      "slow": 2602
+    },
+    "tom_high|Oh, la belle tour !": {
+      "f": "tom_high_oh-la-belle-tour",
+      "ms": 1237,
+      "slow": 1507
+    },
+    "tom_high|Pardon ? Sonnez, Madame !": {
+      "f": "tom_high_pardon-sonnez-madame",
+      "ms": 1770,
+      "slow": 2198
+    },
+    "siwis_low|Tournez à droite, rue Lepic.": {
+      "f": "siwis_low_tournez-a-droite-rue-lepic",
+      "ms": 2019,
+      "slow": 2517
+    },
+    "siwis_low|Non, à droite !": {
+      "f": "siwis_low_non-a-droite",
+      "ms": 1333,
+      "slow": 1626
+    },
+    "siwis_low|Regardez : un petit vélo jaune ! Allez à droite.": {
+      "f": "siwis_low_regardez-un-petit-velo-jaune-allez-a-droite",
+      "ms": 3298,
+      "slow": 4148
+    },
+    "siwis_low|Avec le vélo jaune, vous pouvez aller à droite.": {
+      "f": "siwis_low_avec-le-velo-jaune-vous-pouvez-aller-a-droit",
+      "ms": 2809,
+      "slow": 3520
+    },
+    "siwis_low|La piste est à gauche maintenant !": {
+      "f": "siwis_low_la-piste-est-a-gauche-maintenant",
+      "ms": 1847,
+      "slow": 2289
+    },
+    "siwis_low|Pas sur le trottoir, Madame !": {
+      "f": "siwis_low_pas-sur-le-trottoir-madame",
+      "ms": 1824,
+      "slow": 2259
+    },
+    "tom_high|On prend une photo ? Souriez !": {
+      "f": "tom_high_on-prend-une-photo-souriez",
+      "ms": 1941,
+      "slow": 2407
+    },
+    "tom_high|Oh ! Un vélo ! Sonnez !": {
+      "f": "tom_high_oh-un-velo-sonnez",
+      "ms": 1681,
+      "slow": 2086
+    },
+    "siwis_low|Attention, des enfants traversent !": {
+      "f": "siwis_low_attention-des-enfants-traversent",
+      "ms": 2125,
+      "slow": 2660
+    },
+    "siwis_low|Freinez pour les enfants !": {
+      "f": "siwis_low_freinez-pour-les-enfants",
+      "ms": 1474,
+      "slow": 1823
+    },
+    "siwis_low|Tournez à gauche. Le musée est en haut !": {
+      "f": "siwis_low_tournez-a-gauche-le-musee-est-en-haut",
+      "ms": 2532,
+      "slow": 3169
+    },
+    "siwis_low|Non, à gauche !": {
+      "f": "siwis_low_non-a-gauche",
+      "ms": 1258,
+      "slow": 1540
+    },
+    "siwis|Voilà Montmartre ! Je suis fatiguée.": {
+      "f": "siwis_voila-montmartre-je-suis-fatiguee",
+      "ms": 2606,
+      "slow": 3274
+    },
+    "siwis|le château": {
+      "f": "siwis_le-chateau",
+      "ms": 941,
+      "slow": 1144
+    },
+    "siwis|le miroir": {
+      "f": "siwis_le-miroir",
+      "ms": 1134,
+      "slow": 1383
+    },
+    "siwis|la salle": {
+      "f": "siwis_la-salle",
+      "ms": 1007,
+      "slow": 1211
+    },
+    "siwis|le plafond": {
+      "f": "siwis_le-plafond",
+      "ms": 896,
+      "slow": 1078
+    },
+    "siwis|les jardins": {
+      "f": "siwis_les-jardins",
+      "ms": 998,
+      "slow": 1199
+    },
+    "siwis|cassé": {
+      "f": "siwis_casse",
+      "ms": 799,
+      "slow": 962
+    },
+    "siwis|sale": {
+      "f": "siwis_sale-2",
+      "ms": 840,
+      "slow": 998
+    },
+    "siwis|propre": {
+      "f": "siwis_propre",
+      "ms": 854,
+      "slow": 1022
+    },
+    "siwis|le savon": {
+      "f": "siwis_le-savon",
+      "ms": 897,
+      "slow": 1069
+    },
+    "siwis|l'éponge": {
+      "f": "siwis_l-eponge",
+      "ms": 1049,
+      "slow": 1271
+    },
+    "siwis|nettoyer": {
+      "f": "siwis_nettoyer",
+      "ms": 960,
+      "slow": 1153
+    },
+    "siwis|effacer": {
+      "f": "siwis_effacer",
+      "ms": 916,
+      "slow": 1102
+    },
+    "siwis|à l'envers": {
+      "f": "siwis_a-l-envers",
+      "ms": 979,
+      "slow": 1180
+    },
+    "siwis|On va nettoyer.": {
+      "f": "siwis_on-va-nettoyer",
+      "ms": 1147,
+      "slow": 1394
+    },
+    "siwis|le trône": {
+      "f": "siwis_le-trone",
+      "ms": 988,
+      "slow": 1190
+    },
+    "siwis|le lustre": {
+      "f": "siwis_le-lustre",
+      "ms": 1054,
+      "slow": 1272
+    },
+    "siwis|Le miroir est dans la salle.": {
+      "f": "siwis_le-miroir-est-dans-la-salle",
+      "ms": 1697,
+      "slow": 2103
+    },
+    "siwis|Les miroirs sont cassés !": {
+      "f": "siwis_les-miroirs-sont-casses",
+      "ms": 1577,
+      "slow": 1938
+    },
+    "siwis|Le château est très grand.": {
+      "f": "siwis_le-chateau-est-tres-grand",
+      "ms": 1773,
+      "slow": 2203
+    },
+    "siwis|L'éponge est sale.": {
+      "f": "siwis_l-eponge-est-sale",
+      "ms": 1367,
+      "slow": 1672
+    },
+    "siwis|propres": {
+      "f": "siwis_propres",
+      "ms": 842,
+      "slow": 1011
+    },
+    "siwis|sales": {
+      "f": "siwis_sales",
+      "ms": 820,
+      "slow": 985
+    },
+    "siwis|cassées": {
+      "f": "siwis_cassees",
+      "ms": 771,
+      "slow": 911
+    },
+    "siwis|On va nettoyer les miroirs.": {
+      "f": "siwis_on-va-nettoyer-les-miroirs",
+      "ms": 1704,
+      "slow": 2113
+    },
+    "siwis|Le mot est à l'envers !": {
+      "f": "siwis_le-mot-est-a-l-envers",
+      "ms": 1433,
+      "slow": 1761
+    },
+    "siwis_high|Les miroirs de Versailles sont perdus !": {
+      "f": "siwis_high_les-miroirs-de-versailles-sont-perdus",
+      "ms": 2474,
+      "slow": 3097
+    },
+    "tom_low|Versailles ? C'est ma maison !": {
+      "f": "tom_low_versailles-c-est-ma-maison",
+      "ms": 1855,
+      "slow": 2300
+    },
+    "tom_high|Merci, Madame ! Bravo !": {
+      "f": "tom_high_merci-madame-bravo",
+      "ms": 1945,
+      "slow": 2409
+    },
+    "tom_low|Mais c'est ma chaise !": {
+      "f": "tom_low_mais-c-est-ma-chaise",
+      "ms": 1541,
+      "slow": 1892
+    },
+    "siwis|C'est le plafond.": {
+      "f": "siwis_c-est-le-plafond",
+      "ms": 1073,
+      "slow": 1296
+    },
+    "tom_low|Le trottoir ? En haut ?": {
+      "f": "tom_low_le-trottoir-en-haut",
+      "ms": 1667,
+      "slow": 2061
+    },
+    "siwis|C'est le trottoir.": {
+      "f": "siwis_c-est-le-trottoir",
+      "ms": 1157,
+      "slow": 1404
+    },
+    "tom_low|Une fontaine ? Dans la salle ?": {
+      "f": "tom_low_une-fontaine-dans-la-salle",
+      "ms": 2161,
+      "slow": 2697
+    },
+    "siwis|C'est la fontaine.": {
+      "f": "siwis_c-est-la-fontaine",
+      "ms": 1265,
+      "slow": 1543
+    },
+    "tom_low|Regardez en haut ! Qu'est-ce que c'est ?": {
+      "f": "tom_low_regardez-en-haut-qu-est-ce-que-c-est",
+      "ms": 2169,
+      "slow": 2709
+    },
+    "tom_low|Oui ! J'ai peint le plafond, moi !": {
+      "f": "tom_low_oui-j-ai-peint-le-plafond-moi",
+      "ms": 2596,
+      "slow": 3249
+    },
+    "tom|Euh… Non, Monsieur. C'est un grand artiste.": {
+      "f": "tom_euh-non-monsieur-c-est-un-grand-artiste",
+      "ms": 2907,
+      "slow": 3651
+    },
+    "siwis|C'est un miroir.": {
+      "f": "siwis_c-est-un-miroir",
+      "ms": 1156,
+      "slow": 1402
+    },
+    "tom_low|Une fenêtre ? Mais je vois un beau roi !": {
+      "f": "tom_low_une-fenetre-mais-je-vois-un-beau-roi",
+      "ms": 2725,
+      "slow": 3413
+    },
+    "siwis|C'est une fenêtre.": {
+      "f": "siwis_c-est-une-fenetre",
+      "ms": 1172,
+      "slow": 1429
+    },
+    "tom_low|Aïe ! Non, ce n'est pas une porte.": {
+      "f": "tom_low_aie-non-ce-n-est-pas-une-porte",
+      "ms": 2516,
+      "slow": 3146
+    },
+    "siwis|C'est une porte.": {
+      "f": "siwis_c-est-une-porte",
+      "ms": 1186,
+      "slow": 1449
+    },
+    "tom_low|Et ça ? Qui est ce beau roi ?": {
+      "f": "tom_low_et-ca-qui-est-ce-beau-roi",
+      "ms": 1704,
+      "slow": 2105
+    },
+    "tom_low|Un miroir ! J'ai acheté tous les miroirs !": {
+      "f": "tom_low_un-miroir-j-ai-achete-tous-les-miroirs",
+      "ms": 3413,
+      "slow": 4297
+    },
+    "tom|Non, Monsieur. C'est le roi Louis quatorze.": {
+      "f": "tom_non-monsieur-c-est-le-roi-louis-quatorze",
+      "ms": 3030,
+      "slow": 3816
+    },
+    "siwis|Ce sont les jardins.": {
+      "f": "siwis_ce-sont-les-jardins",
+      "ms": 1206,
+      "slow": 1475
+    },
+    "tom_low|Des cuisines avec des arbres ?": {
+      "f": "tom_low_des-cuisines-avec-des-arbres",
+      "ms": 1944,
+      "slow": 2417
+    },
+    "siwis|Ce sont les cuisines.": {
+      "f": "siwis_ce-sont-les-cuisines",
+      "ms": 1337,
+      "slow": 1634
+    },
+    "tom_low|La gare ? Il n'y a pas de train !": {
+      "f": "tom_low_la-gare-il-n-y-a-pas-de-train",
+      "ms": 2235,
+      "slow": 2792
+    },
+    "siwis|C'est la gare.": {
+      "f": "siwis_c-est-la-gare",
+      "ms": 966,
+      "slow": 1157
+    },
+    "tom_low|Et là, dehors ?": {
+      "f": "tom_low_et-la-dehors",
+      "ms": 1380,
+      "slow": 1690
+    },
+    "tom_low|Mes jardins ! Avec ma fontaine !": {
+      "f": "tom_low_mes-jardins-avec-ma-fontaine",
+      "ms": 2125,
+      "slow": 2657
+    },
+    "tom_low|Oh ! Et ça, c'est ma chaise !": {
+      "f": "tom_low_oh-et-ca-c-est-ma-chaise",
+      "ms": 2297,
+      "slow": 2856
+    },
+    "tom|Non, Monsieur ! Ne touchez pas ! C'est la chaise de la reine !": {
+      "f": "tom_non-monsieur-ne-touchez-pas-c-est-la-chaise-",
+      "ms": 3563,
+      "slow": 4500
+    },
+    "tom_low|Pff. C'était ma chaise.": {
+      "f": "tom_low_pff-c-etait-ma-chaise",
+      "ms": 2620,
+      "slow": 3283
+    },
+    "siwis|Je peux entrer, s'il vous plaît ?": {
+      "f": "siwis_je-peux-entrer-s-il-vous-plait",
+      "ms": 1920,
+      "slow": 2383
+    },
+    "siwis|Je veux voir les miroirs !": {
+      "f": "siwis_je-veux-voir-les-miroirs",
+      "ms": 1621,
+      "slow": 2008
+    },
+    "siwis|Je suis la détective du journal !": {
+      "f": "siwis_je-suis-la-detective-du-journal",
+      "ms": 2040,
+      "slow": 2535
+    },
+    "tom_high|La salle est fermée ! Revenez demain !": {
+      "f": "tom_high_la-salle-est-fermee-revenez-demain",
+      "ms": 2803,
+      "slow": 3527
+    },
+    "tom_high|Entrez, Madame. Les miroirs sont blancs ! Ils ne sont pas cassés. Ils sont sales !": {
+      "f": "tom_high_entrez-madame-les-miroirs-sont-blancs-ils-ne",
+      "ms": 5120,
+      "slow": 6483
+    },
+    "tom_high|On va nettoyer. Voilà la dame avec l'éponge.": {
+      "f": "tom_high_on-va-nettoyer-voila-la-dame-avec-l-eponge",
+      "ms": 3484,
+      "slow": 4386
+    },
+    "siwis|C'est du savon !": {
+      "f": "siwis_c-est-du-savon",
+      "ms": 1047,
+      "slow": 1254
+    },
+    "siwis_low|Du chocolat blanc ? Hmm, non.": {
+      "f": "siwis_low_du-chocolat-blanc-hmm-non",
+      "ms": 2204,
+      "slow": 2746
+    },
+    "siwis|C'est du chocolat !": {
+      "f": "siwis_c-est-du-chocolat",
+      "ms": 1085,
+      "slow": 1314
+    },
+    "siwis_low|De la neige ? Dans la salle ?": {
+      "f": "siwis_low_de-la-neige-dans-la-salle",
+      "ms": 2177,
+      "slow": 2727
+    },
+    "siwis|C'est de la neige !": {
+      "f": "siwis_c-est-de-la-neige",
+      "ms": 1246,
+      "slow": 1525
+    },
+    "siwis_low|Bon ! On va nettoyer. Un, deux…": {
+      "f": "siwis_low_bon-on-va-nettoyer-un-deux",
+      "ms": 2554,
+      "slow": 3199
+    },
+    "siwis_low|Du savon ? Alors, c'est facile. Trois !": {
+      "f": "siwis_low_du-savon-alors-c-est-facile-trois",
+      "ms": 2962,
+      "slow": 3731
+    },
+    "siwis|Attendez ! C'est un message !": {
+      "f": "siwis_attendez-c-est-un-message",
+      "ms": 2127,
+      "slow": 2648
+    },
+    "siwis|Les lettres sont à l'envers.": {
+      "f": "siwis_les-lettres-sont-a-l-envers",
+      "ms": 1710,
+      "slow": 2112
+    },
+    "siwis_low|En anglais ? Non, regardez !": {
+      "f": "siwis_low_en-anglais-non-regardez",
+      "ms": 2355,
+      "slow": 2941
+    },
+    "siwis|Les lettres sont en anglais.": {
+      "f": "siwis_les-lettres-sont-en-anglais",
+      "ms": 1567,
+      "slow": 1927
+    },
+    "siwis_low|En or ? Non, en savon !": {
+      "f": "siwis_low_en-or-non-en-savon",
+      "ms": 1987,
+      "slow": 2475
+    },
+    "siwis|Les lettres sont en or.": {
+      "f": "siwis_les-lettres-sont-en-or",
+      "ms": 1497,
+      "slow": 1854
+    },
+    "siwis_low|Un message ? Je ne peux pas lire ça !": {
+      "f": "siwis_low_un-message-je-ne-peux-pas-lire-ca",
+      "ms": 2211,
+      "slow": 2764
+    },
+    "siwis_low|Ah oui ! Lisez vite. Après, on nettoie !": {
+      "f": "siwis_low_ah-oui-lisez-vite-apres-on-nettoie",
+      "ms": 2956,
+      "slow": 3712
+    },
+    "siwis|Dans l'autre miroir…": {
+      "f": "siwis_dans-l-autre-miroir",
+      "ms": 1321,
+      "slow": 1620
+    },
+    "siwis_low|Non, ce n'est pas l'ordre.": {
+      "f": "siwis_low_non-ce-n-est-pas-l-ordre",
+      "ms": 1575,
+      "slow": 1945
+    },
+    "siwis|Apportez un chapeau.": {
+      "f": "siwis_apportez-un-chapeau",
+      "ms": 1405,
+      "slow": 1733
+    },
+    "siwis|Un chapeau bleu ! Derrière moi !": {
+      "f": "siwis_un-chapeau-bleu-derriere-moi",
+      "ms": 2301,
+      "slow": 2874
+    },
+    "siwis|le nord": {
+      "f": "siwis_le-nord",
+      "ms": 875,
+      "slow": 1067
+    },
+    "siwis|le sud": {
+      "f": "siwis_le-sud",
+      "ms": 998,
+      "slow": 1198
+    },
+    "siwis|l'est": {
+      "f": "siwis_l-est",
+      "ms": 616,
+      "slow": 716
+    },
+    "siwis|l'ouest": {
+      "f": "siwis_l-ouest",
+      "ms": 922,
+      "slow": 1111
+    },
+    "siwis|la mer": {
+      "f": "siwis_la-mer",
+      "ms": 989,
+      "slow": 1200
+    },
+    "siwis|la montagne": {
+      "f": "siwis_la-montagne",
+      "ms": 1162,
+      "slow": 1408
+    },
+    "siwis|la ville": {
+      "f": "siwis_la-ville",
+      "ms": 893,
+      "slow": 1061
+    },
+    "siwis|le village": {
+      "f": "siwis_le-village",
+      "ms": 1159,
+      "slow": 1418
+    },
+    "siwis|Je vais visiter": {
+      "f": "siwis_je-vais-visiter",
+      "ms": 1200,
+      "slow": 1456
+    },
+    "siwis|les Romains": {
+      "f": "siwis_les-romains",
+      "ms": 957,
+      "slow": 1153
+    },
+    "siwis|la pierre": {
+      "f": "siwis_la-pierre",
+      "ms": 958,
+      "slow": 1154
+    },
+    "siwis|construire": {
+      "f": "siwis_construire",
+      "ms": 990,
+      "slow": 1192
+    },
+    "siwis|vieux, vieille": {
+      "f": "siwis_vieux-vieille",
+      "ms": 1263,
+      "slow": 1538
+    },
+    "siwis|solide": {
+      "f": "siwis_solide",
+      "ms": 1019,
+      "slow": 1232
+    },
+    "siwis|il y a deux mille ans": {
+      "f": "siwis_il-y-a-deux-mille-ans",
+      "ms": 1144,
+      "slow": 1400
+    },
+    "siwis|le canoë": {
+      "f": "siwis_le-canoe",
+      "ms": 1038,
+      "slow": 1258
+    },
+    "siwis|la rive": {
+      "f": "siwis_la-rive",
+      "ms": 1050,
+      "slow": 1276
+    },
+    "siwis|les canards": {
+      "f": "siwis_les-canards",
+      "ms": 993,
+      "slow": 1203
+    },
+    "siwis|l'horaire": {
+      "f": "siwis_l-horaire",
+      "ms": 820,
+      "slow": 970
+    },
+    "siwis|Paris est au nord.": {
+      "f": "siwis_paris-est-au-nord",
+      "ms": 1165,
+      "slow": 1413
+    },
+    "siwis|Je vais visiter la montagne.": {
+      "f": "siwis_je-vais-visiter-la-montagne",
+      "ms": 1721,
+      "slow": 2128
+    },
+    "siwis|Le village est près de la mer.": {
+      "f": "siwis_le-village-est-pres-de-la-mer",
+      "ms": 1816,
+      "slow": 2264
+    },
+    "siwis|Le pont est vieux et solide.": {
+      "f": "siwis_le-pont-est-vieux-et-solide",
+      "ms": 1690,
+      "slow": 2083
+    },
+    "siwis|Le canoë passe sous le pont.": {
+      "f": "siwis_le-canoe-passe-sous-le-pont",
+      "ms": 1840,
+      "slow": 2273
+    },
+    "siwis|sur la rive": {
+      "f": "siwis_sur-la-rive",
+      "ms": 1161,
+      "slow": 1408
+    },
+    "siwis|dans la rivière": {
+      "f": "siwis_dans-la-riviere",
+      "ms": 1182,
+      "slow": 1432
+    },
+    "tom|On va dans le sud ! C'est loin !": {
+      "f": "tom_on-va-dans-le-sud-c-est-loin",
+      "ms": 1861,
+      "slow": 2304
+    },
+    "siwis|Chartres ! Je vais prendre le train !": {
+      "f": "siwis_chartres-je-vais-prendre-le-train",
+      "ms": 2245,
+      "slow": 2808
+    },
+    "siwis|Je peux avoir une carte de France ?": {
+      "f": "siwis_je-peux-avoir-une-carte-de-france",
+      "ms": 2050,
+      "slow": 2564
+    },
+    "siwis|Je vais visiter la France !": {
+      "f": "siwis_je-vais-visiter-la-france",
+      "ms": 1746,
+      "slow": 2170
+    },
+    "siwis|Je suis détective. Aidez-moi !": {
+      "f": "siwis_je-suis-detective-aidez-moi",
+      "ms": 2224,
+      "slow": 2774
+    },
+    "tom_high|Et le fromage du nord… Et le fromage du sud…": {
+      "f": "tom_high_et-le-fromage-du-nord-et-le-fromage-du-sud",
+      "ms": 2693,
+      "slow": 3381
+    },
+    "tom_high|Une carte ? Avec plaisir ! D'abord, une belle cathédrale, près de Paris, à Chartres.": {
+      "f": "tom_high_une-carte-avec-plaisir-d-abord-une-belle-cat",
+      "ms": 6195,
+      "slow": 7866
+    },
+    "tom_high|Puis la montagne ! Le mont Blanc, à l'est. Il est très haut !": {
+      "f": "tom_high_puis-la-montagne-le-mont-blanc-a-l-est-il-es",
+      "ms": 3713,
+      "slow": 4689
+    },
+    "tom_high|Au sud, le pont du Gard ! Les Romains, Madame !": {
+      "f": "tom_high_au-sud-le-pont-du-gard-les-romains-madame",
+      "ms": 3451,
+      "slow": 4360
+    },
+    "tom_high|Et à l'ouest, une île… mais pas toujours une île !": {
+      "f": "tom_high_et-a-l-ouest-une-ile-mais-pas-toujours-une-i",
+      "ms": 2552,
+      "slow": 3202
+    },
+    "siwis|Je vais visiter tout ça !": {
+      "f": "siwis_je-vais-visiter-tout-ca",
+      "ms": 1552,
+      "slow": 1914
+    },
+    "tom_high|Manger une montagne ?": {
+      "f": "tom_high_manger-une-montagne",
+      "ms": 1623,
+      "slow": 2010
+    },
+    "siwis|Je vais manger tout ça !": {
+      "f": "siwis_je-vais-manger-tout-ca",
+      "ms": 1473,
+      "slow": 1814
+    },
+    "tom_high|La France ? C'est trop cher !": {
+      "f": "tom_high_la-france-c-est-trop-cher",
+      "ms": 2186,
+      "slow": 2718
+    },
+    "siwis|Je vais acheter tout ça !": {
+      "f": "siwis_je-vais-acheter-tout-ca",
+      "ms": 1559,
+      "slow": 1914
+    },
+    "tom_high|Alors ? C'est beau, la France ?": {
+      "f": "tom_high_alors-c-est-beau-la-france",
+      "ms": 2355,
+      "slow": 2939
+    },
+    "tom_high|Bravo ! Voilà votre carte. C'est gratuit !": {
+      "f": "tom_high_bravo-voila-votre-carte-c-est-gratuit",
+      "ms": 3066,
+      "slow": 3867
+    },
+    "tom_high|Un instant… Allô ? Oui, l'office de tourisme.": {
+      "f": "tom_high_un-instant-allo-oui-l-office-de-tourisme",
+      "ms": 2931,
+      "slow": 3681
+    },
+    "tom_high|Quoi ? Des pierres ? Quelles pierres ?": {
+      "f": "tom_high_quoi-des-pierres-quelles-pierres",
+      "ms": 2141,
+      "slow": 2663
+    },
+    "tom_high|Au pont du Gard ?! Oh non ! Il est si vieux !": {
+      "f": "tom_high_au-pont-du-gard-oh-non-il-est-si-vieux",
+      "ms": 2726,
+      "slow": 3412
+    },
+    "tom_high|Un homme prend les pierres ? Il fait des tas sur la rive ?": {
+      "f": "tom_high_un-homme-prend-les-pierres-il-fait-des-tas-s",
+      "ms": 3275,
+      "slow": 4125
+    },
+    "tom_high|Un chapeau ? Bleu ? Merci. Au revoir !": {
+      "f": "tom_high_un-chapeau-bleu-merci-au-revoir",
+      "ms": 2937,
+      "slow": 3687
+    },
+    "siwis|Je vais au pont du Gard !": {
+      "f": "siwis_je-vais-au-pont-du-gard",
+      "ms": 1485,
+      "slow": 1821
+    },
+    "tom_high|Maintenant ? Et le pont ?": {
+      "f": "tom_high_maintenant-et-le-pont",
+      "ms": 1497,
+      "slow": 1838
+    },
+    "siwis|Je vais au cinéma !": {
+      "f": "siwis_je-vais-au-cinema",
+      "ms": 1298,
+      "slow": 1592
+    },
+    "tom_high|Non, le pont est au sud !": {
+      "f": "tom_high_non-le-pont-est-au-sud",
+      "ms": 1789,
+      "slow": 2220
+    },
+    "siwis|Je vais à la montagne !": {
+      "f": "siwis_je-vais-a-la-montagne",
+      "ms": 1436,
+      "slow": 1764
+    },
+    "tom_high|Vite ! Les Romains ont construit ce pont il y a deux mille ans !": {
+      "f": "tom_high_vite-les-romains-ont-construit-ce-pont-il-y-",
+      "ms": 3726,
+      "slow": 4707
+    },
+    "tom_high|Il est vieux, mais il est solide. Bonne chance !": {
+      "f": "tom_high_il-est-vieux-mais-il-est-solide-bonne-chance",
+      "ms": 3257,
+      "slow": 4096
+    },
+    "siwis|Attention à la pierre !": {
+      "f": "siwis_attention-a-la-pierre",
+      "ms": 1506,
+      "slow": 1854
+    },
+    "siwis|Coin, coin !": {
+      "f": "siwis_coin-coin",
+      "ms": 1086,
+      "slow": 1317
+    },
+    "siwis|Mettez…": {
+      "f": "siwis_mettez",
+      "ms": 760,
+      "slow": 897
+    },
+    "siwis|vos": {
+      "f": "siwis_vos",
+      "ms": 609,
+      "slow": 712
+    },
+    "siwis|belles": {
+      "f": "siwis_belles",
+      "ms": 740,
+      "slow": 873
+    },
+    "siwis|chaussures.": {
+      "f": "siwis_chaussures",
+      "ms": 1011,
+      "slow": 1216
+    },
+    "siwis|Mettez vos belles chaussures.": {
+      "f": "siwis_mettez-vos-belles-chaussures",
+      "ms": 1612,
+      "slow": 1992
+    },
+    "siwis|le train": {
+      "f": "siwis_le-train",
+      "ms": 787,
+      "slow": 928
+    },
+    "siwis|la voie": {
+      "f": "siwis_la-voie",
+      "ms": 861,
+      "slow": 1027
+    },
+    "siwis|un aller simple": {
+      "f": "siwis_un-aller-simple",
+      "ms": 1216,
+      "slow": 1478
+    },
+    "siwis|un aller-retour": {
+      "f": "siwis_un-aller-retour",
+      "ms": 1241,
+      "slow": 1521
+    },
+    "siwis|le prochain train": {
+      "f": "siwis_le-prochain-train",
+      "ms": 1293,
+      "slow": 1593
+    },
+    "siwis|direct": {
+      "f": "siwis_direct",
+      "ms": 896,
+      "slow": 1068
+    },
+    "siwis|en retard": {
+      "f": "siwis_en-retard",
+      "ms": 997,
+      "slow": 1199
+    },
+    "siwis|Le train va partir.": {
+      "f": "siwis_le-train-va-partir",
+      "ms": 1601,
+      "slow": 1989
+    },
+    "siwis|le vitrail": {
+      "f": "siwis_le-vitrail",
+      "ms": 1124,
+      "slow": 1361
+    },
+    "siwis|la main": {
+      "f": "siwis_la-main",
+      "ms": 756,
+      "slow": 894
+    },
+    "siwis|le labyrinthe": {
+      "f": "siwis_le-labyrinthe",
+      "ms": 1044,
+      "slow": 1260
+    },
+    "siwis|surveiller": {
+      "f": "siwis_surveiller",
+      "ms": 951,
+      "slow": 1143
+    },
+    "siwis|Faites attention !": {
+      "f": "siwis_faites-attention",
+      "ms": 1310,
+      "slow": 1602
+    },
+    "siwis|le mot": {
+      "f": "siwis_le-mot",
+      "ms": 741,
+      "slow": 876
+    },
+    "siwis|la partition": {
+      "f": "siwis_la-partition",
+      "ms": 1091,
+      "slow": 1317
+    },
+    "siwis|la corde de guitare": {
+      "f": "siwis_la-corde-de-guitare",
+      "ms": 1556,
+      "slow": 1922
+    },
+    "siwis|Le prochain train est en retard.": {
+      "f": "siwis_le-prochain-train-est-en-retard",
+      "ms": 1862,
+      "slow": 2305
+    },
+    "siwis|perdu": {
+      "f": "siwis_perdu-2",
+      "ms": 697,
+      "slow": 817
+    },
+    "siwis|Un aller simple pour Chartres, s'il vous plaît.": {
+      "f": "siwis_un-aller-simple-pour-chartres-s-il-vous-plai",
+      "ms": 2781,
+      "slow": 3494
+    },
+    "siwis|Le train va partir !": {
+      "f": "siwis_le-train-va-partir-2",
+      "ms": 1544,
+      "slow": 1898
+    },
+    "siwis|Le mot est dans la main.": {
+      "f": "siwis_le-mot-est-dans-la-main",
+      "ms": 1332,
+      "slow": 1630
+    },
+    "siwis|Il porte un chapeau bleu.": {
+      "f": "siwis_il-porte-un-chapeau-bleu",
+      "ms": 1555,
+      "slow": 1915
+    },
+    "siwis|Je vais surveiller la porte.": {
+      "f": "siwis_je-vais-surveiller-la-porte",
+      "ms": 1718,
+      "slow": 2128
+    },
+    "siwis_high|Le prochain train pour Chartres…": {
+      "f": "siwis_high_le-prochain-train-pour-chartres",
+      "ms": 1845,
+      "slow": 2290
+    },
+    "siwis_high|Chute… Doucement.": {
+      "f": "siwis_high_chute-doucement",
+      "ms": 1062,
+      "slow": 1282
+    },
+    "siwis|À la mer !": {
+      "f": "siwis_a-la-mer",
+      "ms": 927,
+      "slow": 1106
+    },
+    "siwis|Bonjour. Je voudrais aller à Chartres.": {
+      "f": "siwis_bonjour-je-voudrais-aller-a-chartres",
+      "ms": 2616,
+      "slow": 3273
+    },
+    "siwis_low|Au lit ? Vous êtes fatiguée ?": {
+      "f": "siwis_low_au-lit-vous-etes-fatiguee",
+      "ms": 1737,
+      "slow": 2155
+    },
+    "siwis|Bonjour. Je voudrais aller au lit.": {
+      "f": "siwis_bonjour-je-voudrais-aller-au-lit",
+      "ms": 2263,
+      "slow": 2832
+    },
+    "siwis_low|Vous êtes… un train ?": {
+      "f": "siwis_low_vous-etes-un-train",
+      "ms": 1080,
+      "slow": 1309
+    },
+    "siwis|Bonsoir. Je suis le train.": {
+      "f": "siwis_bonsoir-je-suis-le-train",
+      "ms": 2080,
+      "slow": 2596
+    },
+    "siwis_low|Il y a un train à huit heures. Mais il s'arrête partout.": {
+      "f": "siwis_low_il-y-a-un-train-a-huit-heures-mais-il-s-arre",
+      "ms": 2983,
+      "slow": 3752
+    },
+    "siwis|Il arrive à quelle heure ?": {
+      "f": "siwis_il-arrive-a-quelle-heure",
+      "ms": 1405,
+      "slow": 1716
+    },
+    "siwis_low|Le train ? Il ne mange pas !": {
+      "f": "siwis_low_le-train-il-ne-mange-pas",
+      "ms": 1785,
+      "slow": 2218
+    },
+    "siwis|Il mange à quelle heure ?": {
+      "f": "siwis_il-mange-a-quelle-heure",
+      "ms": 1440,
+      "slow": 1783
+    },
+    "siwis|Il coûte à quelle heure ?": {
+      "f": "siwis_il-coute-a-quelle-heure",
+      "ms": 1391,
+      "slow": 1695
+    },
+    "siwis_low|Il arrive à onze heures.": {
+      "f": "siwis_low_il-arrive-a-onze-heures",
+      "ms": 1589,
+      "slow": 1959
+    },
+    "siwis_low|Il y a un autre train. Mais il est en retard.": {
+      "f": "siwis_low_il-y-a-un-autre-train-mais-il-est-en-retard",
+      "ms": 2784,
+      "slow": 3489
+    },
+    "siwis_low|Et il y a un train direct, à neuf heures. Il arrive à dix heures.": {
+      "f": "siwis_low_et-il-y-a-un-train-direct-a-neuf-heures-il-a",
+      "ms": 3844,
+      "slow": 4849
+    },
+    "siwis|Le train direct, s'il vous plaît.": {
+      "f": "siwis_le-train-direct-s-il-vous-plait",
+      "ms": 1913,
+      "slow": 2379
+    },
+    "siwis_low|Il arrive à onze heures !": {
+      "f": "siwis_low_il-arrive-a-onze-heures-2",
+      "ms": 1532,
+      "slow": 1879
+    },
+    "siwis|Le train de huit heures, s'il vous plaît.": {
+      "f": "siwis_le-train-de-huit-heures-s-il-vous-plait",
+      "ms": 2141,
+      "slow": 2670
+    },
+    "siwis_low|En retard ? Vous êtes sûre ?": {
+      "f": "siwis_low_en-retard-vous-etes-sure",
+      "ms": 1934,
+      "slow": 2407
+    },
+    "siwis|Le train en retard, s'il vous plaît.": {
+      "f": "siwis_le-train-en-retard-s-il-vous-plait",
+      "ms": 1984,
+      "slow": 2471
+    },
+    "siwis_low|Alors, quel train ?": {
+      "f": "siwis_low_alors-quel-train",
+      "ms": 1400,
+      "slow": 1720
+    },
+    "siwis|Un aller simple.": {
+      "f": "siwis_un-aller-simple-2",
+      "ms": 1211,
+      "slow": 1481
+    },
+    "siwis_low|Simple, oui. Très simple, non !": {
+      "f": "siwis_low_simple-oui-tres-simple-non",
+      "ms": 2622,
+      "slow": 3282
+    },
+    "siwis|Un aller très simple.": {
+      "f": "siwis_un-aller-tres-simple",
+      "ms": 1414,
+      "slow": 1738
+    },
+    "siwis_low|Le café est là-bas.": {
+      "f": "siwis_low_le-cafe-est-la-bas",
+      "ms": 1360,
+      "slow": 1670
+    },
+    "siwis|Un petit déjeuner.": {
+      "f": "siwis_un-petit-dejeuner",
+      "ms": 1279,
+      "slow": 1575
+    },
+    "siwis_low|Un aller simple ou un aller-retour ?": {
+      "f": "siwis_low_un-aller-simple-ou-un-aller-retour",
+      "ms": 2295,
+      "slow": 2869
+    },
+    "siwis_low|Dix-huit euros, s'il vous plaît.": {
+      "f": "siwis_low_dix-huit-euros-s-il-vous-plait",
+      "ms": 1928,
+      "slow": 2397
+    },
+    "siwis_low|Non, dix-huit euros !": {
+      "f": "siwis_low_non-dix-huit-euros",
+      "ms": 1439,
+      "slow": 1764
+    },
+    "siwis_low|Voie trois. Vite ! Le train va partir !": {
+      "f": "siwis_low_voie-trois-vite-le-train-va-partir",
+      "ms": 3289,
+      "slow": 4157
+    },
+    "siwis|Faites attention, s'il vous plaît !": {
+      "f": "siwis_faites-attention-s-il-vous-plait",
+      "ms": 2011,
+      "slow": 2505
+    },
+    "siwis|Il va venir ici aujourd'hui !": {
+      "f": "siwis_il-va-venir-ici-aujourd-hui",
+      "ms": 1622,
+      "slow": 2002
+    },
+    "tom_low|Un voleur ? Ici ? Il ne se passe rien ici.": {
+      "f": "tom_low_un-voleur-ici-il-ne-se-passe-rien-ici",
+      "ms": 3607,
+      "slow": 4549
+    },
+    "tom_low|Bon. Il est comment, cet homme ?": {
+      "f": "tom_low_bon-il-est-comment-cet-homme",
+      "ms": 1877,
+      "slow": 2334
+    },
+    "siwis|Il porte un chapeau bleu et un manteau noir.": {
+      "f": "siwis_il-porte-un-chapeau-bleu-et-un-manteau-noir",
+      "ms": 2484,
+      "slow": 3105
+    },
+    "tom_low|Je vais surveiller la porte. Elle est en bas, au milieu.": {
+      "f": "tom_low_je-vais-surveiller-la-porte-elle-est-en-bas-",
+      "ms": 3558,
+      "slow": 4494
+    },
+    "tom_high|Et moi, le grand vitrail bleu, à gauche !": {
+      "f": "tom_high_et-moi-le-grand-vitrail-bleu-a-gauche",
+      "ms": 2774,
+      "slow": 3483
+    },
+    "siwis|Regardez ! Derrière vous !": {
+      "f": "siwis_regardez-derriere-vous",
+      "ms": 1921,
+      "slow": 2387
+    },
+    "tom_low|Il est beau, oui.": {
+      "f": "tom_low_il-est-beau-oui",
+      "ms": 1063,
+      "slow": 1298
+    },
+    "siwis|Regardez ! Le plafond !": {
+      "f": "siwis_regardez-le-plafond",
+      "ms": 1822,
+      "slow": 2261
+    },
+    "tom_low|Dans la cathédrale ?": {
+      "f": "tom_low_dans-la-cathedrale",
+      "ms": 1417,
+      "slow": 1739
+    },
+    "siwis|Regardez ! Il pleut !": {
+      "f": "siwis_regardez-il-pleut",
+      "ms": 1713,
+      "slow": 2125
+    },
+    "tom_low|Voilà. Il ne se passe rien ici, Madame.": {
+      "f": "tom_low_voila-il-ne-se-passe-rien-ici-madame",
+      "ms": 2960,
+      "slow": 3716
+    },
+    "tom_low|Quoi ? Où ? Un chapeau bleu !": {
+      "f": "tom_low_quoi-ou-un-chapeau-bleu",
+      "ms": 1910,
+      "slow": 2380
+    },
+    "siwis_high|Oh ! Doucement, Madame.": {
+      "f": "siwis_high_oh-doucement-madame",
+      "ms": 2044,
+      "slow": 2542
+    },
+    "siwis|Une page de musique ?": {
+      "f": "siwis_une-page-de-musique",
+      "ms": 1332,
+      "slow": 1629
+    },
+    "siwis|Une corde de guitare !": {
+      "f": "siwis_une-corde-de-guitare",
+      "ms": 1573,
+      "slow": 1935
+    },
+    "siwis|Un coquillage gris…": {
+      "f": "siwis_un-coquillage-gris",
+      "ms": 1415,
+      "slow": 1739
+    },
+    "siwis|Me voilà au milieu.": {
+      "f": "siwis_me-voila-au-milieu",
+      "ms": 1289,
+      "slow": 1569
+    },
+    "siwis|la plage": {
+      "f": "siwis_la-plage",
+      "ms": 1022,
+      "slow": 1224
+    },
+    "siwis|le sable": {
+      "f": "siwis_le-sable",
+      "ms": 1007,
+      "slow": 1215
+    },
+    "siwis|la vague": {
+      "f": "siwis_la-vague",
+      "ms": 1047,
+      "slow": 1260
+    },
+    "siwis|le coquillage": {
+      "f": "siwis_le-coquillage",
+      "ms": 1291,
+      "slow": 1581
+    },
+    "siwis|la marée haute": {
+      "f": "siwis_la-maree-haute",
+      "ms": 1350,
+      "slow": 1669
+    },
+    "siwis|la marée basse": {
+      "f": "siwis_la-maree-basse",
+      "ms": 1328,
+      "slow": 1624
+    },
+    "siwis|La mer va monter.": {
+      "f": "siwis_la-mer-va-monter",
+      "ms": 1398,
+      "slow": 1707
+    },
+    "siwis|pieds nus": {
+      "f": "siwis_pieds-nus",
+      "ms": 759,
+      "slow": 901
+    },
+    "siwis|le guide": {
+      "f": "siwis_le-guide",
+      "ms": 927,
+      "slow": 1108
+    },
+    "siwis|suivre": {
+      "f": "siwis_suivre",
+      "ms": 835,
+      "slow": 993
+    },
+    "siwis|Suivez-moi !": {
+      "f": "siwis_suivez-moi",
+      "ms": 987,
+      "slow": 1183
+    },
+    "siwis|le danger": {
+      "f": "siwis_le-danger",
+      "ms": 936,
+      "slow": 1129
+    },
+    "siwis|les sables mouvants": {
+      "f": "siwis_les-sables-mouvants",
+      "ms": 1353,
+      "slow": 1660
+    },
+    "siwis|lentement": {
+      "f": "siwis_lentement",
+      "ms": 896,
+      "slow": 1080
+    },
+    "siwis|traverser": {
+      "f": "siwis_traverser",
+      "ms": 993,
+      "slow": 1201
+    },
+    "siwis|le vent": {
+      "f": "siwis_le-vent",
+      "ms": 791,
+      "slow": 939
+    },
+    "siwis|les traces de pas": {
+      "f": "siwis_les-traces-de-pas",
+      "ms": 1165,
+      "slow": 1425
+    },
+    "siwis|Le coquillage est sur le sable.": {
+      "f": "siwis_le-coquillage-est-sur-le-sable",
+      "ms": 1968,
+      "slow": 2446
+    },
+    "siwis|À marée basse, on peut marcher.": {
+      "f": "siwis_a-maree-basse-on-peut-marcher",
+      "ms": 2086,
+      "slow": 2616
+    },
+    "siwis|Il faut suivre le guide.": {
+      "f": "siwis_il-faut-suivre-le-guide",
+      "ms": 1517,
+      "slow": 1867
+    },
+    "siwis|On traverse lentement.": {
+      "f": "siwis_on-traverse-lentement",
+      "ms": 1462,
+      "slow": 1798
+    },
+    "siwis|Samedi, à vingt heures.": {
+      "f": "siwis_samedi-a-vingt-heures",
+      "ms": 1757,
+      "slow": 2177
+    },
+    "siwis|Demain, c'est samedi !": {
+      "f": "siwis_demain-c-est-samedi",
+      "ms": 1519,
+      "slow": 1867
+    },
+    "siwis|Allô ? Monsieur Noir ?": {
+      "f": "siwis_allo-monsieur-noir",
+      "ms": 1422,
+      "slow": 1753
+    },
+    "tom|Déjà ?": {
+      "f": "tom_deja",
+      "ms": 639,
+      "slow": 738
+    },
+    "siwis|Au revoir, Monsieur Noir.": {
+      "f": "siwis_au-revoir-monsieur-noir",
+      "ms": 1878,
+      "slow": 2336
+    },
+    "tom|Merci… C'est Madame ?": {
+      "f": "tom_merci-c-est-madame",
+      "ms": 1482,
+      "slow": 1840
+    },
+    "siwis|Bon appétit, Monsieur Noir.": {
+      "f": "siwis_bon-appetit-monsieur-noir",
+      "ms": 1933,
+      "slow": 2408
+    },
+    "tom|Allô, Madame ! Alors, le sable ? Il est de quelle couleur ?": {
+      "f": "tom_allo-madame-alors-le-sable-il-est-de-quelle-",
+      "ms": 3836,
+      "slow": 4850
+    },
+    "siwis|Le sable est gris.": {
+      "f": "siwis_le-sable-est-gris",
+      "ms": 1169,
+      "slow": 1415
+    },
+    "tom|Rouge ? Sur la lune ?": {
+      "f": "tom_rouge-sur-la-lune",
+      "ms": 1861,
+      "slow": 2315
+    },
+    "siwis|Le sable est rouge.": {
+      "f": "siwis_le-sable-est-rouge",
+      "ms": 1353,
+      "slow": 1668
+    },
+    "tom|Gentil ? Pardon ?": {
+      "f": "tom_gentil-pardon",
+      "ms": 1538,
+      "slow": 1895
+    },
+    "siwis|Le sable est gentil.": {
+      "f": "siwis_le-sable-est-gentil",
+      "ms": 1288,
+      "slow": 1572
+    },
+    "tom|Gris ? Alors, ce n'est pas le sud. Dans le sud, le sable est jaune.": {
+      "f": "tom_gris-alors-ce-n-est-pas-le-sud-dans-le-sud-l",
+      "ms": 4192,
+      "slow": 5309
+    },
+    "tom|Hmm… À l'ouest, il y a une île. Mais pas toujours !": {
+      "f": "tom_hmm-a-l-ouest-il-y-a-une-ile-mais-pas-toujou",
+      "ms": 3266,
+      "slow": 4113
+    },
+    "siwis|C'est le Mont-Saint-Michel !": {
+      "f": "siwis_c-est-le-mont-saint-michel",
+      "ms": 1496,
+      "slow": 1832
+    },
+    "tom|Dans la mer ? Non !": {
+      "f": "tom_dans-la-mer-non",
+      "ms": 1509,
+      "slow": 1853
+    },
+    "siwis|C'est la tour Eiffel !": {
+      "f": "siwis_c-est-la-tour-eiffel",
+      "ms": 1359,
+      "slow": 1667
+    },
+    "tom|Le Ritz n'est pas une île !": {
+      "f": "tom_le-ritz-n-est-pas-une-ile",
+      "ms": 1884,
+      "slow": 2345
+    },
+    "siwis|C'est le Ritz !": {
+      "f": "siwis_c-est-le-ritz",
+      "ms": 984,
+      "slow": 1180
+    },
+    "tom|Bravo ! Prenez des bottes !": {
+      "f": "tom_bravo-prenez-des-bottes",
+      "ms": 1990,
+      "slow": 2473
+    },
+    "siwis|Je voudrais traverser, s'il vous plaît !": {
+      "f": "siwis_je-voudrais-traverser-s-il-vous-plait",
+      "ms": 2305,
+      "slow": 2889
+    },
+    "siwis|C'est important ! C'est pour une enquête !": {
+      "f": "siwis_c-est-important-c-est-pour-une-enquete",
+      "ms": 2500,
+      "slow": 3142
+    },
+    "siwis|Je suis détective. Je cherche un homme !": {
+      "f": "siwis_je-suis-detective-je-cherche-un-homme",
+      "ms": 2887,
+      "slow": 3619
+    },
+    "tom_low|Non. Trop de vent. Revenez dimanche.": {
+      "f": "tom_low_non-trop-de-vent-revenez-dimanche",
+      "ms": 2973,
+      "slow": 3734
+    },
+    "siwis|Pieds nus !": {
+      "f": "siwis_pieds-nus-2",
+      "ms": 772,
+      "slow": 918
+    },
+    "tom_low|Non ! L'eau va dans les bottes !": {
+      "f": "tom_low_non-l-eau-va-dans-les-bottes",
+      "ms": 1940,
+      "slow": 2404
+    },
+    "siwis|Avec des bottes !": {
+      "f": "siwis_avec-des-bottes",
+      "ms": 1190,
+      "slow": 1443
+    },
+    "tom_low|Un vélo dans le sable ?": {
+      "f": "tom_low_un-velo-dans-le-sable",
+      "ms": 1703,
+      "slow": 2102
+    },
+    "siwis|Avec un vélo !": {
+      "f": "siwis_avec-un-velo",
+      "ms": 1098,
+      "slow": 1339
+    },
+    "tom_low|Bon. Mais il y a des règles. D'abord, vos chaussures ?": {
+      "f": "tom_low_bon-mais-il-y-a-des-regles-d-abord-vos-chaus",
+      "ms": 3524,
+      "slow": 4446
+    },
+    "tom_low|Suivre le guide ?": {
+      "f": "tom_low_suivre-le-guide",
+      "ms": 1401,
+      "slow": 1715
+    },
+    "tom_low|Aller toute seule ?": {
+      "f": "tom_low_aller-toute-seule",
+      "ms": 1276,
+      "slow": 1567
+    },
+    "tom_low|Marcher sur le sable brillant ?": {
+      "f": "tom_low_marcher-sur-le-sable-brillant",
+      "ms": 1927,
+      "slow": 2392
+    },
+    "tom_low|Marcher lentement ?": {
+      "f": "tom_low_marcher-lentement",
+      "ms": 1395,
+      "slow": 1705
+    },
+    "tom_low|Dans la baie : oui ou non ?": {
+      "f": "tom_low_dans-la-baie-oui-ou-non",
+      "ms": 1667,
+      "slow": 2053
+    },
+    "tom_low|Non ! Danger !": {
+      "f": "tom_low_non-danger",
+      "ms": 1173,
+      "slow": 1421
+    },
+    "tom_low|Et la mer va monter à cinq heures. Quand je dis on va, on va !": {
+      "f": "tom_low_et-la-mer-va-monter-a-cinq-heures-quand-je-d",
+      "ms": 4345,
+      "slow": 5489
+    },
+    "siwis|Je suis prête !": {
+      "f": "siwis_je-suis-prete",
+      "ms": 1081,
+      "slow": 1297
+    },
+    "tom_low|Déjà ?": {
+      "f": "tom_low_deja",
+      "ms": 668,
+      "slow": 787
+    },
+    "siwis|Je suis perdue !": {
+      "f": "siwis_je-suis-perdue-3",
+      "ms": 1074,
+      "slow": 1303
+    },
+    "tom_low|Ha, ha ! Non.": {
+      "f": "tom_low_ha-ha-non",
+      "ms": 1145,
+      "slow": 1399
+    },
+    "siwis|Je suis une vague !": {
+      "f": "siwis_je-suis-une-vague",
+      "ms": 1347,
+      "slow": 1647
+    },
+    "tom_low|Suivez-moi !": {
+      "f": "tom_low_suivez-moi",
+      "ms": 976,
+      "slow": 1173
+    },
+    "tom_low|Attention ! Les sables mouvants !": {
+      "f": "tom_low_attention-les-sables-mouvants",
+      "ms": 2201,
+      "slow": 2749
+    },
+    "siwis|Oh ! J'ai les pieds dans l'eau !": {
+      "f": "siwis_oh-j-ai-les-pieds-dans-l-eau",
+      "ms": 1992,
+      "slow": 2482
+    },
+    "tom_low|Suivez-moi ! Tout droit.": {
+      "f": "tom_low_suivez-moi-tout-droit",
+      "ms": 1551,
+      "slow": 1917
+    },
+    "tom_low|À gauche. Attention au sable brillant !": {
+      "f": "tom_low_a-gauche-attention-au-sable-brillant",
+      "ms": 2681,
+      "slow": 3356
+    },
+    "tom_low|À droite maintenant. Lentement !": {
+      "f": "tom_low_a-droite-maintenant-lentement",
+      "ms": 2212,
+      "slow": 2755
+    },
+    "tom_low|Encore à gauche. Oh ! Regardez le sable !": {
+      "f": "tom_low_encore-a-gauche-oh-regardez-le-sable",
+      "ms": 2882,
+      "slow": 3622
+    },
+    "tom_low|Des lettres ! Lisez, lisez !": {
+      "f": "tom_low_des-lettres-lisez-lisez",
+      "ms": 2118,
+      "slow": 2638
+    },
+    "tom_low|Plus vite ! La mer va monter !": {
+      "f": "tom_low_plus-vite-la-mer-va-monter",
+      "ms": 2287,
+      "slow": 2854
+    },
+    "tom_low|Tout droit !": {
+      "f": "tom_low_tout-droit-2",
+      "ms": 763,
+      "slow": 915
+    },
+    "tom_low|Voilà la rive !": {
+      "f": "tom_low_voila-la-rive",
+      "ms": 1316,
+      "slow": 1605
+    },
+    "tom_low|On est arrivés ! Bravo, Madame !": {
+      "f": "tom_low_on-est-arrives-bravo-madame",
+      "ms": 2304,
+      "slow": 2883
+    },
+    "siwis|la phrase": {
+      "f": "siwis_la-phrase",
+      "ms": 1049,
+      "slow": 1276
+    },
+    "siwis|l'alphabet": {
+      "f": "siwis_l-alphabet",
+      "ms": 973,
+      "slow": 1176
+    },
+    "siwis|la première lettre": {
+      "f": "siwis_la-premiere-lettre",
+      "ms": 1364,
+      "slow": 1684
+    },
+    "siwis|la dernière lettre": {
+      "f": "siwis_la-derniere-lettre",
+      "ms": 1411,
+      "slow": 1728
+    },
+    "siwis|l'ordre": {
+      "f": "siwis_l-ordre",
+      "ms": 830,
+      "slow": 983
+    },
+    "siwis|fatigué, fatiguée": {
+      "f": "siwis_fatigue-fatiguee",
+      "ms": 1593,
+      "slow": 1981
+    },
+    "siwis|déçu, déçue": {
+      "f": "siwis_decu-decue",
+      "ms": 1328,
+      "slow": 1622
+    },
+    "siwis|la radio": {
+      "f": "siwis_la-radio",
+      "ms": 964,
+      "slow": 1151
+    },
+    "siwis|la chanson": {
+      "f": "siwis_la-chanson",
+      "ms": 1002,
+      "slow": 1206
+    },
+    "siwis|le chanteur, la chanteuse": {
+      "f": "siwis_le-chanteur-la-chanteuse",
+      "ms": 1786,
+      "slow": 2218
+    },
+    "siwis|chanter": {
+      "f": "siwis_chanter",
+      "ms": 827,
+      "slow": 983
+    },
+    "siwis|écouter": {
+      "f": "siwis_ecouter",
+      "ms": 880,
+      "slow": 1064
+    },
+    "siwis|plus fort": {
+      "f": "siwis_plus-fort",
+      "ms": 903,
+      "slow": 1082
+    },
+    "siwis|l'avenue": {
+      "f": "siwis_l-avenue",
+      "ms": 824,
+      "slow": 978
+    },
+    "siwis|J'ai compris !": {
+      "f": "siwis_j-ai-compris",
+      "ms": 958,
+      "slow": 1168
+    },
+    "siwis|On va trouver !": {
+      "f": "siwis_on-va-trouver",
+      "ms": 998,
+      "slow": 1198
+    },
+    "siwis|le champ": {
+      "f": "siwis_le-champ",
+      "ms": 827,
+      "slow": 990
+    },
+    "siwis|l'embouteillage": {
+      "f": "siwis_l-embouteillage",
+      "ms": 1278,
+      "slow": 1552
+    },
+    "siwis|La première lettre est un C.": {
+      "f": "siwis_la-premiere-lettre-est-un-c",
+      "ms": 1610,
+      "slow": 1991
+    },
+    "siwis|Je suis fatiguée et déçue.": {
+      "f": "siwis_je-suis-fatiguee-et-decue",
+      "ms": 1640,
+      "slow": 2037
+    },
+    "siwis|Mettez les phrases dans l'ordre.": {
+      "f": "siwis_mettez-les-phrases-dans-l-ordre",
+      "ms": 1645,
+      "slow": 2029
+    },
+    "siwis|déçue": {
+      "f": "siwis_decue",
+      "ms": 792,
+      "slow": 935
+    },
+    "siwis|contente": {
+      "f": "siwis_contente",
+      "ms": 1019,
+      "slow": 1228
+    },
+    "siwis|fatiguée": {
+      "f": "siwis_fatiguee",
+      "ms": 898,
+      "slow": 1066
+    },
+    "siwis|J'aime écouter la radio.": {
+      "f": "siwis_j-aime-ecouter-la-radio",
+      "ms": 1516,
+      "slow": 1858
+    },
+    "siwis|Plus fort !": {
+      "f": "siwis_plus-fort-2",
+      "ms": 971,
+      "slow": 1165
+    },
+    "siwis|Moins fort !": {
+      "f": "siwis_moins-fort",
+      "ms": 1148,
+      "slow": 1390
+    },
+    "siwis|On va trouver l'avenue.": {
+      "f": "siwis_on-va-trouver-l-avenue",
+      "ms": 1296,
+      "slow": 1578
+    },
+    "siwis|Je suis fatiguée. Et déçue.": {
+      "f": "siwis_je-suis-fatiguee-et-decue-2",
+      "ms": 2027,
+      "slow": 2528
+    },
+    "tom|Encore une fois, Madame !": {
+      "f": "tom_encore-une-fois-madame",
+      "ms": 1880,
+      "slow": 2341
+    },
+    "tom_high|De la musique !": {
+      "f": "tom_high_de-la-musique",
+      "ms": 1148,
+      "slow": 1387
+    },
+    "tom_low|Prenez le métro ! Vite !": {
+      "f": "tom_low_prenez-le-metro-vite",
+      "ms": 2222,
+      "slow": 2768
+    },
+    "tom|Voilà les six messages. Quel jour, et à quelle heure ?": {
+      "f": "tom_voila-les-six-messages-quel-jour-et-a-quelle",
+      "ms": 3611,
+      "slow": 4561
+    },
+    "tom|Et qu'est-ce qu'il faut ?": {
+      "f": "tom_et-qu-est-ce-qu-il-faut",
+      "ms": 1206,
+      "slow": 1461
+    },
+    "tom|Regardez la première lettre… puis la deuxième phrase…": {
+      "f": "tom_regardez-la-premiere-lettre-puis-la-deuxieme",
+      "ms": 3321,
+      "slow": 4175
+    },
+    "siwis|C, H, A, M, P, S.": {
+      "f": "siwis_c-h-a-m-p-s",
+      "ms": 2571,
+      "slow": 3224
+    },
+    "siwis|Champs !": {
+      "f": "siwis_champs",
+      "ms": 670,
+      "slow": 790
+    },
+    "tom|Il y a six lettres, Madame.": {
+      "f": "tom_il-y-a-six-lettres-madame",
+      "ms": 1874,
+      "slow": 2339
+    },
+    "siwis|Chat !": {
+      "f": "siwis_chat",
+      "ms": 671,
+      "slow": 782
+    },
+    "tom|Non, seulement six lettres.": {
+      "f": "tom_non-seulement-six-lettres",
+      "ms": 1841,
+      "slow": 2276
+    },
+    "siwis|Chaussures !": {
+      "f": "siwis_chaussures-2",
+      "ms": 995,
+      "slow": 1204
+    },
+    "tom|C, H, A, M, P, S… Ça fait quel mot ?": {
+      "f": "tom_c-h-a-m-p-s-ca-fait-quel-mot",
+      "ms": 2788,
+      "slow": 3493
+    },
+    "tom|Des champs ? Avec des vaches et de l'herbe ?": {
+      "f": "tom_des-champs-avec-des-vaches-et-de-l-herbe",
+      "ms": 2578,
+      "slow": 3237
+    },
+    "siwis|Mais quel champ ?": {
+      "f": "siwis_mais-quel-champ",
+      "ms": 1188,
+      "slow": 1439
+    },
+    "tom|Les vaches sont gentilles !": {
+      "f": "tom_les-vaches-sont-gentilles",
+      "ms": 1598,
+      "slow": 1973
+    },
+    "siwis|Je n'aime pas les vaches.": {
+      "f": "siwis_je-n-aime-pas-les-vaches",
+      "ms": 1455,
+      "slow": 1786
+    },
+    "tom|L'herbe ? Non.": {
+      "f": "tom_l-herbe-non",
+      "ms": 1158,
+      "slow": 1403
+    },
+    "tom|Il y a mille champs en France. Zut !": {
+      "f": "tom_il-y-a-mille-champs-en-france-zut",
+      "ms": 2881,
+      "slow": 3611
+    },
+    "siwis|Encore un peu, s'il vous plaît !": {
+      "f": "siwis_encore-un-peu-s-il-vous-plait",
+      "ms": 1735,
+      "slow": 2154
+    },
+    "siwis|Je suis une bonne détective !": {
+      "f": "siwis_je-suis-une-bonne-detective",
+      "ms": 1906,
+      "slow": 2366
+    },
+    "tom|C'est fini, Madame. On n'a pas trouvé.": {
+      "f": "tom_c-est-fini-madame-on-n-a-pas-trouve",
+      "ms": 2551,
+      "slow": 3194
+    },
+    "tom|Bon. Vous avez raison. On va trouver !": {
+      "f": "tom_bon-vous-avez-raison-on-va-trouver",
+      "ms": 2327,
+      "slow": 2902
+    },
+    "siwis|Plus fort, s'il vous plaît !": {
+      "f": "siwis_plus-fort-s-il-vous-plait",
+      "ms": 1422,
+      "slow": 1749
+    },
+    "tom_high|Moins fort ? Mais on n'entend rien !": {
+      "f": "tom_high_moins-fort-mais-on-n-entend-rien",
+      "ms": 2511,
+      "slow": 3134
+    },
+    "siwis|Moins fort, s'il vous plaît !": {
+      "f": "siwis_moins-fort-s-il-vous-plait",
+      "ms": 1602,
+      "slow": 1985
+    },
+    "tom_high|La radio ne court pas !": {
+      "f": "tom_high_la-radio-ne-court-pas",
+      "ms": 1637,
+      "slow": 2019
+    },
+    "siwis|Plus vite, s'il vous plaît !": {
+      "f": "siwis_plus-vite-s-il-vous-plait",
+      "ms": 1407,
+      "slow": 1733
+    },
+    "tom_high|Voilà la radio. Vous aimez la chanson ?": {
+      "f": "tom_high_voila-la-radio-vous-aimez-la-chanson",
+      "ms": 2566,
+      "slow": 3217
+    },
+    "siwis_low|samedi soir. Une vieille chanson, de mille neuf cent soixante-neuf.": {
+      "f": "siwis_low_samedi-soir-une-vieille-chanson-de-mille-neu",
+      "ms": 3985,
+      "slow": 5033
+    },
+    "siwis_low|Et maintenant : Les Champs-Élysées !": {
+      "f": "siwis_low_et-maintenant-les-champs-elysees",
+      "ms": 1945,
+      "slow": 2428
+    },
+    "siwis|J'ai compris ! C'est l'avenue !": {
+      "f": "siwis_j-ai-compris-c-est-l-avenue",
+      "ms": 1965,
+      "slow": 2445
+    },
+    "tom_high|Déjà ?": {
+      "f": "tom_high_deja",
+      "ms": 640,
+      "slow": 743
+    },
+    "siwis|J'ai faim ! C'est le dîner !": {
+      "f": "siwis_j-ai-faim-c-est-le-diner",
+      "ms": 1665,
+      "slow": 2053
+    },
+    "tom_high|Un fantôme ? Où ?!": {
+      "f": "tom_high_un-fantome-ou",
+      "ms": 1240,
+      "slow": 1516
+    },
+    "siwis|J'ai peur ! C'est un fantôme !": {
+      "f": "siwis_j-ai-peur-c-est-un-fantome",
+      "ms": 2142,
+      "slow": 2671
+    },
+    "tom_high|Madame ? Ça va ?": {
+      "f": "tom_high_madame-ca-va",
+      "ms": 1419,
+      "slow": 1751
+    },
+    "siwis|Sur les Champs-Élysées !": {
+      "f": "siwis_sur-les-champs-elysees",
+      "ms": 1389,
+      "slow": 1709
+    },
+    "siwis|Ce soir, à vingt heures !": {
+      "f": "siwis_ce-soir-a-vingt-heures",
+      "ms": 1541,
+      "slow": 1899
+    },
+    "siwis|Un chapeau et des chaussures !": {
+      "f": "siwis_un-chapeau-et-des-chaussures",
+      "ms": 1883,
+      "slow": 2332
+    },
+    "tom_high|L'avenue ? Dites-nous tout !": {
+      "f": "tom_high_l-avenue-dites-nous-tout",
+      "ms": 1702,
+      "slow": 2111
+    },
+    "tom_high|Ce soir ?! Vite, vite, vite !": {
+      "f": "tom_high_ce-soir-vite-vite-vite",
+      "ms": 2922,
+      "slow": 3664
+    },
+    "siwis|Qu'est-ce que c'est ? C'est très grand !": {
+      "f": "siwis_qu-est-ce-que-c-est-c-est-tres-grand",
+      "ms": 1993,
+      "slow": 2482
+    },
+    "siwis_high|J'ai lu un message !": {
+      "f": "siwis_high_j-ai-lu-un-message",
+      "ms": 1406,
+      "slow": 1725
+    },
+    "tom|Vous aimez ma cravate ?": {
+      "f": "tom_vous-aimez-ma-cravate",
+      "ms": 1848,
+      "slow": 2297
+    },
+    "siwis_high|Vingt heures ! C'est l'heure !": {
+      "f": "siwis_high_vingt-heures-c-est-l-heure",
+      "ms": 1860,
+      "slow": 2306
+    },
+    "siwis|Tout le monde porte un chapeau !": {
+      "f": "siwis_tout-le-monde-porte-un-chapeau",
+      "ms": 1590,
+      "slow": 1960
+    },
+    "siwis|Il est vingt heures. Chute !": {
+      "f": "siwis_il-est-vingt-heures-chute",
+      "ms": 1689,
+      "slow": 2091
+    },
+    "siwis_high|Correspondance, ligne un.": {
+      "f": "siwis_high_correspondance-ligne-un",
+      "ms": 1852,
+      "slow": 2296
+    },
+    "siwis|Champs-Élysées ! Je descends.": {
+      "f": "siwis_champs-elysees-je-descends",
+      "ms": 1811,
+      "slow": 2244
+    },
+    "siwis|Voilà la sortie !": {
+      "f": "siwis_voila-la-sortie-2",
+      "ms": 1209,
+      "slow": 1480
+    },
+    "siwis_high|Richelieu – Drouot": {
+      "f": "siwis_high_richelieu-drouot",
+      "ms": 1421,
+      "slow": 1747
+    },
+    "siwis_high|Madeleine": {
+      "f": "siwis_high_madeleine",
+      "ms": 1061,
+      "slow": 1294
+    },
+    "siwis_high|Concorde": {
+      "f": "siwis_high_concorde",
+      "ms": 983,
+      "slow": 1184
+    },
+    "siwis_high|Invalides": {
+      "f": "siwis_high_invalides",
+      "ms": 938,
+      "slow": 1125
+    },
+    "siwis_high|Tuileries": {
+      "f": "siwis_high_tuileries",
+      "ms": 875,
+      "slow": 1036
+    },
+    "siwis_high|Champs-Élysées – Clemenceau": {
+      "f": "siwis_high_champs-elysees-clemenceau",
+      "ms": 1646,
+      "slow": 2048
+    },
+    "siwis_high|Franklin D. Roosevelt": {
+      "f": "siwis_high_franklin-d-roosevelt",
+      "ms": 2097,
+      "slow": 2607
+    },
+    "tom|Vous avez votre chapeau ?": {
+      "f": "tom_vous-avez-votre-chapeau",
+      "ms": 1513,
+      "slow": 1859
+    },
+    "tom|Oh ! Sonnez, Madame !": {
+      "f": "tom_oh-sonnez-madame",
+      "ms": 1554,
+      "slow": 1921
+    },
+    "siwis_low|La piste cyclable est à gauche !": {
+      "f": "siwis_low_la-piste-cyclable-est-a-gauche",
+      "ms": 2482,
+      "slow": 3106
+    },
+    "siwis_low|Le feu est rouge !": {
+      "f": "siwis_low_le-feu-est-rouge",
+      "ms": 1323,
+      "slow": 1618
+    },
+    "siwis_high|J'ai mes belles chaussures !": {
+      "f": "siwis_high_j-ai-mes-belles-chaussures",
+      "ms": 1413,
+      "slow": 1738
+    },
+    "siwis_high|Oh ! Un vélo ! Sonnez !": {
+      "f": "siwis_high_oh-un-velo-sonnez",
+      "ms": 1917,
+      "slow": 2379
+    },
+    "siwis_low|Tournez à droite : l'avenue des Champs-Élysées !": {
+      "f": "siwis_low_tournez-a-droite-l-avenue-des-champs-elysees",
+      "ms": 2505,
+      "slow": 3132
+    },
+    "siwis|Voilà l'avenue !": {
+      "f": "siwis_voila-l-avenue",
+      "ms": 1147,
+      "slow": 1386
+    },
+    "siwis|le plan": {
+      "f": "siwis_le-plan",
+      "ms": 772,
+      "slow": 916
+    },
+    "siwis|se cacher": {
+      "f": "siwis_se-cacher",
+      "ms": 945,
+      "slow": 1126
+    },
+    "siwis|attendre": {
+      "f": "siwis_attendre",
+      "ms": 954,
+      "slow": 1152
+    },
+    "siwis|en face de": {
+      "f": "siwis_en-face-de",
+      "ms": 960,
+      "slow": 1152
+    },
+    "siwis|prêt, prête": {
+      "f": "siwis_pret-prete",
+      "ms": 1157,
+      "slow": 1393
+    },
+    "siwis|je vais, tu vas": {
+      "f": "siwis_je-vais-tu-vas",
+      "ms": 1095,
+      "slow": 1334
+    },
+    "siwis|le concert": {
+      "f": "siwis_le-concert",
+      "ms": 1035,
+      "slow": 1246
+    },
+    "siwis|la guitare": {
+      "f": "siwis_la-guitare",
+      "ms": 1009,
+      "slow": 1216
+    },
+    "siwis|le micro": {
+      "f": "siwis_le-micro",
+      "ms": 975,
+      "slow": 1178
+    },
+    "siwis|le public": {
+      "f": "siwis_le-public",
+      "ms": 952,
+      "slow": 1136
+    },
+    "siwis|timide": {
+      "f": "siwis_timide",
+      "ms": 852,
+      "slow": 1031
+    },
+    "siwis|inviter": {
+      "f": "siwis_inviter",
+      "ms": 833,
+      "slow": 996
+    },
+    "siwis|la surprise": {
+      "f": "siwis_la-surprise",
+      "ms": 1281,
+      "slow": 1556
+    },
+    "siwis|Il va chanter !": {
+      "f": "siwis_il-va-chanter",
+      "ms": 1160,
+      "slow": 1408
+    },
+    "siwis|la cravate": {
+      "f": "siwis_la-cravate",
+      "ms": 1097,
+      "slow": 1321
+    },
+    "siwis|la détective de l'hôtel": {
+      "f": "siwis_la-detective-de-l-hotel",
+      "ms": 1722,
+      "slow": 2133
+    },
+    "siwis|Je vais attendre en face du café.": {
+      "f": "siwis_je-vais-attendre-en-face-du-cafe",
+      "ms": 1891,
+      "slow": 2351
+    },
+    "siwis|Tu vas te cacher et je vais attendre.": {
+      "f": "siwis_tu-vas-te-cacher-et-je-vais-attendre",
+      "ms": 2213,
+      "slow": 2766
+    },
+    "siwis|Vous êtes prêts ?": {
+      "f": "siwis_vous-etes-prets",
+      "ms": 1030,
+      "slow": 1245
+    },
+    "siwis|Tu vas te cacher.": {
+      "f": "siwis_tu-vas-te-cacher",
+      "ms": 1116,
+      "slow": 1356
+    },
+    "siwis|Vous allez vous cacher.": {
+      "f": "siwis_vous-allez-vous-cacher",
+      "ms": 1351,
+      "slow": 1662
+    },
+    "siwis|Le chanteur a besoin d'un micro.": {
+      "f": "siwis_le-chanteur-a-besoin-d-un-micro",
+      "ms": 2316,
+      "slow": 2907
+    },
+    "siwis|Il est trop timide pour inviter les gens.": {
+      "f": "siwis_il-est-trop-timide-pour-inviter-les-gens",
+      "ms": 2086,
+      "slow": 2597
+    },
+    "siwis|Il va chanter ce soir.": {
+      "f": "siwis_il-va-chanter-ce-soir",
+      "ms": 1619,
+      "slow": 2004
+    },
+    "siwis|J'ai besoin de vous !": {
+      "f": "siwis_j-ai-besoin-de-vous",
+      "ms": 1271,
+      "slow": 1556
+    },
+    "siwis|Arrêtez-vous !": {
+      "f": "siwis_arretez-vous",
+      "ms": 935,
+      "slow": 1114
+    },
+    "tom_high|Aïe ! Pardon ! Pardon !": {
+      "f": "tom_high_aie-pardon-pardon",
+      "ms": 1617,
+      "slow": 1996
+    },
+    "siwis_low|Bravo ! Encore ! Encore !": {
+      "f": "siwis_low_bravo-encore-encore",
+      "ms": 2285,
+      "slow": 2855
+    },
+    "tom_low|Vive la musique !": {
+      "f": "tom_low_vive-la-musique",
+      "ms": 1513,
+      "slow": 1856
+    },
+    "tom_high|Madame ! Voulez-vous être la détective de l'hôtel ?": {
+      "f": "tom_high_madame-voulez-vous-etre-la-detective-de-l-ho",
+      "ms": 3831,
+      "slow": 4836
+    },
+    "siwis|Oui ! Avec plaisir !": {
+      "f": "siwis_oui-avec-plaisir",
+      "ms": 1752,
+      "slow": 2174
+    },
+    "tom|Bonne nuit, Madame.": {
+      "f": "tom_bonne-nuit-madame",
+      "ms": 1483,
+      "slow": 1832
+    },
+    "siwis|Voilà le plan. Vous êtes prêts ?": {
+      "f": "siwis_voila-le-plan-vous-etes-prets",
+      "ms": 1898,
+      "slow": 2364
+    },
+    "tom|Oui ! Mais… après, Madame.": {
+      "f": "tom_oui-mais-apres-madame",
+      "ms": 1762,
+      "slow": 2196
+    },
+    "siwis|Voilà le brie. Vous avez faim ?": {
+      "f": "siwis_voila-le-brie-vous-avez-faim",
+      "ms": 2057,
+      "slow": 2576
+    },
+    "tom|Il ne pleut pas !": {
+      "f": "tom_il-ne-pleut-pas",
+      "ms": 1049,
+      "slow": 1266
+    },
+    "siwis|Voilà la pluie. Vous êtes tristes ?": {
+      "f": "siwis_voila-la-pluie-vous-etes-tristes",
+      "ms": 2271,
+      "slow": 2843
+    },
+    "tom|Tout le monde est là, Madame !": {
+      "f": "tom_tout-le-monde-est-la-madame",
+      "ms": 1797,
+      "slow": 2235
+    },
+    "tom_low|Moi, je vais attendre au coin de la rue, avec mon taxi.": {
+      "f": "tom_low_moi-je-vais-attendre-au-coin-de-la-rue-avec-",
+      "ms": 4171,
+      "slow": 5266
+    },
+    "tom_low|Je vais attendre à côté du métro.": {
+      "f": "tom_low_je-vais-attendre-a-cote-du-metro",
+      "ms": 2642,
+      "slow": 3313
+    },
+    "siwis_low|Et moi, devant le café, avec mes amis !": {
+      "f": "siwis_low_et-moi-devant-le-cafe-avec-mes-amis",
+      "ms": 2415,
+      "slow": 3017
+    },
+    "tom_high|Les souris vont se cacher dans l'égout !": {
+      "f": "tom_high_les-souris-vont-se-cacher-dans-l-egout",
+      "ms": 2000,
+      "slow": 2487
+    },
+    "siwis|Vous allez surveiller le magasin.": {
+      "f": "siwis_vous-allez-surveiller-le-magasin",
+      "ms": 1926,
+      "slow": 2404
+    },
+    "tom|Le magasin ? Tout entier ?": {
+      "f": "tom_le-magasin-tout-entier",
+      "ms": 1806,
+      "slow": 2241
+    },
+    "siwis|Vous allez manger le magasin.": {
+      "f": "siwis_vous-allez-manger-le-magasin",
+      "ms": 1695,
+      "slow": 2107
+    },
+    "tom|Dormir ? Maintenant ?": {
+      "f": "tom_dormir-maintenant",
+      "ms": 1778,
+      "slow": 2200
+    },
+    "siwis|Vous allez dormir.": {
+      "f": "siwis_vous-allez-dormir",
+      "ms": 1334,
+      "slow": 1634
+    },
+    "tom|Et moi, Madame ? Où est-ce que je vais ?": {
+      "f": "tom_et-moi-madame-ou-est-ce-que-je-vais",
+      "ms": 2430,
+      "slow": 3050
+    },
+    "tom|Très bien ! Tout le monde est prêt.": {
+      "f": "tom_tres-bien-tout-le-monde-est-pret",
+      "ms": 1921,
+      "slow": 2380
+    },
+    "siwis|Bonsoir ! Pourquoi êtes-vous ici ?": {
+      "f": "siwis_bonsoir-pourquoi-etes-vous-ici",
+      "ms": 2338,
+      "slow": 2925
+    },
+    "siwis_high|Bonjour ? Il est vingt heures !": {
+      "f": "siwis_high_bonjour-il-est-vingt-heures",
+      "ms": 1960,
+      "slow": 2435
+    },
+    "siwis|Bonjour ! Pourquoi êtes-vous ici ?": {
+      "f": "siwis_bonjour-pourquoi-etes-vous-ici",
+      "ms": 2212,
+      "slow": 2759
+    },
+    "siwis_high|Moi ? Non !": {
+      "f": "siwis_high_moi-non",
+      "ms": 962,
+      "slow": 1161
+    },
+    "siwis|Bonsoir ! Vous êtes le voleur ?": {
+      "f": "siwis_bonsoir-vous-etes-le-voleur",
+      "ms": 2216,
+      "slow": 2760
+    },
+    "siwis_high|La la la…": {
+      "f": "siwis_high_la-la-la",
+      "ms": 800,
+      "slow": 939
+    },
+    "siwis_high|J'ai lu un message, dans un livre de la bibliothèque !": {
+      "f": "siwis_high_j-ai-lu-un-message-dans-un-livre-de-la-bibli",
+      "ms": 3260,
+      "slow": 4100
+    },
+    "siwis|Qu'est-ce qu'il va faire ?": {
+      "f": "siwis_qu-est-ce-qu-il-va-faire",
+      "ms": 1262,
+      "slow": 1548
+    },
+    "siwis_high|Mangé ? Je ne sais pas !": {
+      "f": "siwis_high_mange-je-ne-sais-pas",
+      "ms": 1797,
+      "slow": 2244
+    },
+    "siwis|Qu'est-ce qu'il a mangé ?": {
+      "f": "siwis_qu-est-ce-qu-il-a-mange",
+      "ms": 1240,
+      "slow": 1520
+    },
+    "siwis_high|Mais… vous avez un chapeau !": {
+      "f": "siwis_high_mais-vous-avez-un-chapeau",
+      "ms": 1467,
+      "slow": 1803
+    },
+    "siwis|Qu'est-ce que c'est, un chapeau ?": {
+      "f": "siwis_qu-est-ce-que-c-est-un-chapeau",
+      "ms": 1631,
+      "slow": 2018
+    },
+    "siwis_high|Et regardez : ils ont tous un message !": {
+      "f": "siwis_high_et-regardez-ils-ont-tous-un-message",
+      "ms": 2535,
+      "slow": 3177
+    },
+    "siwis_high|C'est une surprise ! Il y a une guitare et un micro !": {
+      "f": "siwis_high_c-est-une-surprise-il-y-a-une-guitare-et-un-",
+      "ms": 3498,
+      "slow": 4408
+    },
+    "siwis|Ce n'est pas un voleur !": {
+      "f": "siwis_ce-n-est-pas-un-voleur",
+      "ms": 1327,
+      "slow": 1623
+    },
+    "siwis_high|Un poisson avec une guitare ?": {
+      "f": "siwis_high_un-poisson-avec-une-guitare",
+      "ms": 1638,
+      "slow": 2020
+    },
+    "siwis|C'est un poisson !": {
+      "f": "siwis_c-est-un-poisson",
+      "ms": 1154,
+      "slow": 1402
+    },
+    "siwis_high|La police ? Avec un micro ?": {
+      "f": "siwis_high_la-police-avec-un-micro",
+      "ms": 2016,
+      "slow": 2519
+    },
+    "siwis|C'est la police !": {
+      "f": "siwis_c-est-la-police",
+      "ms": 1152,
+      "slow": 1392
+    },
+    "siwis_high|Un voleur ? Avec une guitare ?": {
+      "f": "siwis_high_un-voleur-avec-une-guitare",
+      "ms": 2238,
+      "slow": 2798
+    },
+    "siwis_high|Non ! Mais il est très timide. Regardez !": {
+      "f": "siwis_high_non-mais-il-est-tres-timide-regardez",
+      "ms": 3005,
+      "slow": 3786
+    },
+    "siwis|Bonsoir. Qui êtes-vous ?": {
+      "f": "siwis_bonsoir-qui-etes-vous",
+      "ms": 1749,
+      "slow": 2165
+    },
+    "tom_high|Euh… Dans un filet.": {
+      "f": "tom_high_euh-dans-un-filet",
+      "ms": 1163,
+      "slow": 1417
+    },
+    "siwis|Bonsoir. Où êtes-vous ?": {
+      "f": "siwis_bonsoir-ou-etes-vous",
+      "ms": 1777,
+      "slow": 2204
+    },
+    "tom_high|Un… seulement un.": {
+      "f": "tom_high_un-seulement-un",
+      "ms": 1197,
+      "slow": 1455
+    },
+    "siwis|Bonsoir. Combien êtes-vous ?": {
+      "f": "siwis_bonsoir-combien-etes-vous",
+      "ms": 1992,
+      "slow": 2482
+    },
+    "tom_high|Je m'appelle Jo Dessin. Je suis chanteur.": {
+      "f": "tom_high_je-m-appelle-jo-dessin-je-suis-chanteur",
+      "ms": 3036,
+      "slow": 3807
+    },
+    "tom_high|Je voulais inviter tout Paris à un concert gratuit. Mais je suis trop timide !": {
+      "f": "tom_high_je-voulais-inviter-tout-paris-a-un-concert-g",
+      "ms": 4952,
+      "slow": 6269
+    },
+    "siwis|Chantez, s'il vous plaît !": {
+      "f": "siwis_chantez-s-il-vous-plait",
+      "ms": 1346,
+      "slow": 1641
+    },
+    "siwis|Le public vous attend !": {
+      "f": "siwis_le-public-vous-attend",
+      "ms": 1448,
+      "slow": 1779
+    },
+    "siwis|Je suis votre amie, Jo !": {
+      "f": "siwis_je-suis-votre-amie-jo",
+      "ms": 1564,
+      "slow": 1927
+    },
+    "tom_high|Bon… Je vais chanter !": {
+      "f": "tom_high_bon-je-vais-chanter",
+      "ms": 1267,
+      "slow": 1550
+    },
+    "tom_high|Chanter ? Maintenant ? Oh non… J'ai peur !": {
+      "f": "tom_high_chanter-maintenant-oh-non-j-ai-peur",
+      "ms": 2543,
+      "slow": 3191
+    },
+    "tom_high|Dormir ? Non, non !": {
+      "f": "tom_high_dormir-non-non",
+      "ms": 1787,
+      "slow": 2204
+    },
+    "siwis|Il va dormir !": {
+      "f": "siwis_il-va-dormir",
+      "ms": 1166,
+      "slow": 1410
+    },
+    "tom_high|Hier ? Non, ce soir !": {
+      "f": "tom_high_hier-non-ce-soir",
+      "ms": 2186,
+      "slow": 2736
+    },
+    "siwis|Il a chanté hier !": {
+      "f": "siwis_il-a-chante-hier",
+      "ms": 1348,
+      "slow": 1652
+    },
+    "tom_high|Oui. Pour vous, Madame.": {
+      "f": "tom_high_oui-pour-vous-madame",
+      "ms": 1780,
+      "slow": 2211
+    },
+    "tom_high|Merci, Madame. Où est ma guitare ?": {
+      "f": "tom_high_merci-madame-ou-est-ma-guitare",
+      "ms": 2653,
+      "slow": 3317
+    },
+    "tom|Ce n'est pas moi ! J'ai un manteau rouge.": {
+      "f": "tom_ce-n-est-pas-moi-j-ai-un-manteau-rouge",
+      "ms": 2726,
+      "slow": 3408
+    },
+    "tom_low|Moi ? Mon manteau est vert !": {
+      "f": "tom_low_moi-mon-manteau-est-vert",
+      "ms": 2041,
+      "slow": 2537
+    },
+    "siwis_high|Il est parti par là !": {
+      "f": "siwis_high_il-est-parti-par-la",
+      "ms": 1351,
+      "slow": 1646
+    },
+    "siwis_high|Le chapeau bleu ! Le manteau noir !": {
+      "f": "siwis_high_le-chapeau-bleu-le-manteau-noir",
+      "ms": 2162,
+      "slow": 2711
+    },
+    "tom|Pardon, Madame !": {
+      "f": "tom_pardon-madame",
+      "ms": 1274,
+      "slow": 1566
+    },
+    "tom_low|Pardon !": {
+      "f": "tom_low_pardon-2",
+      "ms": 673,
+      "slow": 781
+    },
+    "siwis_low|On est là !": {
+      "f": "siwis_low_on-est-la",
+      "ms": 843,
+      "slow": 1014
+    },
+    "tom_low|Par ici, les amis !": {
+      "f": "tom_low_par-ici-les-amis",
+      "ms": 1717,
+      "slow": 2120
+    },
+    "tom_high|Oh non ! Une souris !": {
+      "f": "tom_high_oh-non-une-souris",
+      "ms": 1403,
+      "slow": 1730
+    },
+    "tom_high|Zut ! Il y a des gens partout !": {
+      "f": "tom_high_zut-il-y-a-des-gens-partout",
+      "ms": 2255,
+      "slow": 2813
     }
   }
 }

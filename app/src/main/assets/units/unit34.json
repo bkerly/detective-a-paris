@@ -1,0 +1,652 @@
+{
+  "id": "unit34",
+  "number": 34,
+  "title": "The missing Renoir",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "BANANE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "news": "siwis_high",
+    "bikeman": "tom_low",
+    "city": "siwis_low",
+    "guard": "tom",
+    "passer": "tom_high",
+    "noir": "tom"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "The newspaper",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Le journal, le titre, disparu. Next: the front page."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "At the kiosk",
+      "icon": "newspaper",
+      "steps": [{"story": "toKiosk"}, {"talk": "kiosk"}],
+      "done": "A statue has vanished in Montmartre! Next: riding a bike."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Riding a bike",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Le casque, la piste, freiner. Next: the man with the bikes."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The rules",
+      "icon": "helmet",
+      "steps": [{"story": "toBike"}, {"talk": "bikes"}],
+      "done": "Red light: stop. Pavement: no! She has her helmet."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Ride to Montmartre",
+      "icon": "bike_blue",
+      "steps": [{"game": "ride"}, {"story": "toGuards"}, {"talk": "guards"}, {"story": "outro"}],
+      "done": "“Huit jours encore.” Next: the mirrors of Versailles."
+    }
+  ],
+  "case": [
+    "The paper said a statue by Renoir was stolen in Montmartre. It was only in a closet.",
+    "A note was taped to it: “Huit jours encore.” (One more week.)",
+    "That is the second message."
+  ],
+  "words": [
+    {"id": "journal", "fr": "le journal", "en": "the newspaper", "icon": "newspaper", "note": ""},
+    {"id": "titre", "fr": "le titre", "en": "the headline", "icon": "headline", "note": ""},
+    {
+      "id": "une_page",
+      "fr": "la une",
+      "en": "the front page",
+      "icon": "front_page",
+      "note": "Page one! From un, une."
+    },
+    {"id": "statue_mot", "fr": "la statue", "en": "the statue", "icon": "statue", "note": ""},
+    {"id": "disparu", "fr": "disparu", "en": "vanished, gone", "icon": "vanished", "note": ""},
+    {
+      "id": "hier_soir",
+      "fr": "hier soir",
+      "en": "last night",
+      "icon": "last_night",
+      "note": "Word for word: yesterday evening."
+    },
+    {"id": "casque", "fr": "le casque", "en": "the helmet", "icon": "helmet", "note": ""},
+    {"id": "sonnette", "fr": "la sonnette", "en": "the bell", "icon": "bike_bell", "note": ""},
+    {"id": "piste", "fr": "la piste cyclable", "en": "the bike lane", "icon": "bike_lane", "note": ""},
+    {
+      "id": "trottoir",
+      "fr": "le trottoir",
+      "en": "the pavement, the sidewalk",
+      "icon": "pavement",
+      "note": "For people on foot."
+    },
+    {"id": "feu_rouge", "fr": "le feu rouge", "en": "the red light", "icon": "red_light", "note": ""},
+    {"id": "feu_vert", "fr": "le feu vert", "en": "the green light", "icon": "green_light", "note": ""},
+    {"id": "freiner", "fr": "freiner", "en": "to brake", "icon": "brake", "note": ""},
+    {
+      "id": "je_vais_tourner",
+      "fr": "Je vais tourner à droite.",
+      "en": "I'm going to turn right.",
+      "icon": "will_turn",
+      "note": ""
+    }
+  ],
+  "bonus": [
+    {
+      "id": "vigne",
+      "fr": "la vigne",
+      "en": "the vineyard",
+      "icon": "tree",
+      "note": "There is one inside Paris, in Montmartre."
+    },
+    {"id": "placard", "fr": "le placard", "en": "the closet", "icon": "closet", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "renoir",
+      "title": "Renoir in Montmartre",
+      "text": "The painter Renoir worked in a house in Montmartre from 1875 to 1877. Its gardens are named after him and look out over a vineyard."
+    },
+    {
+      "id": "velo",
+      "title": "Bike rules",
+      "text": "On a bike you may not ride on the pavement, unless you are under 8. People on foot always go first."
+    },
+    {
+      "id": "panneauvelo",
+      "title": "The yellow bike",
+      "text": "At some red lights a small sign with a yellow bike lets you go on. Look out for people first."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "In the paper",
+        "words": ["journal", "titre", "une_page", "statue_mot"],
+        "tip": "renoir",
+        "bringBack": ["lire", "musee"],
+        "builds": [
+          {
+            "en": "The headline is on the front page.",
+            "tiles": ["Le titre", "est", "à la une."],
+            "extra": ["sous la statue.", "Le journal"],
+            "say": "Le titre est à la une."
+          }
+        ],
+        "quiz": {"en": "La une is…", "options": ["the front page", "the last page", "the kiosk"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Gone!",
+        "words": ["disparu", "hier_soir"],
+        "bringBack": ["hier", "on_a_vole", "ou_est", "quand"],
+        "builds": [
+          {
+            "en": "The statue vanished last night.",
+            "tiles": ["La statue", "a disparu", "hier soir."],
+            "extra": ["demain.", "a mangé"],
+            "say": "La statue a disparu hier soir."
+          },
+          {
+            "en": "Someone stole a statue!",
+            "tiles": ["On a volé", "une statue !"],
+            "extra": ["J'ai trouvé", "un journal !"],
+            "say": "On a volé une statue !"
+          }
+        ],
+        "quiz": {
+          "en": "Hier soir was…",
+          "options": ["last night", "this morning", "tomorrow evening"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "On the road",
+        "words": ["casque", "sonnette", "piste", "trottoir"],
+        "tip": "velo",
+        "bringBack": ["velo", "attention"],
+        "builds": [
+          {
+            "en": "The bike is on the bike lane.",
+            "tiles": ["Le vélo", "est sur", "la piste cyclable."],
+            "extra": ["le trottoir.", "est sous"],
+            "say": "Le vélo est sur la piste cyclable."
+          }
+        ],
+        "quiz": {
+          "en": "What goes on your head?",
+          "options": ["le casque", "la sonnette", "le trottoir"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Stop and go",
+        "words": ["feu_rouge", "feu_vert", "freiner", "je_vais_tourner"],
+        "tip": "panneauvelo",
+        "bringBack": ["stop", "a_gauche", "a_droite"],
+        "builds": [
+          {
+            "en": "I'm going to turn left.",
+            "tiles": ["Je vais", "tourner", "à gauche."],
+            "extra": ["freiner", "à droite."],
+            "say": "Je vais tourner à gauche."
+          }
+        ],
+        "quiz": {
+          "en": "Le feu est rouge. You…",
+          "options": ["brake", "ring the bell", "go faster"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "kiosk": {
+      "tileset": "street",
+      "rows": ["WGWWGWWWGWWG", "............", "...BBB......", "............", "............", "......L....."],
+      "signs": [{"x": 3.2, "y": 1.3, "text": "JOURNAUX", "dir": ""}],
+      "sprites": [{"look": "news_f", "x": 4.4, "y": 1.9, "scale": 1.2}, {"look": "hero", "x": 4.4, "y": 3.4, "scale": 1.2}],
+      "icons": [{"name": "newspaper", "x": 3.0, "y": 2.3, "size": 18}, {"name": "newspaper", "x": 5.4, "y": 2.3, "size": 18}]
+    },
+    "bikes": {
+      "tileset": "street",
+      "rows": ["WGWWGWWWGWWG", "............", "............", "............", "rrrrrrrrrrrr", "rrrrrrrrrrrr"],
+      "sprites": [{"look": "bike_seller", "x": 7.4, "y": 2.0, "scale": 1.2}, {"look": "hero", "x": 5.0, "y": 2.2, "scale": 1.2}],
+      "icons": [
+        {"name": "bike_blue", "x": 1.0, "y": 1.6, "size": 30},
+        {"name": "bike_blue", "x": 2.6, "y": 1.9, "size": 30},
+        {"name": "bike_blue", "x": 9.4, "y": 1.8, "size": 30}
+      ]
+    },
+    "museum": {
+      "tileset": "park",
+      "rows": ["WGWWGWWWGWWG", "....,,,,....", "..,,t,,t,,..", ".b..........", "............", "............"],
+      "signs": [{"x": 4.4, "y": 0.2, "text": "MUSÉE", "dir": ""}],
+      "sprites": [
+        {"look": "night_guard", "x": 7.0, "y": 2.9, "scale": 1.2},
+        {"look": "night_guard", "x": 8.6, "y": 3.1, "scale": 1.2},
+        {"look": "hero", "x": 4.4, "y": 3.3, "scale": 1.2}
+      ]
+    },
+    "closet": {
+      "tileset": "museum",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "............", "............", "............"],
+      "sprites": [
+        {"look": "night_guard", "x": 2.4, "y": 2.8, "scale": 1.2},
+        {"look": "night_guard", "x": 9.4, "y": 2.8, "scale": 1.2},
+        {"look": "hero", "x": 7.6, "y": 3.4, "scale": 1.2}
+      ],
+      "icons": [{"name": "closet", "x": 4.6, "y": 0.9, "size": 64}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "icon:front_page",
+        "text": "A new morning, and big black letters on the front page of the newspaper. A statue by Renoir has been stolen!"
+      },
+      {"scene": "icon:investigation", "text": "A case at last! {name} needs the facts: where, when and what."}
+    ],
+    "toKiosk": [{"scene": "kiosk", "text": "At the corner is a kiosk, a small shop on the pavement that sells newspapers."}],
+    "toBike": [
+      {
+        "scene": "bikes",
+        "text": "Montmartre is on the other side of Paris, up a hill. A bike is the fastest way. A man in an orange helmet hires them out."
+      }
+    ],
+    "toGuards": [
+      {
+        "scene": "museum",
+        "text": "The little museum stands in a garden on the hill. The guards at the door are red in the face."
+      }
+    ],
+    "outro": [
+      {"scene": "closet", "text": "And there, between the brooms, stands the statue. Somebody moved it in the night."},
+      {
+        "scene": "letter",
+        "text": "Huit jours encore.",
+        "note": "A note is taped to the statue. “One more week.” One more week until what?"
+      },
+      {
+        "scene": "icon:blue_hat_man",
+        "text": "The guard did see someone last night, going out of the garden. A man in a blue hat."
+      }
+    ]
+  },
+  "talks": {
+    "kiosk": {
+      "board": "JOURNAUX",
+      "name": "The newspaper seller",
+      "who": "news",
+      "wall": "7c9fd0",
+      "face": {"hair": "e8c55a", "hairStyle": "long", "clothes": "7c3f8c", "scarf": "ffffff"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Buy a newspaper.",
+          "npc": {"fr": "Le journal ! Le journal !", "mood": "busy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour ! Le journal, s'il vous plaît.", "next": "read"},
+            {
+              "fr": "Bonjour ! Le jambon, s'il vous plaît.",
+              "react": {"fr": "Du jambon ? Ici, c'est un kiosque !", "gloss": ["du jambon = ham"], "mood": "confused"},
+              "narr": "Ham? You want the newspaper: le journal."
+            },
+            {
+              "fr": "Le journal !",
+              "react": {"fr": "Bonjour, Madame. Bonjour !", "mood": "cold"},
+              "narr": "Bonjour first, and s'il vous plaît."
+            }
+          ]
+        },
+        "read": {
+          "npc": {"fr": "Voilà ! Oh là là, regardez le titre !", "mood": "scared"},
+          "ask": "auto",
+          "show": "newspaper",
+          "next": "what"
+        },
+        "what": {
+          "npc": {"fr": "On a volé quoi ? Lisez !", "gloss": ["lisez = read"]},
+          "ask": "fact",
+          "fact": {
+            "prompt": "What was stolen?",
+            "options": ["a statue", "a painting", "a bike"],
+            "answer": "a statue",
+            "hint": "On a volé une statue.",
+            "key": "k1",
+            "label": "Quoi :",
+            "card": "note",
+            "note": ["ON A VOLÉ UN RENOIR !", "Une petite statue a disparu", "à Montmartre, hier soir."]
+          },
+          "next": "where"
+        },
+        "where": {
+          "npc": {"fr": "Et où ?"},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where did it happen?",
+            "options": ["in Montmartre", "in Versailles", "at the Louvre"],
+            "answer": "in Montmartre",
+            "hint": "à Montmartre",
+            "key": "k2",
+            "label": "Où :",
+            "card": "note",
+            "note": ["ON A VOLÉ UN RENOIR !", "Une petite statue a disparu", "à Montmartre, hier soir."]
+          },
+          "next": "when"
+        },
+        "when": {
+          "npc": {"fr": "Et quand ?"},
+          "ask": "fact",
+          "fact": {
+            "prompt": "When did it happen?",
+            "options": ["last night", "this morning", "last week"],
+            "answer": "last night",
+            "hint": "hier soir",
+            "key": "k3",
+            "label": "Quand :",
+            "card": "note",
+            "note": ["ON A VOLÉ UN RENOIR !", "Une petite statue a disparu", "à Montmartre, hier soir."]
+          },
+          "next": "go"
+        },
+        "go": {
+          "narr": "Tell her what you will do.",
+          "npc": {"fr": "Pauvre statue !", "gloss": ["pauvre = poor"], "mood": "sad"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais aller à Montmartre !", "next": "bye"},
+            {
+              "fr": "Je vais manger le journal !",
+              "react": {"fr": "Non ! Lisez le journal !", "mood": "confused"},
+              "narr": "Go where it happened."
+            },
+            {
+              "fr": "Je vais aller au lit !",
+              "react": {"fr": "Au lit ? Et la statue ?", "mood": "confused"},
+              "narr": "A case is waiting. Go where it happened."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {"fr": "À vélo, c'est plus vite ! Bonne chance !", "gloss": ["bonne chance = good luck"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "bikes": {
+      "board": "VÉLOS",
+      "name": "The bike man",
+      "who": "bikeman",
+      "wall": "9fd3f2",
+      "face": {"hair": "5b3a1e", "hairStyle": "short", "hat": "helmet", "hatColor": "f08a3c", "clothes": "f08a3c"},
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He is sure that she will crash. Win him over!",
+          "npc": {"fr": "Un vélo ? Vous ? Oh non, non, non !", "en": "A bike? You? Oh no, no, no!", "mood": "scared"},
+          "ask": "duel",
+          "duel": {
+            "title": "Le loueur de vélos",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Un vélo, s'il vous plaît !", "en": "A bike, please!"},
+              {"kind": "insist", "fr": "Je freine très bien !", "en": "I brake very well!"},
+              {"kind": "who", "fr": "Je suis détective. C'est urgent !", "en": "I am a detective. It is urgent!"}
+            ]
+          },
+          "next": "helmet"
+        },
+        "helmet": {
+          "narr": "First things first. What do you put on your head?",
+          "npc": {"fr": "Bon. D'abord, la tête !", "gloss": ["la tête = the head"]},
+          "ask": "give",
+          "items": ["helmet", "santa_hat", "paper_crown"],
+          "answer": "helmet",
+          "wrong": {"fr": "Non ! Sur la tête, un casque !", "gloss": ["la tête = the head"], "mood": "cold"},
+          "next": "rules"
+        },
+        "rules": {
+          "narr": "Is it allowed on a bike? Sort the rules.",
+          "npc": {"fr": "Et les règles ? Oui ou non ?", "mood": "neutral"},
+          "ask": "sort",
+          "sort": {
+            "bins": [{"fr": "oui"}, {"fr": "non"}],
+            "items": [
+              {
+                "name": "la piste",
+                "icon": "bike_lane",
+                "bin": 0,
+                "line": {"fr": "Rouler sur la piste cyclable ?", "gloss": ["rouler = to ride"]}
+              },
+              {
+                "name": "le trottoir",
+                "icon": "pavement",
+                "bin": 1,
+                "line": {"fr": "Rouler sur le trottoir ?", "gloss": ["rouler = to ride"]}
+              },
+              {"name": "le feu rouge", "icon": "red_light", "bin": 0, "line": {"fr": "Freiner au feu rouge ?"}},
+              {"name": "plus vite", "icon": "faster", "bin": 1, "line": {"fr": "Aller plus vite au feu rouge ?"}},
+              {
+                "name": "la sonnette",
+                "icon": "bike_bell",
+                "bin": 0,
+                "line": {"fr": "Sonner pour dire attention ?", "gloss": ["sonner = to ring", "dire = to say"]}
+              }
+            ]
+          },
+          "wrong": {"fr": "Non, non ! Attention !", "mood": "scared"},
+          "next": "turn"
+        },
+        "turn": {
+          "narr": "Show him how you tell others that you will turn.",
+          "npc": {"fr": "Très bien ! Et pour tourner ?", "mood": "smile"},
+          "ask": "build",
+          "build": {
+            "en": "I'm going to turn right.",
+            "tiles": ["Je vais", "tourner", "à droite."],
+            "extra": ["J'ai", "en haut."],
+            "say": "Je vais tourner à droite."
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {
+            "fr": "Parfait ! Et attention aux touristes !",
+            "gloss": ["aux touristes = for the tourists"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    },
+    "guards": {
+      "board": "MUSÉE",
+      "name": "The museum guard",
+      "who": "guard",
+      "wall": "8fbf7a",
+      "face": {
+        "hair": "8a8a8a",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "1d2b53",
+        "clothes": "3b4a7a",
+        "moustache": true
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello and ask about the statue.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour. Où est la statue ?", "next": "shy"},
+            {
+              "fr": "Bonjour. Où est mon vélo ?",
+              "react": {"fr": "Devant vous, Madame.", "mood": "confused"},
+              "narr": "Ask about the statue."
+            },
+            {
+              "fr": "Au revoir. Merci !",
+              "react": {"fr": "Euh… Au revoir ?", "mood": "confused"},
+              "narr": "You have only just come. Ask about the statue."
+            }
+          ],
+          "mood": "shy"
+        },
+        "shy": {
+          "narr": "He looks at his shoes. Ask again.",
+          "npc": {"fr": "La statue ? Euh… Quelle statue ?", "mood": "shy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "On a volé la statue ?", "next": "truth"},
+            {
+              "fr": "On a volé vos chaussures ?",
+              "react": {"fr": "Mes chaussures ? Non, elles sont là.", "gloss": ["mes = my"], "mood": "confused"},
+              "narr": "Ask about the statue again."
+            },
+            {
+              "fr": "Vous aimez la statue ?",
+              "react": {"fr": "Oui, oui, elle est belle…", "gloss": ["belle = beautiful"], "mood": "shy"},
+              "narr": "Ask if someone stole it."
+            }
+          ]
+        },
+        "truth": {
+          "npc": {
+            "fr": "Non… J'ai trouvé la statue… dans le placard.",
+            "gloss": ["le placard = the closet"],
+            "mood": "shy",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where is the statue?",
+            "options": ["in the closet", "in the garden", "in the river"],
+            "answer": "in the closet",
+            "hint": "Dans le placard.",
+            "key": "g1",
+            "label": "La statue :",
+            "card": "hear"
+          },
+          "next": "who"
+        },
+        "who": {
+          "narr": "Ask if he saw somebody.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Vous avez vu quelqu'un hier soir ?", "next": "bye"},
+            {
+              "fr": "Vous avez vu le film hier soir ?",
+              "react": {"fr": "Quel film ? Je travaille, moi !", "mood": "confused"},
+              "narr": "Ask if he saw someone."
+            },
+            {
+              "fr": "Vous avez mangé une crêpe ?",
+              "react": {"fr": "Oui, à la fraise. Pourquoi ?", "mood": "smile"},
+              "narr": "Ask if he saw someone."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Oui ! Un homme avec un chapeau bleu !", "mood": "curious"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "ride": {
+      "kind": "bike",
+      "who": "city",
+      "tip": "Your bike rolls by itself. When something comes up, tap the right button. Listen and look! If you do nothing, the bike stops and waits.",
+      "hint": "",
+      "found": ["vigne", "placard"],
+      "goalIcon": "museum",
+      "left": {"who": "hero", "fr": "À gauche !", "say": "Je vais à gauche !"},
+      "right": {"who": "hero", "fr": "À droite !", "say": "Je vais à droite !"},
+      "bell": {"who": "hero", "fr": "Dring !"},
+      "brake": {"who": "hero", "fr": "Je freine !"},
+      "wrong": {"fr": "Non, pas ça !"},
+      "events": [
+        {
+          "type": "lane",
+          "need": "right",
+          "line": {"fr": "La piste cyclable est à droite !"},
+          "scold": {"fr": "Pas sur la route, Madame !", "gloss": ["la route = the road"]}
+        },
+        {
+          "type": "light",
+          "need": "brake",
+          "line": {"fr": "Attention, le feu est rouge !"},
+          "scold": {"fr": "Stop ! Le feu est rouge !"}
+        },
+        {
+          "type": "people",
+          "need": "bell",
+          "line": {"who": "passer", "fr": "Oh, la belle tour !", "gloss": ["belle = beautiful"]},
+          "scold": {"who": "passer", "fr": "Pardon ? Sonnez, Madame !", "gloss": ["sonnez = ring"]}
+        },
+        {
+          "type": "turn",
+          "need": "right",
+          "line": {"fr": "Tournez à droite, rue Lepic."},
+          "scold": {"fr": "Non, à droite !"},
+          "name": "rue Lepic"
+        },
+        {
+          "type": "sign",
+          "need": "right",
+          "line": {"fr": "Regardez : un petit vélo jaune ! Allez à droite."},
+          "scold": {"fr": "Avec le vélo jaune, vous pouvez aller à droite."}
+        },
+        {
+          "type": "lane",
+          "need": "left",
+          "line": {"fr": "La piste est à gauche maintenant !"},
+          "scold": {"fr": "Pas sur le trottoir, Madame !"}
+        },
+        {
+          "type": "people",
+          "need": "bell",
+          "line": {"who": "passer", "fr": "On prend une photo ? Souriez !", "gloss": ["souriez = smile"]},
+          "scold": {"who": "passer", "fr": "Oh ! Un vélo ! Sonnez !", "gloss": ["sonnez = ring"]},
+          "look": "shopper_f"
+        },
+        {
+          "type": "slow",
+          "need": "brake",
+          "line": {"fr": "Attention, des enfants traversent !", "gloss": ["traversent = are crossing"]},
+          "scold": {"fr": "Freinez pour les enfants !"}
+        },
+        {
+          "type": "turn",
+          "need": "left",
+          "line": {"fr": "Tournez à gauche. Le musée est en haut !"},
+          "scold": {"fr": "Non, à gauche !"},
+          "name": "Musée"
+        }
+      ],
+      "done": {"who": "hero", "fr": "Voilà Montmartre ! Je suis fatiguée.", "gloss": ["fatiguée = tired"]},
+      "doneNarr": "What a hill! But there is the museum."
+    }
+  },
+  "names": {
+    "news": "The newspaper seller",
+    "bikeman": "The bike man",
+    "city": "A voice in the street",
+    "guard": "The museum guard"
+  }
+}

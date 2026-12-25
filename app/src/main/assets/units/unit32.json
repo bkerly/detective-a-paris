@@ -1,0 +1,726 @@
+{
+  "id": "unit32",
+  "number": 32,
+  "title": "The cake of kings",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "MINUIT",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "georges": "tom_high",
+    "noisette": "siwis_high",
+    "martin": "siwis_low",
+    "rong": "tom_high",
+    "baker": "tom_low",
+    "loir": "tom_low",
+    "noir": "tom",
+    "paul": "tom_low",
+    "all": "siwis_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Good wishes",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Bonne année, bonne santé, janvier. Next: the guests arrive."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "At the door",
+      "icon": "happy_new_year",
+      "steps": [{"story": "toDoor"}, {"talk": "georges"}, {"talk": "martin"}, {"talk": "noisette"}],
+      "done": "Joyeux Noël is too late. Bonne année is right!"
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "The cake",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La galette, la fève, la couronne. Next: somebody objects."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "No kings!",
+      "icon": "paper_crown",
+      "steps": [{"story": "toRong"}, {"talk": "rong"}],
+      "done": "Anyone can be king, for one day. Even he agrees."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Under the table",
+      "icon": "under_table",
+      "steps": [{"story": "toTable"}, {"game": "table"}, {"story": "outro"}],
+      "done": "Case four is done. Next: breakfast at the crêperie."
+    }
+  ],
+  "case": [
+    "On 6 January the mice shared a galette des rois. Loir found the charm and was king again until bedtime.",
+    "Then a blank card came from Monsieur Noir. Under the lamp it said: “Petit déjeuner demain ? À la crêperie.”"
+  ],
+  "words": [
+    {"id": "joyeux_noel", "fr": "Joyeux Noël !", "en": "Merry Christmas!", "icon": "merry_xmas", "note": ""},
+    {
+      "id": "bonne_annee",
+      "fr": "Bonne année !",
+      "en": "Happy New Year!",
+      "icon": "happy_new_year",
+      "note": "People say it all through January."
+    },
+    {
+      "id": "bonne_sante",
+      "fr": "Bonne santé !",
+      "en": "Good health!",
+      "icon": "good_health",
+      "note": "It often follows Bonne année."
+    },
+    {
+      "id": "janvier",
+      "fr": "janvier",
+      "en": "January",
+      "icon": "january",
+      "note": "Months have a small letter in French."
+    },
+    {"id": "decembre", "fr": "décembre", "en": "December", "icon": "december", "note": ""},
+    {"id": "jour_an", "fr": "le jour de l'An", "en": "New Year's Day", "icon": "new_year_day", "note": ""},
+    {"id": "a_vous_aussi", "fr": "À vous aussi !", "en": "The same to you!", "icon": "you_too", "note": ""},
+    {
+      "id": "galette",
+      "fr": "la galette des rois",
+      "en": "the cake of kings",
+      "icon": "kings_cake",
+      "note": "A flat, round cake eaten in January."
+    },
+    {"id": "part", "fr": "la part", "en": "the slice", "icon": "slice", "note": ""},
+    {
+      "id": "feve",
+      "fr": "la fève",
+      "en": "the charm in the cake",
+      "icon": "charm",
+      "note": "It means a bean. Long ago it was one!"
+    },
+    {"id": "couronne", "fr": "la couronne", "en": "the crown", "icon": "paper_crown", "note": ""},
+    {"id": "cest_pour_qui", "fr": "C'est pour qui ?", "en": "Who is it for?", "icon": "for_whom", "note": ""},
+    {
+      "id": "jai_trouve",
+      "fr": "J'ai trouvé…",
+      "en": "I found…",
+      "icon": "found_it",
+      "note": "Learn it whole.",
+      "say": "J'ai trouvé"
+    },
+    {"id": "jai_gagne", "fr": "J'ai gagné !", "en": "I won!", "icon": "won", "note": "Learn it whole."}
+  ],
+  "bonus": [
+    {
+      "id": "epiphanie",
+      "fr": "l'Épiphanie",
+      "en": "6 January",
+      "icon": "kings_cake",
+      "note": "The day of the three kings."
+    },
+    {"id": "nappe", "fr": "la nappe", "en": "the tablecloth", "icon": "table", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "galette",
+      "title": "La galette des rois",
+      "text": "The youngest person sits under the table and calls out who gets each slice. Whoever finds la fève wears the paper crown."
+    },
+    {
+      "id": "elysee",
+      "title": "No king for the president",
+      "text": "The French president gets a very big galette each January. It has no charm in it, because France has no king."
+    },
+    {
+      "id": "egalite",
+      "title": "The cake of equality",
+      "text": "During the Revolution some people did not want a cake of kings. They called it la galette de l'égalité, the cake of equality."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "Good wishes",
+        "words": ["joyeux_noel", "bonne_annee", "bonne_sante", "a_vous_aussi"],
+        "bringBack": ["bonne_journee", "merci"],
+        "builds": [
+          {
+            "en": "Happy New Year, and good health!",
+            "tiles": ["Bonne année,", "et bonne santé !"],
+            "extra": ["Joyeux Noël,", "la santé"],
+            "say": "Bonne année, et bonne santé !"
+          }
+        ],
+        "quiz": {
+          "en": "Somebody says “Bonne année !” You say…",
+          "options": ["À vous aussi !", "C'est pour qui ?", "Au voleur !"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "December, January",
+        "words": ["janvier", "decembre", "jour_an"],
+        "tip": "egalite",
+        "bringBack": ["noel", "aujourdhui"],
+        "builds": [
+          {
+            "en": "Christmas is in December.",
+            "tiles": ["Noël", "est en", "décembre."],
+            "extra": ["janvier.", "sont à"],
+            "say": "Noël est en décembre."
+          }
+        ],
+        "quiz": {"en": "Le jour de l'An is…", "options": ["1 January", "25 December", "14 July"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "The cake",
+        "words": ["galette", "part", "feve", "couronne"],
+        "tip": "galette",
+        "bringBack": ["roi", "reine", "sous"],
+        "builds": [
+          {
+            "en": "The charm is in the cake.",
+            "tiles": ["La fève", "est dans", "la galette."],
+            "extra": ["est sous", "la couronne."],
+            "say": "La fève est dans la galette."
+          }
+        ],
+        "quiz": {
+          "en": "Who wears la couronne?",
+          "options": ["whoever finds the charm", "the oldest person", "the baker"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Who is it for?",
+        "words": ["cest_pour_qui", "jai_trouve", "jai_gagne"],
+        "tip": "elysee",
+        "bringBack": ["pour_qui", "jai_perdu"],
+        "builds": [
+          {
+            "en": "It is for the king!",
+            "tiles": ["C'est pour", "le roi !"],
+            "extra": ["C'est sous", "la fève !"],
+            "say": "C'est pour le roi !"
+          },
+          {
+            "en": "I found the charm!",
+            "tiles": ["J'ai trouvé", "la fève !"],
+            "extra": ["J'ai perdu", "la part !"],
+            "say": "J'ai trouvé la fève !"
+          }
+        ],
+        "quiz": {"en": "J'ai trouvé means…", "options": ["I found", "I lost", "I bought"], "answer": 0, "speak": false},
+        "refresh": 3
+      }
+    ]
+  },
+  "scenes": {
+    "hall": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "...TTTTTT...", "............", "............"],
+      "sprites": [
+        {"look": "georges", "x": 2.0, "y": 2.6, "scale": 1.2},
+        {"look": "king", "x": 5.0, "y": 1.5, "scale": 1.2},
+        {"look": "noisette", "x": 7.2, "y": 1.8, "scale": 0.8},
+        {"look": "hero", "x": 9.4, "y": 2.8, "scale": 1.2}
+      ],
+      "icons": [{"name": "kings_cake", "x": 5.4, "y": 2.5, "size": 30}]
+    },
+    "door": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "............", "............", "............"],
+      "sprites": [{"look": "hero", "x": 3.0, "y": 2.8, "scale": 1.2}, {"look": "georges", "x": 7.4, "y": 3.0, "scale": 1.2}],
+      "icons": [{"name": "xmas_star", "x": 5.2, "y": 0.6, "size": 20}]
+    },
+    "under": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "..TTTTTTTT..", "............", "............", "............"],
+      "sprites": [{"look": "hero", "x": 5.4, "y": 3.0, "scale": 1.2}]
+    },
+    "king": {
+      "tileset": "mousehall",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "...TTTTTT...", "............", "............"],
+      "sprites": [
+        {"look": "king", "x": 5.4, "y": 1.6, "scale": 1.4},
+        {"look": "mouse_red", "x": 2.4, "y": 3.8, "scale": 0.8},
+        {"look": "mouse_blue", "x": 3.6, "y": 4.2, "scale": 0.8},
+        {"look": "mouse_green", "x": 7.4, "y": 4.2, "scale": 0.8},
+        {"look": "noisette", "x": 8.6, "y": 3.8, "scale": 0.8}
+      ],
+      "icons": [{"name": "paper_crown", "x": 5.7, "y": 0.9, "size": 20}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "hall",
+        "text": "It is 6 January. The mice have asked everyone to share a cake: a galette des rois. A small charm hides inside it."
+      },
+      {"scene": "icon:happy_new_year", "text": "A new year needs new words. {name} opens her notebook."}
+    ],
+    "toDoor": [
+      {
+        "scene": "door",
+        "text": "{name} stands at the door and greets the guests. It is January now. Which wish is the right one?"
+      }
+    ],
+    "toRong": [
+      {
+        "scene": "people",
+        "people": [
+          {
+            "kind": "mouse",
+            "skin": "7d8598",
+            "glasses": true,
+            "hat": "bonnet",
+            "hatColor": "d9534f",
+            "clothes": "22223b",
+            "scarf": "ffffff"
+          }
+        ],
+        "text": "Suddenly someone bangs on the table. It is Rongespierre, in his red cap.",
+        "line": {"who": "rong", "fr": "Un roi ? Dans un gâteau ? Non, non et non !"}
+      }
+    ],
+    "toTable": [
+      {
+        "scene": "under",
+        "text": "The youngest person sits under the table and says who gets each slice. Noisette is too small to be heard, so {name} crawls under. She sees only shoes and tails!"
+      }
+    ],
+    "outro": [
+      {
+        "scene": "king",
+        "text": "Everyone bites, slowly and with care. Then a shout!",
+        "line": {"who": "loir", "fr": "J'ai trouvé la fève ! J'ai gagné !"}
+      },
+      {
+        "scene": "king",
+        "text": "Loir puts on the paper crown. He is king again, until bedtime. His one order: everyone must have a second slice.",
+        "line": {"who": "all", "fr": "Vive le roi !"}
+      },
+      {
+        "scene": "icon:fir",
+        "text": "The Christmas tree goes to a park. Gardeners will turn it into food for the plants."
+      },
+      {
+        "scene": "icon:lamp_light",
+        "text": "On her table at the Ritz lies a white card with nothing on it. {name} smiles and turns on the lamp."
+      },
+      {
+        "scene": "letter",
+        "text": "Petit déjeuner demain ?\nÀ la crêperie.\nM. Noir",
+        "note": "“Breakfast tomorrow? At the crêperie.”"
+      }
+    ]
+  },
+  "talks": {
+    "georges": {
+      "name": "Georges Raton",
+      "who": "georges",
+      "wall": "5b3a1e",
+      "counter": false,
+      "face": {"kind": "mouse", "skin": "9aa5c0", "hat": "bonnet", "hatColor": "d9534f", "clothes": "3f6db5"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Greet him. Remember, it is January!",
+          "npc": {"fr": "Toc, toc, toc !", "gloss": ["toc = knock"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Georges ! Bonne année !", "next": "same"},
+            {
+              "fr": "Bonjour, Georges ! Joyeux Noël !",
+              "react": {"fr": "Joyeux Noël ? C'est trop tard !", "gloss": ["trop tard = too late"], "mood": "confused"},
+              "narr": "Christmas is over. It is the new year."
+            },
+            {
+              "fr": "Bonne année, Georges !",
+              "react": {"fr": "Bonjour d'abord, Madame !", "mood": "smile"},
+              "narr": "Bonjour first, then the wish."
+            }
+          ]
+        },
+        "same": {"npc": {"fr": "À vous aussi ! Et bonne santé !", "mood": "smile"}, "ask": "auto", "next": "cheese"},
+        "cheese": {
+          "narr": "He holds out a parcel. Thank him.",
+          "npc": {"fr": "Voilà un petit brie. Pour vous !", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Merci ! À vous aussi, bonne santé !", "next": "bye"},
+            {
+              "fr": "Non merci. Au revoir !",
+              "react": {"fr": "Au revoir ? Mais j'ai faim !", "mood": "sad"},
+              "narr": "He has only just come. Wish him good health."
+            },
+            {
+              "fr": "C'est combien ?",
+              "react": {"fr": "Rien ! C'est un cadeau !", "gloss": ["rien = nothing"], "mood": "confused"},
+              "narr": "It is a present. Thank him."
+            }
+          ],
+          "show": "brie"
+        },
+        "bye": {"npc": {"fr": "Où est la galette ? Mmm !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "martin": {
+      "name": "Madame Martin",
+      "who": "martin",
+      "wall": "5b3a1e",
+      "counter": false,
+      "face": {"hair": "b5484d", "hairStyle": "bun", "clothes": "3a9e6a", "stripes": "ffffff"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Wish her a happy new year.",
+          "npc": {"fr": "Bonjour, Madame !", "mood": "smile"},
+          "ask": "build",
+          "build": {
+            "en": "Hello! Happy New Year and good health!",
+            "tiles": ["Bonjour !", "Bonne année", "et bonne santé !"],
+            "extra": ["Joyeux Noël", "Bonne nuit"],
+            "say": "Bonjour ! Bonne année et bonne santé !"
+          },
+          "next": "month"
+        },
+        "month": {
+          "npc": {
+            "fr": "À vous aussi ! Mon anniversaire est en janvier aussi : le douze.",
+            "gloss": ["mon = my"],
+            "mood": "smile",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "When is her birthday?",
+            "options": ["12 January", "2 January", "12 December"],
+            "answer": "12 January",
+            "hint": "Le douze janvier.",
+            "key": "w1",
+            "label": "Mme Martin :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {"fr": "On joue à la pétanque après ?", "gloss": ["on joue = we play"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "noisette": {
+      "name": "Noisette",
+      "who": "noisette",
+      "wall": "5b3a1e",
+      "counter": false,
+      "face": {"kind": "mouse", "skin": "c09468", "hat": "cap", "hatColor": "3a9e6a", "clothes": "d9534f"},
+      "start": "news",
+      "nodes": {
+        "news": {
+          "npc": {
+            "fr": "Madame ! Madame ! Le Père Noël a lu ma lettre !",
+            "gloss": ["a lu = has read"],
+            "mood": "smile",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is her news?",
+            "options": ["Père Noël read her letter", "she lost her letter", "she found the charm"],
+            "answer": "Père Noël read her letter",
+            "hint": "Le Père Noël a lu ma lettre !",
+            "key": "w2",
+            "label": "Noisette :",
+            "card": "hear"
+          },
+          "next": "what"
+        },
+        "what": {
+          "narr": "Ask her about the present.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Tu as le cadeau ?", "next": "yes"},
+            {
+              "fr": "Tu as la galette ?",
+              "react": {"fr": "Non ! Elle est sur la table !", "mood": "confused"},
+              "narr": "Ask about the present."
+            },
+            {
+              "fr": "Tu as le train ?",
+              "react": {"fr": "Un train ? Non, j'ai une couronne… demain !", "mood": "confused"},
+              "narr": "Ask about the present."
+            }
+          ]
+        },
+        "yes": {
+          "npc": {"fr": "Oui ! Dans ma chaussure ! Il est parfait !", "gloss": ["ma chaussure = my shoe"], "mood": "smile"},
+          "ask": "auto",
+          "next": "wish"
+        },
+        "wish": {
+          "narr": "Now give her the right wish.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonne année, Noisette !", "next": "bye"},
+            {
+              "fr": "Bon appétit, Noisette !",
+              "react": {"fr": "Pas encore ! Après !", "gloss": ["pas encore = not yet"], "mood": "smile"},
+              "narr": "Soon! But first: happy new year."
+            },
+            {
+              "fr": "Bonne nuit, Noisette !",
+              "react": {"fr": "La nuit ? Non, je veux la galette !", "gloss": ["je veux = I want"], "mood": "angry"},
+              "narr": "Happy new year: bonne année."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "À vous aussi, Madame !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "rong": {
+      "name": "Rongespierre",
+      "who": "rong",
+      "wall": "5b3a1e",
+      "face": {
+        "kind": "mouse",
+        "skin": "7d8598",
+        "glasses": true,
+        "hat": "bonnet",
+        "hatColor": "d9534f",
+        "clothes": "22223b",
+        "scarf": "ffffff"
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Rongespierre wants no kings, not even in a cake. Win him over!",
+          "npc": {
+            "fr": "Pas de roi ! C'est la galette de l'égalité !",
+            "en": "No king! It is the cake of equality!",
+            "mood": "angry"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Rongespierre",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour ! Bonne année !", "en": "Hello! Happy New Year!"},
+              {"kind": "plead", "fr": "Une petite part, s'il vous plaît ?", "en": "A small slice, please?"},
+              {"kind": "insist", "fr": "C'est pour tout le monde !", "en": "It is for everyone!"},
+              {"kind": "who", "fr": "Je suis une amie des souris !", "en": "I am a friend of the mice!"}
+            ]
+          },
+          "next": "but"
+        },
+        "but": {
+          "narr": "He is listening. What do you tell him?",
+          "npc": {"fr": "Et le roi, alors ?", "gloss": ["alors = then"], "mood": "cold"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Tout le monde peut trouver la fève !", "next": "any"},
+            {
+              "fr": "Le roi mange toute la galette !",
+              "react": {"fr": "Quoi ? À bas le roi !", "gloss": ["à bas = down with"], "mood": "angry"},
+              "narr": "That will not calm him! Everyone has the same chance."
+            },
+            {
+              "fr": "Il n'y a pas de fève !",
+              "react": {"fr": "Pas de fève ? Alors, pourquoi une galette ?", "mood": "confused"},
+              "narr": "There is one. And anyone can find it."
+            }
+          ]
+        },
+        "any": {
+          "narr": "Go on.",
+          "npc": {"fr": "Tout le monde ? Même moi ?", "gloss": ["même moi = even me"], "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Tout le monde peut être roi ou reine !", "next": "day"},
+            {
+              "fr": "Seulement les chats peuvent être rois !",
+              "react": {"fr": "Les chats ?! Au secours !", "gloss": ["au secours = help"], "mood": "scared"},
+              "narr": "Not only cats! Everyone."
+            },
+            {
+              "fr": "Personne ne peut être roi !",
+              "react": {"fr": "Oui ! Mais… et la couronne ?", "mood": "confused"},
+              "narr": "Everyone can. That is the fun of it."
+            }
+          ]
+        },
+        "day": {
+          "narr": "For how long?",
+          "npc": {"fr": "Et… pour combien de jours ?", "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Pour un jour seulement.", "next": "bye"},
+            {
+              "fr": "Pour cent ans !",
+              "react": {"fr": "Cent ans ? La révolution !", "mood": "angry"},
+              "narr": "Much shorter than that!"
+            },
+            {
+              "fr": "Pour deux euros !",
+              "react": {"fr": "On ne paie pas ! C'est l'égalité !", "gloss": ["on ne paie pas = nobody pays"], "mood": "angry"},
+              "narr": "For how long? One day only."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {
+            "fr": "Un jour… Bon. D'accord. Une grande part, s'il vous plaît !",
+            "gloss": ["d'accord = all right"],
+            "mood": "smile"
+          },
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "table": {
+      "kind": "table",
+      "who": "baker",
+      "tip": "You are under the table. You can see only shoes and tails! Look at the feet, read the cards, and say who each slice is for.",
+      "hint": "",
+      "found": ["epiphanie", "nappe"],
+      "wrong": {"fr": "Non ! Regardez les chaussures !"},
+      "guests": [
+        {
+          "name": "M. Noir",
+          "face": {
+            "hair": "22223b",
+            "hairStyle": "short",
+            "hat": "hat",
+            "hatColor": "22223b",
+            "clothes": "22223b",
+            "scarf": "d9534f",
+            "moustache": true
+          },
+          "shoe": "22223b",
+          "leg": "22223b",
+          "text": "des chaussures noires",
+          "say": {"who": "hero", "fr": "C'est pour Monsieur Noir !"}
+        },
+        {
+          "name": "Georges",
+          "face": {"kind": "mouse", "skin": "9aa5c0", "hat": "bonnet", "hatColor": "d9534f", "clothes": "3f6db5"},
+          "shoe": "3f6db5",
+          "leg": "9aa5c0",
+          "text": "une souris, des chaussures bleues",
+          "say": {"who": "hero", "fr": "C'est pour Georges !"}
+        },
+        {
+          "name": "Mme Martin",
+          "face": {"hair": "b5484d", "hairStyle": "bun", "clothes": "3a9e6a", "stripes": "ffffff"},
+          "shoe": "3a9e6a",
+          "leg": "f2c9a0",
+          "text": "des chaussures vertes",
+          "say": {"who": "hero", "fr": "C'est pour Madame Martin !"}
+        },
+        {
+          "name": "Le roi Loir",
+          "face": {"kind": "mouse", "skin": "8a8a8a", "hat": "crown", "clothes": "7c3f8c", "scarf": "f2b233"},
+          "shoe": "f2b233",
+          "leg": "8a8a8a",
+          "text": "une souris, des chaussures jaunes",
+          "say": {"who": "hero", "fr": "C'est pour le roi Loir !"}
+        },
+        {
+          "name": "Paul",
+          "face": {
+            "hair": "8a8a8a",
+            "hairStyle": "short",
+            "hat": "cap",
+            "hatColor": "5b3a1e",
+            "clothes": "6b4a2f",
+            "moustache": true
+          },
+          "shoe": "8a8fa0",
+          "leg": "3b4a7a",
+          "text": "des chaussures grises",
+          "say": {"who": "hero", "fr": "C'est pour Paul !"}
+        },
+        {
+          "name": "Noisette",
+          "face": {"kind": "mouse", "skin": "c09468", "hat": "cap", "hatColor": "3a9e6a", "clothes": "d9534f"},
+          "shoe": "d9534f",
+          "leg": "c09468",
+          "text": "une souris, des chaussures rouges",
+          "say": {"who": "hero", "fr": "C'est pour Noisette !"}
+        },
+        {
+          "name": "Le boulanger",
+          "face": {
+            "hair": "33302e",
+            "hairStyle": "short",
+            "hat": "beret",
+            "hatColor": "ffffff",
+            "clothes": "ffffff",
+            "moustache": true
+          },
+          "shoe": "f4f0e4",
+          "leg": "ffffff",
+          "text": "des chaussures blanches",
+          "say": {"who": "hero", "fr": "C'est pour le boulanger !"}
+        },
+        {
+          "name": "Rongespierre",
+          "face": {
+            "kind": "mouse",
+            "skin": "7d8598",
+            "glasses": true,
+            "hat": "bonnet",
+            "hatColor": "d9534f",
+            "clothes": "22223b",
+            "scarf": "ffffff"
+          },
+          "shoe": "22223b",
+          "leg": "7d8598",
+          "text": "une souris, des bottes noires",
+          "say": {"who": "hero", "fr": "C'est pour Rongespierre !"},
+          "boots": true
+        }
+      ],
+      "rounds": [
+        {"guest": 2, "others": [0, 4], "line": {"fr": "C'est pour qui ?"}},
+        {"guest": 5, "others": [1, 3], "line": {"fr": "Et cette part, c'est pour qui ?", "gloss": ["cette = this"]}},
+        {"guest": 0, "others": [7, 6], "line": {"fr": "C'est pour qui ?"}},
+        {"guest": 1, "feet": true, "line": {"who": "georges", "fr": "Moi ! J'ai des chaussures bleues !"}},
+        {"guest": 7, "others": [0, 1], "line": {"fr": "Et cette part ?", "gloss": ["cette = this"]}},
+        {"guest": 4, "feet": true, "line": {"who": "paul", "fr": "Et moi ? J'ai des chaussures grises."}},
+        {"guest": 6, "others": [4, 2], "line": {"fr": "Une grande part ! C'est pour qui ?"}},
+        {
+          "guest": 3,
+          "feet": true,
+          "line": {
+            "who": "loir",
+            "fr": "La plus grande part ! J'ai des chaussures jaunes !",
+            "gloss": ["la plus grande = the biggest"]
+          }
+        }
+      ],
+      "done": {"fr": "Tout le monde a une part ! Bon appétit !"},
+      "doneNarr": "Somewhere in one of the slices is la fève."
+    }
+  },
+  "names": {
+    "noisette": "Noisette",
+    "martin": "Madame Martin",
+    "rong": "Rongespierre",
+    "baker": "The baker",
+    "loir": "King Loir XVI",
+    "all": "Everyone"
+  }
+}

@@ -1,0 +1,795 @@
+{
+  "id": "unit27",
+  "number": 27,
+  "title": "The man in red",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "FACTEUR",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "officer": "siwis_low",
+    "man1": "tom",
+    "lady": "siwis_low",
+    "boy": "siwis_high",
+    "boss": "tom_low",
+    "helper1": "tom_high",
+    "helper2": "tom",
+    "santa": "tom_low",
+    "noir": "tom"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "A man in red",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La barbe, les bottes, la ceinture. Next: three people saw him."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Three witnesses",
+      "icon": "sketch",
+      "steps": [{"story": "toSketch"}, {"sketch": "witnesses"}],
+      "done": "Green gloves! Next: the big store."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "The big store",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Le rayon, l'escalier roulant, hier. Next: where was everyone?"
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "Where were you?",
+      "icon": "dept_store",
+      "steps": [
+        {"story": "toStore"},
+        {"talk": "boss"},
+        {"talk": "helper1"},
+        {"talk": "helper2"},
+        {"talk": "green"},
+        {"story": "away"}
+      ],
+      "done": "“J'étais à la poste !” And off he goes. Follow him!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Green gloves",
+      "icon": "gloves_green",
+      "steps": [{"game": "store"}, {"story": "outro"}],
+      "done": "He is the real Père Noël. Next: the Christmas market."
+    }
+  ],
+  "case": [
+    "In December half of Paris is a man in red. Only one wears green gloves.",
+    "He is the real Père Noël, and he took nothing. He came to the post office to fetch his letters.",
+    "His sack has a small hole with tooth marks. The thief is small, and rode to the post office inside it.",
+    "Père Noël needs his letters back before Christmas Eve."
+  ],
+  "words": [
+    {"id": "barbe", "fr": "la barbe", "en": "the beard", "icon": "beard", "note": ""},
+    {
+      "id": "hotte",
+      "fr": "la hotte",
+      "en": "the sack on his back",
+      "icon": "sack",
+      "note": "Père Noël carries the presents in it."
+    },
+    {"id": "bottes", "fr": "les bottes", "en": "the boots", "icon": "boots", "note": ""},
+    {"id": "ceinture", "fr": "la ceinture", "en": "the belt", "icon": "belt", "note": ""},
+    {"id": "bonnet", "fr": "le bonnet", "en": "the woolly hat", "icon": "santa_hat", "note": ""},
+    {"id": "gants", "fr": "les gants", "en": "the gloves", "icon": "gloves", "note": ""},
+    {"id": "jai_vu", "fr": "J'ai vu…", "en": "I saw…", "icon": "saw", "note": "Learn it whole.", "say": "J'ai vu"},
+    {
+      "id": "grand_magasin",
+      "fr": "le grand magasin",
+      "en": "the department store",
+      "icon": "dept_store",
+      "note": "A very big shop with many floors."
+    },
+    {"id": "vitrine", "fr": "la vitrine", "en": "the shop window", "icon": "shop_window", "note": ""},
+    {
+      "id": "rayon",
+      "fr": "le rayon des jouets",
+      "en": "the toy department",
+      "icon": "toy_dept",
+      "note": "Un rayon is one part of a big store."
+    },
+    {
+      "id": "esc_roulant",
+      "fr": "l'escalier roulant",
+      "en": "the escalator",
+      "icon": "escalator",
+      "note": "Word for word: the rolling stairs."
+    },
+    {"id": "troisieme", "fr": "le troisième étage", "en": "the third floor", "icon": "floor3", "note": ""},
+    {"id": "hier", "fr": "hier", "en": "yesterday", "icon": "yesterday", "note": ""},
+    {
+      "id": "jetais",
+      "fr": "J'étais à…",
+      "en": "I was at…",
+      "icon": "was_at",
+      "note": "Learn it whole.",
+      "say": "J'étais à"
+    }
+  ],
+  "bonus": [
+    {"id": "lutin", "fr": "le lutin", "en": "the elf", "icon": "halo", "note": "Père Noël's helper."},
+    {"id": "livres_rayon", "fr": "le rayon des livres", "en": "the book department", "icon": "books_dept", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "vitrines",
+      "title": "Christmas windows",
+      "text": "The big Paris stores put moving toys in their windows at Christmas, and crowds come to look. Le Bon Marché made the first one in 1909, about a trip to the North Pole."
+    },
+    {
+      "id": "hotte",
+      "title": "La hotte",
+      "text": "In France Père Noël carries la hotte, a big basket or sack on his back. Farm workers once used one to carry grapes."
+    },
+    {
+      "id": "aides",
+      "title": "Many men in red",
+      "text": "Père Noël cannot be in every shop at once. The other men in red are his helpers."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "What he wears",
+        "words": ["barbe", "hotte", "bottes", "ceinture"],
+        "tip": "hotte",
+        "bringBack": ["il_porte", "il_a", "manteau"],
+        "builds": [
+          {
+            "en": "He has a white beard.",
+            "tiles": ["Il a", "une barbe", "blanche."],
+            "extra": ["rouge.", "une botte"],
+            "say": "Il a une barbe blanche."
+          }
+        ],
+        "quiz": {
+          "en": "What does Père Noël carry on his back?",
+          "options": ["la hotte", "la barbe", "la ceinture"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "I saw him",
+        "words": ["bonnet", "gants", "jai_vu"],
+        "bringBack": ["rouge", "vert", "noir"],
+        "builds": [
+          {
+            "en": "I saw a man in red.",
+            "tiles": ["J'ai vu", "un homme", "en rouge."],
+            "extra": ["J'ai perdu", "en vert."],
+            "say": "J'ai vu un homme en rouge."
+          },
+          {
+            "en": "He is wearing green gloves.",
+            "tiles": ["Il porte", "des gants", "verts."],
+            "extra": ["des bottes", "noirs."],
+            "say": "Il porte des gants verts."
+          }
+        ],
+        "quiz": {"en": "J'ai vu means…", "options": ["I saw", "I was", "I lost"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "The big store",
+        "words": ["grand_magasin", "vitrine", "rayon", "esc_roulant", "troisieme"],
+        "tip": "vitrines",
+        "bringBack": ["etage", "deuxieme", "rdc"],
+        "builds": [
+          {
+            "en": "The toy department is on the third floor.",
+            "tiles": ["Le rayon des jouets", "est au", "troisième étage."],
+            "extra": ["premier étage.", "La vitrine"],
+            "say": "Le rayon des jouets est au troisième étage."
+          }
+        ],
+        "quiz": {
+          "en": "Au troisième étage : how many floors up?",
+          "options": ["three", "two", "one"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Yesterday",
+        "words": ["hier", "jetais"],
+        "tip": "aides",
+        "bringBack": ["ou_est", "aujourdhui", "demain"],
+        "builds": [
+          {
+            "en": "Yesterday I was at the post office.",
+            "tiles": ["Hier,", "j'étais", "à la poste."],
+            "extra": ["Demain,", "j'ai vu"],
+            "say": "Hier, j'étais à la poste."
+          },
+          {"en": "I was here.", "tiles": ["J'étais", "ici."], "extra": ["demain.", "Je vais"], "say": "J'étais ici."}
+        ],
+        "quiz": {
+          "en": "Which day is hier?",
+          "options": ["the day before today", "the day after today", "today"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "street": {
+      "tileset": "snow",
+      "rows": ["WGWWGWWGWWGW", "............", "............", "....L.......", "............", "............"],
+      "sprites": [
+        {"look": "santa_man", "x": 1.6, "y": 2.4, "scale": 1.2, "frame": -1},
+        {"look": "santa_man", "x": 5.6, "y": 1.6, "scale": 1.2},
+        {"look": "santa_man", "x": 9.4, "y": 2.6, "scale": 1.2, "flip": true},
+        {"look": "hero", "x": 4.4, "y": 3.6, "scale": 1.2}
+      ]
+    },
+    "window": {
+      "tileset": "snow",
+      "rows": ["############", "WWWWWWWWWWWW", "............", "............", "...L....L...", "............"],
+      "sprites": [{"look": "hero", "x": 4.0, "y": 2.4, "scale": 1.2}, {"look": "boy", "x": 7.2, "y": 2.4, "scale": 1.2}],
+      "icons": [
+        {"name": "shop_window", "x": 1.0, "y": 0.0, "size": 42},
+        {"name": "shop_window", "x": 5.0, "y": 0.0, "size": 42},
+        {"name": "shop_window", "x": 9.0, "y": 0.0, "size": 42}
+      ]
+    },
+    "store": {
+      "tileset": "jewel",
+      "rows": ["############", "WGWWGWWGWWGW", "............", "............", "............", "............"],
+      "sprites": [
+        {"look": "santa_man", "x": 2.0, "y": 2.4, "scale": 1.2},
+        {"look": "santa_man", "x": 8.6, "y": 2.4, "scale": 1.2},
+        {"look": "manager", "x": 5.6, "y": 2.0, "scale": 1.2},
+        {"look": "hero", "x": 5.6, "y": 3.8, "scale": 1.2}
+      ],
+      "icons": [{"name": "escalator", "x": 9.8, "y": 0.7, "size": 40}]
+    },
+    "top": {
+      "tileset": "jewel",
+      "rows": ["############", "WGWWGWWGWWGW", "............", "............", "............", "............"],
+      "sprites": [{"look": "santa_man", "x": 7.4, "y": 2.6, "scale": 1.4}, {"look": "hero", "x": 3.6, "y": 2.8, "scale": 1.4}],
+      "icons": [{"name": "sack", "x": 9.0, "y": 2.6, "size": 34}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "street",
+        "text": "{name} has a good description of the man at the post office: a red coat, a white beard, black boots, a big sack. Easy!"
+      },
+      {
+        "scene": "street",
+        "text": "But it is December. Half of Paris looks like that.",
+        "line": {"who": "hero", "fr": "Oh là là…"}
+      }
+    ],
+    "toSketch": [
+      {
+        "scene": "window",
+        "text": "In front of the big store people look at the Christmas windows. Three of them were at the post office yesterday. {name} takes out her pencil."
+      }
+    ],
+    "toStore": [
+      {
+        "scene": "store",
+        "text": "Inside, the store is full of men in red. They help Père Noël in December. And the store manager looks as if he has not slept."
+      }
+    ],
+    "away": [
+      {
+        "scene": "store",
+        "text": "He pulls up his sack and walks off, very fast, into the crowd.",
+        "line": {"who": "hero", "fr": "Attendez, Monsieur !"}
+      }
+    ],
+    "outro": [
+      {
+        "scene": "top",
+        "text": "On the top floor he stops and turns round.",
+        "line": {"who": "santa", "fr": "Bonjour, {name}.", "say": "Bonjour."}
+      },
+      {
+        "scene": "people",
+        "people": [
+          {
+            "hair": "ffffff",
+            "hairStyle": "short",
+            "hat": "santa",
+            "hatColor": "d9534f",
+            "clothes": "d9534f",
+            "beard": "ffffff"
+          }
+        ],
+        "text": "She never told him her name! {name} looks at the white beard and the kind eyes. This is no helper. This is the real Père Noël.",
+        "line": {
+          "who": "santa",
+          "fr": "J'étais à la poste pour mes lettres. Mais il manque un sac !",
+          "gloss": ["mes = my", "mais = but"]
+        }
+      },
+      {
+        "scene": "top",
+        "text": "He shows her his sack. There is a small hole in it, with tooth marks. Something small has been riding inside!"
+      },
+      {
+        "scene": "icon:letter",
+        "text": "“Without my letters, I do not know what the children wish for,” he says. “Please find them before Christmas Eve.”",
+        "line": {"who": "hero", "fr": "Je vais trouver les lettres !", "gloss": ["trouver = to find"]}
+      }
+    ]
+  },
+  "sketches": {
+    "witnesses": {
+      "who": "officer",
+      "face": {"hair": "33302e", "hairStyle": "bun", "clothes": "2f548f", "hat": "kepi", "hatColor": "1d2b53"},
+      "board": "LES TÉMOINS",
+      "tip": "Three people saw the man. Listen, then draw what each one says.",
+      "wrong": {"fr": "Non, pas ça !"},
+      "right": {"fr": "Oui ! C'est lui !", "gloss": ["lui = him"]},
+      "people": [
+        {
+          "id": "w1",
+          "title": "The man with a dog",
+          "intro": {"who": "man1", "fr": "J'ai vu un homme en rouge !"},
+          "base": {"hair": "8a8a8a", "hairStyle": "short", "clothes": "c9d2e2", "tall": true},
+          "features": [
+            {
+              "id": "coat",
+              "fr": "Il porte un manteau {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "bleu", "set": {"clothes": "3f6db5"}},
+                {"fr": "rouge", "set": {"clothes": "d9534f"}},
+                {"fr": "vert", "set": {"clothes": "3a9e6a"}}
+              ]
+            },
+            {
+              "id": "beard",
+              "fr": "Il a une barbe {x}.",
+              "answer": "blanche",
+              "options": [
+                {"fr": "noire", "set": {"beard": "22223b"}},
+                {"fr": "blanche", "set": {"beard": "ffffff"}},
+                {"fr": "rousse", "set": {"beard": "b5484d"}}
+              ]
+            },
+            {
+              "id": "hat",
+              "fr": "Il porte un bonnet {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "jaune", "set": {"hat": "santa", "hatColor": "f2b233"}},
+                {"fr": "rouge", "set": {"hat": "santa", "hatColor": "d9534f"}},
+                {"fr": "noir", "set": {"hat": "santa", "hatColor": "22223b"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2",
+          "title": "The lady with a bag",
+          "intro": {"who": "lady", "fr": "J'ai vu un homme en rouge aussi !", "gloss": ["aussi = too"]},
+          "base": {"hair": "8a8a8a", "hairStyle": "short", "clothes": "c9d2e2", "tall": true},
+          "features": [
+            {
+              "id": "coat",
+              "fr": "Il porte un manteau {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "bleu", "set": {"clothes": "3f6db5"}},
+                {"fr": "rouge", "set": {"clothes": "d9534f"}},
+                {"fr": "vert", "set": {"clothes": "3a9e6a"}}
+              ]
+            },
+            {
+              "id": "beard",
+              "fr": "Il a une barbe {x}.",
+              "answer": "blanche",
+              "options": [
+                {"fr": "noire", "set": {"beard": "22223b"}},
+                {"fr": "blanche", "set": {"beard": "ffffff"}},
+                {"fr": "rousse", "set": {"beard": "b5484d"}}
+              ]
+            },
+            {
+              "id": "hat",
+              "fr": "Il porte un bonnet {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "jaune", "set": {"hat": "santa", "hatColor": "f2b233"}},
+                {"fr": "rouge", "set": {"hat": "santa", "hatColor": "d9534f"}},
+                {"fr": "noir", "set": {"hat": "santa", "hatColor": "22223b"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w3",
+          "title": "The boy",
+          "intro": {"who": "boy", "fr": "Il porte des gants verts !"},
+          "base": {"hair": "8a8a8a", "hairStyle": "short", "clothes": "c9d2e2", "tall": true},
+          "features": [
+            {
+              "id": "coat",
+              "fr": "Il porte un manteau {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "bleu", "set": {"clothes": "3f6db5"}},
+                {"fr": "rouge", "set": {"clothes": "d9534f"}},
+                {"fr": "vert", "set": {"clothes": "3a9e6a"}}
+              ]
+            },
+            {
+              "id": "beard",
+              "fr": "Il a une barbe {x}.",
+              "answer": "blanche",
+              "options": [
+                {"fr": "noire", "set": {"beard": "22223b"}},
+                {"fr": "blanche", "set": {"beard": "ffffff"}},
+                {"fr": "rousse", "set": {"beard": "b5484d"}}
+              ]
+            },
+            {
+              "id": "hat",
+              "fr": "Il porte un bonnet {x}.",
+              "answer": "rouge",
+              "options": [
+                {"fr": "jaune", "set": {"hat": "santa", "hatColor": "f2b233"}},
+                {"fr": "rouge", "set": {"hat": "santa", "hatColor": "d9534f"}},
+                {"fr": "noir", "set": {"hat": "santa", "hatColor": "22223b"}}
+              ]
+            },
+            {
+              "id": "gloves",
+              "fr": "Il porte des gants {x} !",
+              "answer": "verts",
+              "options": [
+                {"fr": "blancs", "set": {"gloves": "ffffff"}},
+                {"fr": "verts", "set": {"gloves": "3a9e6a"}},
+                {"fr": "jaunes", "set": {"gloves": "f2b233"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "talks": {
+    "boss": {
+      "board": "GRAND MAGASIN",
+      "name": "The store manager",
+      "who": "boss",
+      "wall": "c9b48e",
+      "face": {"hair": "33302e", "hairStyle": "short", "clothes": "1d2b53", "scarf": "d9534f", "moustache": true},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The store manager has lost a glove, a child and his temper. Win him over!",
+          "npc": {
+            "fr": "Où est mon gant ? Où est le petit garçon ?",
+            "gloss": ["mon gant = my glove", "le petit garçon = the little boy"],
+            "mood": "angry"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le directeur",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "S'il vous plaît, j'ai une question !", "en": "Please, I have a question!"},
+              {"kind": "insist", "fr": "Je cherche un homme en rouge !", "en": "I am looking for a man in red!"},
+              {"kind": "who", "fr": "Je suis détective !", "en": "I am a detective!"}
+            ]
+          },
+          "next": "red"
+        },
+        "red": {
+          "npc": {
+            "fr": "Un homme en rouge ? Il y a dix hommes en rouge ici ! Ce sont des lutins du Père Noël.",
+            "gloss": ["les lutins = the helpers"],
+            "mood": "cold"
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "How many men in red are there?",
+            "options": ["10", "2", "12"],
+            "answer": "10",
+            "hint": "Il y a dix hommes en rouge ici !",
+            "key": "store1",
+            "label": "En rouge :",
+            "card": "hear"
+          },
+          "next": "go"
+        },
+        "go": {
+          "narr": "Ask if you may talk to them.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je peux parler aux lutins ?", "next": "bye"},
+            {
+              "fr": "Je peux manger les lutins ?",
+              "react": {"fr": "Manger ? Oh, mon Dieu !", "mood": "scared"},
+              "narr": "Parler: to talk."
+            },
+            {
+              "fr": "Je peux essayer la robe ?",
+              "react": {"fr": "Quelle robe ?", "mood": "confused"},
+              "narr": "You want to talk to the helpers."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Oui, oui. Mais vite ! C'est Noël !", "mood": "busy"}, "ask": "end"}
+      }
+    },
+    "helper1": {
+      "name": "A man in red",
+      "who": "helper1",
+      "wall": "c9b48e",
+      "counter": false,
+      "face": {
+        "hair": "ffffff",
+        "hairStyle": "short",
+        "hat": "santa",
+        "hatColor": "d9534f",
+        "clothes": "d9534f",
+        "beard": "ffffff",
+        "glasses": true
+      },
+      "start": "ask",
+      "nodes": {
+        "ask": {
+          "narr": "Ask him where he was yesterday.",
+          "npc": {"fr": "Ho, ho, ho !", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour. Où étiez-vous hier ?", "next": "here"},
+            {
+              "fr": "Bonjour. Où êtes-vous demain ?",
+              "react": {
+                "fr": "Demain ? Je ne sais pas encore !",
+                "gloss": ["je ne sais pas encore = I don't know yet"],
+                "mood": "confused"
+              },
+              "narr": "You want to know about yesterday: hier."
+            },
+            {
+              "fr": "Où étiez-vous hier ?",
+              "react": {"fr": "Bonjour d'abord ! Ho, ho !", "mood": "smile"},
+              "narr": "Hello first, even in a hurry."
+            }
+          ]
+        },
+        "here": {
+          "npc": {"fr": "Hier ? J'étais ici, au rayon des jouets.", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where was he yesterday?",
+            "options": ["here, with the toys", "at the post office", "at the Ritz"],
+            "answer": "here, with the toys",
+            "hint": "J'étais ici, au rayon des jouets.",
+            "key": "h1",
+            "label": "Lutin 1 :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Joyeux Noël ! Ho, ho !", "gloss": ["joyeux = merry"], "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "helper2": {
+      "name": "Another man in red",
+      "who": "helper2",
+      "wall": "c9b48e",
+      "counter": false,
+      "face": {
+        "hair": "e9e2cf",
+        "hairStyle": "short",
+        "hat": "santa",
+        "hatColor": "d9534f",
+        "clothes": "d9534f",
+        "beard": "e9e2cf"
+      },
+      "start": "ask",
+      "nodes": {
+        "ask": {
+          "narr": "Ask him, too.",
+          "npc": {"fr": "Bonjour, Madame !", "mood": "smile"},
+          "ask": "build",
+          "build": {
+            "en": "Where were you yesterday?",
+            "tiles": ["Où", "étiez-vous", "hier ?"],
+            "extra": ["Qui", "demain ?"],
+            "say": "Où étiez-vous hier ?"
+          },
+          "next": "here"
+        },
+        "here": {
+          "npc": {"fr": "J'étais ici aussi. Au premier étage, avec les livres.", "gloss": ["aussi = too"], "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where was he?",
+            "options": ["on the first floor, with the books", "on the third floor, with the toys", "in the street"],
+            "answer": "on the first floor, with the books",
+            "hint": "Au premier étage, avec les livres.",
+            "key": "h2",
+            "label": "Lutin 2 :",
+            "card": "hear"
+          },
+          "next": "gloves"
+        },
+        "gloves": {
+          "narr": "Look at his hands. Say what you see.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Vous portez des gants blancs.", "next": "bye"},
+            {
+              "fr": "Vous portez des gants verts.",
+              "react": {"fr": "Verts ? Non. Regardez !", "gloss": ["regardez = look"], "mood": "confused"},
+              "narr": "His gloves are white: blancs."
+            },
+            {
+              "fr": "Vous portez une robe.",
+              "react": {"fr": "Une robe ? C'est un manteau !", "mood": "angry"},
+              "narr": "Look at his hands."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {"fr": "Oui ! Des gants verts ? Demandez là-bas !", "gloss": ["demandez = ask", "là-bas = over there"]},
+          "ask": "end"
+        }
+      }
+    },
+    "green": {
+      "name": "The man with green gloves",
+      "who": "santa",
+      "wall": "c9b48e",
+      "counter": false,
+      "face": {
+        "hair": "ffffff",
+        "hairStyle": "short",
+        "hat": "santa",
+        "hatColor": "d9534f",
+        "clothes": "d9534f",
+        "beard": "ffffff",
+        "gloves": "3a9e6a"
+      },
+      "start": "ask",
+      "nodes": {
+        "ask": {
+          "narr": "Green gloves! Ask him.",
+          "npc": {"fr": "Bonjour, Madame.", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur. Où étiez-vous hier ?", "next": "post"},
+            {
+              "fr": "Bonjour. C'est combien, les gants ?",
+              "react": {"fr": "Ils ne sont pas à vendre !", "gloss": ["à vendre = for sale"], "mood": "smile"},
+              "narr": "Ask where he was yesterday."
+            },
+            {
+              "fr": "Au voleur !",
+              "react": {"fr": "Moi ? Oh non, Madame.", "mood": "sad"},
+              "narr": "You do not know that yet. Ask where he was."
+            }
+          ]
+        },
+        "post": {
+          "npc": {"fr": "Hier ? J'étais à la poste.", "mood": "neutral", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where was he yesterday?",
+            "options": ["at the post office", "here", "at the market"],
+            "answer": "at the post office",
+            "hint": "J'étais à la poste.",
+            "key": "h3",
+            "label": "Gants verts :",
+            "card": "hear"
+          },
+          "next": "why"
+        },
+        "why": {
+          "narr": "Ask him why.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Pourquoi étiez-vous à la poste ?", "next": "bye"},
+            {
+              "fr": "Quand est-ce, Noël ?",
+              "react": {
+                "fr": "Le vingt-cinq décembre ! Tout le monde sait ça !",
+                "gloss": ["sait ça = knows that"],
+                "mood": "smile"
+              },
+              "narr": "Ask why he was there."
+            },
+            {
+              "fr": "Comment allez-vous ?",
+              "react": {"fr": "Bien, merci. Très occupé !", "gloss": ["très occupé = very busy"], "mood": "smile"},
+              "narr": "Ask why he was there."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {"fr": "Pour… Pardon, Madame. Je suis en retard !", "gloss": ["en retard = late"], "mood": "shy"},
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "store": {
+      "kind": "store",
+      "who": "boy",
+      "tip": "Follow the man with green gloves through the store. Tap him in the crowd. Then listen, and tap the floor he went to.",
+      "hint": "",
+      "found": ["lutin", "livres_rayon"],
+      "wrong": {"who": "helper1", "fr": "Ho, ho ! Ce n'est pas moi !", "gloss": ["moi = me"]},
+      "wrongFloor": {"who": "boy", "fr": "Non, pas cet étage !", "gloss": ["cet = this"]},
+      "floors": [
+        {"name": "Rez-de-chaussée", "sub": "", "icon": "shop_window"},
+        {"name": "1er étage : les livres", "sub": "", "icon": "books_dept"},
+        {"name": "2e étage : les vêtements", "sub": "", "icon": "shirt"},
+        {"name": "3e étage : les jouets", "sub": "", "icon": "toy_dept"}
+      ],
+      "rounds": [
+        {
+          "clue": {"who": "hero", "fr": "Où est l'homme aux gants verts ?", "gloss": ["aux = with the"]},
+          "men": [{"gloves": "ffffff"}, {"gloves": "d9534f"}, {"gloves": "3a9e6a", "right": true}, {"gloves": "ffffff"}],
+          "floor": 1,
+          "floorLine": {"who": "boy", "fr": "Il est au premier étage, au rayon des livres !"}
+        },
+        {
+          "clue": {"who": "hero", "fr": "Des gants verts ! Pas une écharpe verte !"},
+          "men": [
+            {"gloves": "ffffff", "scarf": "3a9e6a"},
+            {"gloves": "3f6db5"},
+            {"gloves": "ffffff"},
+            {"gloves": "3a9e6a", "right": true},
+            {"gloves": "f2b233", "scarf": "3a9e6a"}
+          ],
+          "floor": 2,
+          "floorLine": {"who": "lady", "fr": "Il est au deuxième étage. Vite, l'escalier roulant !"}
+        },
+        {
+          "clue": {"who": "hero", "fr": "Des gants verts ! Pas des bottes vertes, pas un bonnet vert !"},
+          "men": [
+            {"gloves": "ffffff", "boots": "27774c"},
+            {"gloves": "3a9e6a", "right": true},
+            {"gloves": "d9534f", "hat": "3a9e6a"},
+            {"gloves": "ffffff", "scarf": "3a9e6a"},
+            {"gloves": "3f6db5", "boots": "27774c", "hat": "3a9e6a"},
+            {"gloves": "ffffff"}
+          ],
+          "floor": 3,
+          "floorLine": {"who": "helper1", "fr": "Il est au troisième étage, avec les jouets !"}
+        }
+      ],
+      "done": {"who": "hero", "fr": "Le voilà ! Attendez, Monsieur !", "gloss": ["le voilà = there he is"]},
+      "doneNarr": "On the top floor, the man with the green gloves stops."
+    }
+  },
+  "names": {
+    "officer": "The officer",
+    "man1": "A man with a dog",
+    "lady": "A lady",
+    "boy": "A boy",
+    "boss": "The store manager",
+    "helper1": "A man in red",
+    "helper2": "Another man in red",
+    "santa": "Père Noël"
+  }
+}

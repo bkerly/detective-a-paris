@@ -63,6 +63,7 @@ A space before `?` `!` `:` `;` is kept from breaking, and `'` is drawn curly.
 | `intro` | Name of the story shown the first time the unit is opened |
 | `code` | The secret code that opens this unit: capital letters only, 4 to 12 of them, no accents, different from every other unit's code |
 | `voices` | Map from a speaker to a voice in `tools/make_audio.R`. `teacher` reads word cards; `hero` reads the player's replies. Every `who` in the unit needs an entry |
+| `names` | Optional. Map from a speaker to the name `tools/make_story.R` prints. The game does not use it |
 | `hero` | Optional colour swaps for the detective's sprite, e.g. `{"h": "f2b233", "w": "3a9e6a"}` for a yellow hat and green scarf |
 | `stages` | The cards on the case file, in order (see below) |
 | `case` | Sentences for the Case tab of the notebook |
@@ -153,7 +154,7 @@ A picture built from tiles, 12 letters wide and 6 rows high:
 | Field | Meaning |
 | --- | --- |
 | `who`, `name` | The speaker (for the voice) and a label |
-| `face` | `hair`, `hairStyle` (`short`, `bun`, `long`, `bald`), `hat` (`cap`, `kepi`, `beret`, `hat`), `hatColor`, `clothes`, `scarf`, `stripes`, `moustache`, `glasses`. Colours are hex. `"kind": "mouse"` draws a mouse instead: `skin` is the fur, and `hat` can also be `crown` or `bonnet` (the red cap of the revolution); `hairStyle: "long"` gives a powdered wig |
+| `face` | `hair`, `hairStyle` (`short`, `bun`, `long`, `bald`), `hat` (`cap`, `kepi`, `beret`, `hat`, `santa`, `helmet`), `hatColor`, `clothes`, `scarf`, `stripes`, `moustache`, `glasses`, `beard` (its colour), `gloves` (their colour; shows two hands). Colours are hex. `"kind": "mouse"` draws a mouse instead: `skin` is the fur, and `hat` can also be `crown` or `bonnet` (the red cap of the revolution); `hairStyle: "long"` gives a powdered wig. `"kind": "cat"` draws a cat; `skin` is the fur |
 | `phone` | `true` for a phone call: a telephone in place of the face, and each line's words show only after two wrong tries (lines on `auto` and `end` nodes show at once) |
 | `board`, `boardStyle` | The sign above the character; `yellow` or dark |
 | `wall`, `sky`, `counter` | Background colour; `true` for a window; `false` for no desk |
@@ -174,7 +175,7 @@ Each node may have `narr` (the storyteller's line), `npc` (a line), `mood`,
 | `route` | picks a route on a map | `route`: `map` (`island`), `routes` (`id`, `pts` as points from 0 to 100), `answer`, `prompt` |
 | `sort` | puts each thing in a group | `sort`: `bins` (two or three, each `{"fr": "gentil"}`), `items` (`name`, `face` or `icon`, `bin` counted from 0, and a `line` the speaker says about it). `wrong`: a line |
 | `order` | puts steps in the order she hears them | `order`: `labels` (e.g. `["D'abord", "Puis", "Après"]`), `items` in the right order (`fr`, `icon`). After two misses the first step goes in by itself |
-| `plan` | taps the room the speaker describes on a plan of a place | `plan`: `rooms` (`id`, `x`, `y`, `w`, `h` from 0 to 100, `label`, `icon`, and `fixed: true` for a room shown from the start), `answer` (a room id), `prompt`, `here` (`[x, y]`, the "Vous êtes ici" dot). Rooms she has marked stay marked for the rest of the conversation |
+| `plan` | taps the room the speaker describes on a plan of a place | `plan`: `rooms` (`id`, `x`, `y`, `w`, `h` from 0 to 100, `label`, `icon`, and `fixed: true` for a room shown from the start), `answer` (a room id), `prompt`, `here` (`[x, y]`, the "Vous êtes ici" dot). `picture` puts an icon under the whole plan, such as `france` or `fir`. `icons: true` shows each room's icon from the start, for a speaker who names a place and does not say where it is. Rooms she has marked stay marked for the rest of the conversation |
 | `duel` | wins the speaker over by saying phrases aloud (a spoken battle; see below) | `duel`, `npc` (the speaker's first, doubtful line), `next` |
 | `auto` | reads, then taps Next | |
 | `end` | nothing; the conversation ends | |
@@ -297,12 +298,30 @@ line; give it its own `who` when someone else says it.
 
 | `kind` | What she does | Fields |
 | --- | --- | --- |
-| `block` | taps streets to fill them with people and signs until a truck that drives round has only the dead end left | `nodes` (name to `[x, y]` on the 400 x 240 screen), `streets` (`id`, `name`, `a`, `b`; straight across or straight down; exactly one with `alley: true`), `groups` (how many streets she can fill), `start` (the truck's first street), `speed`, `marks` (`at`, `icon`, `name`), `chants`, `blocked` and `stuck` (lines). Until she fills a street next to the alley, those streets glow yellow; a barrier closes the alley's far end |
+| `block` | taps streets to fill them with people and signs until a truck that drives round has only the dead end left | `nodes` (name to `[x, y]` on the 400 x 240 screen), `streets` (`id`, `name`, `a`, `b`; straight across or straight down; exactly one with `alley: true`), `groups` (how many streets she can fill), `runner` (a look to draw in place of the truck), `friends` (looks to draw in place of the people with signs), `texts` (`home`, `alley`, `here`, `out`, `far`, `left`: the notes in English, when it is not a truck), `start` (the truck's first street), `speed`, `marks` (`at`, `icon`, `name`), `chants`, `blocked` and `stuck` (lines). Until she fills a street next to the alley, those streets glow yellow; a barrier closes the alley's far end |
 | `boules` | plays pétanque: touch where the ball should stop | `to` (points to win, 3), lines `pointUs`, `pointThem`, `win`, `again` (if the other side wins, the game starts over) |
 | `spy` | drags a telescope over Paris and taps the right vehicle | `targets` (`icon`, `x`, `y` in a 1000 x 340 city, `say`, `right: true` on one, `mice: true` to draw mice beside it), `camX`, `camY` (where the view starts), `done` |
 | `belt` | taps the shelf for each cheese on a belt | `shelves` (`fr`, `say`; give each `"who": "hero"`), `cheeses` (`name`, `icon`, `shelf` counted from 0, `tag` such as `AOP` or `IGP`), `speed`, `wrong`, `done`. The belt speeds up while she is right and slows after a miss; a cheese she misses comes round again |
 | `metro` | taps her card on the gate, picks the platform by its direction sign, counts the stops and taps Descendre at her station, changes lines, goes out | `card` (the icon on the reader), `trips` (`line`, `color`, `ends` (the two end stations, first the one at the start of the list), `stations` (each `{"fr": …}`, in order along the line; the announcer reads them), `from`, `to`), lines `wrongWay`, `early`, `missed`, `change`, `exit`, `done`, and `exitSign`. A wrong platform costs one stop the wrong way and back; a missed station costs one stop back |
 | `dress` | dresses models: each asks for something, and she taps it on the rack | `racks` (`name`, `items`: icons), `models` (`name`, `who`, `face`, `wants`: `item` and `line`, and `thanks`), `wrong`, `done` |
+| `tree` | carries a thing two squares long to a door: hold an arrow to walk, Tourner to turn | `tileset`, `map` (at most 25 by 11), `start` (`[x, y, way]`; 0 up, 1 right, 2 down, 3 left), `goal` (`[x, y]`), `people` (`x`, `y`, `look`, `to`: where they step for "Pardon !"), `signs`, lines `pardon`, `okay`, `noroom`, `done` |
+| `post` | reads an address and picks the street, the number and the floor | `letters`: `to` (lines on the envelope), `street`, `streets` (three), `no`, `nos` (four), `floor` (0 to 4), `read`, `floorLine` (someone tells her the floor), `thanks`, `face`, `stamp` (a colour); `wrong`, `done` |
+| `store` | taps the right man in red in a crowd, then the floor he went to | `floors` (`name`, `icon`, from the ground up), `rounds`: `clue`, `men` (colours `gloves`, `scarf`, `boots`, `hat`; one with `right: true`), `floor`, `floorLine`; `wrong`, `wrongFloor`, `done` |
+| `market` | buys everything on a list without going over a budget | `list` (`id`, `text`), `stalls` (six; `name`, `color`, three `goods`: `id`, `icon`, `price`, `text`, `take`), `budget`, `arms` (3), lines `notList`, `got`, `full`, `poor`, `back`, `done`. The same `id` at two stalls is the same good at two prices |
+| `ice` | follows glowing drops; one step on snow, a slide on ice | `maps`: rows of `#` `X` `k` (stop her), `.` snow, `i` ice, `o` `O` a drop on snow or ice, `c` `b` cat and bird tracks, `S` start, `E` the way out, `Z` `B` wrong ways out. Lines `cat`, `bird`, `onward`, `done` |
+| `roofs` | listens for the louder bell, then taps when the marker is in the green | `hops`: `a`, `b` (icons on the upper and lower roof), `right` (0 or 1), and optionally `line`, a spoken clue; `jump`, `wrong`, `slip`, `done` |
+| `returns` | gives each person the right thing, then counts | `loir` (the face of the one who says sorry), `numbers` (a line for each number), `people`: `name`, `face`, `ask`, `item`, `sorry`, `thanks`, `gifts` (`text`, `icon`); `last` (one more gift at the end), `wrong`, `done` |
+| `table` | sees only shoes and says who is who | `guests` (up to eight: `name`, `face`, `shoe`, `leg`, `boots`, `text`, `say`), `rounds`: `guest`, `line`, and `others` (two more names) or `feet: true` (she taps the feet) |
+| `crepe` | puts on what was ordered, tosses, and slides the pan under | `fillings` (up to six: `icon`, `text`), `orders` (`face`, `line`, `wants`, `thanks`), `tosses`, lines `toss`, `wrong`, `dog`, `done` |
+| `bike` | rides by the rules; the bike stops by itself in front of anything unanswered | `events`: `type` (`lane`, `light`, `sign`, `people`, `turn`, `slow`), `need` (`left`, `right`, `bell`, `brake`), `line`, `scold`, `name` (a street, for a turn), `look`; lines `left`, `right`, `bell`, `brake`, `wrong`, `done`; `goalIcon` |
+| `mirror` | reads backwards writing, puts it in order, wipes it off | `chunks` (capital letters, in the right order), `places` (which mirror each is on), `hintRead`, `hintOrder`, `hintWipe`, lines `look`, `wrong`, `message`, `done`, and `messageNarr` |
+| `canoe` | steers down a river and reads a word at each bend | `length`, `things` (`kind`: `rock` or `ducks`, `y` down the river, `x` from -1 to 1), `words` (`y`, `text`, `side`, `line`, `bridge`), lines `rock`, `ducks`, `done` |
+| `labyrinth` | follows one long path with a finger | `rings`, `walkers` (`look`, `at`, `from`, `to`, as parts of the way from 0 to 1), `finds` (`at`, `icon`, `line`), lines `wait`, `meet`, `done` |
+| `tide` | follows a guide from flag to flag over the sand | `length`, `posts` (`x`, `y`, `line`), `soft` and `pools` (`x`, `y`, `r`), `letters` and `lettersX` (words in the sand), lines `stuck`, `wet`, `done` |
+
+The last fourteen are `PlayGame`s: each tells the scripted check what to do
+next (`advice`) and may offer one mistake to try (`mistake`), so a new game of
+this kind needs no player of its own in `Check`.
 
 ## Rides (`rides`)
 
@@ -392,6 +411,12 @@ jewellery (`ring`, `wristwatch`, `necklace_pearl`, `bracelet`, `earrings`,
 `elegant`, `evening_dress`, `call_taxi`, `classic`, `modern`, `colourful`,
 `black_white`, `full_skirt`, `trouser_suit`, `golden_keys`).
 
+Chapter 4 added (in `Icons4.kt`) about 115 more: the park, letters, Père Noël's
+clothes, the market, spy gear, cakes and roofs, the family, the cake of kings.
+Chapter 5 added (in `Icons5.kt`) about 125: fruit, the newspaper, the bike, a
+palace, `france` and the compass, trains, the sea, letters and the radio, a
+concert.
+
 Names that take a value after a colon:
 
 | Name | Draws |
@@ -413,13 +438,14 @@ Names that take a value after a colon:
 | `bubble:scared` | a speech bubble with a face (`angry`, `scared`, `curious`, `smile`) or a picture (`gift`, `stars`, `oldbook`), for exclamations |
 
 `./gradlew :desktop:sheet` draws every sprite and icon on one picture. New
-icons are added in `Icons3.kt`.
+icons are added in `Icons5.kt`.
 
 ## Tile sets, looks and sprites
 
 `art/tilesets.json` has one entry for each kind of place (`airport`, `hotel`,
 `street`, `shop`, `church`, `museum`, `tower`, `sewer`, `mousehall`,
-`cabaret`, `jewel`, `metro`, `books`, `garden`): the floor tile, the colour behind the map, and for each map
+`cabaret`, `jewel`, `metro`, `books`, `garden`, `park`, `snow`, `palace`,
+`beach`, `station`, `roofs`): the floor tile, the colour behind the map, and for each map
 letter the tile `img`, whether it is `solid` (default true), `under: true` if
 floor should be drawn beneath it, and `shade: true` for a shady floor tile
 (the street's `,`). A new place is a

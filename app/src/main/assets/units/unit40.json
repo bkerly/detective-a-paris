@@ -1,0 +1,885 @@
+{
+  "id": "unit40",
+  "number": 40,
+  "title": "The trap",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "ALPHABET",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "noir": "tom",
+    "paul": "tom_low",
+    "inspector": "tom_low",
+    "martin": "siwis_low",
+    "georges": "tom_high",
+    "fan": "siwis_high",
+    "jo": "tom_high",
+    "manager": "tom_high",
+    "loir": "tom_low",
+    "crowd": "siwis_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "A plan",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Le plan, se cacher, en face de. Next: everyone in place."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Everyone in place",
+      "icon": "plan_paper",
+      "steps": [{"story": "toPlan"}, {"talk": "places"}],
+      "done": "Paul, the inspector, Madame Martin, the mice. All ready!"
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "A concert",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La guitare, le micro, timide. Next: the crowd."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The crowd",
+      "icon": "audience",
+      "steps": [{"story": "toCrowd"}, {"talk": "fan"}],
+      "done": "“J'ai lu un message !” This does not sound like a crime."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "The big net",
+      "icon": "net",
+      "steps": [
+        {"story": "toChase"},
+        {"game": "surround"},
+        {"story": "toNet"},
+        {"walk": "catch"},
+        {"story": "caught"},
+        {"talk": "jo"},
+        {"story": "outro"}
+      ],
+      "done": "Case closed! And the Ritz has a detective of its own."
+    }
+  ],
+  "case": [
+    "The man in the blue hat is Jo Dessin, a street singer. He wanted to give a free concert, and he was too shy to invite anyone.",
+    "The six messages were his invitation.",
+    "The case is closed. The Ritz has made {name} its own detective, room included."
+  ],
+  "words": [
+    {
+      "id": "plan_mot",
+      "fr": "le plan",
+      "en": "the plan",
+      "icon": "plan_paper",
+      "note": "Also a map of a town or a building."
+    },
+    {"id": "se_cacher", "fr": "se cacher", "en": "to hide", "icon": "hide", "note": ""},
+    {"id": "attendre", "fr": "attendre", "en": "to wait for", "icon": "wait_for", "note": "Attendez !: wait!"},
+    {"id": "en_face", "fr": "en face de", "en": "across from, opposite", "icon": "opposite", "note": ""},
+    {"id": "pret_mot", "fr": "prêt / prête", "en": "ready", "icon": "ready_man", "note": "", "say": "prêt, prête"},
+    {
+      "id": "je_vais_tu_vas",
+      "fr": "je vais, tu vas",
+      "en": "I'm going to, you're going to",
+      "icon": "i_will",
+      "note": "Tu is for a friend, a child or a mouse."
+    },
+    {"id": "concert", "fr": "le concert", "en": "the concert", "icon": "concert", "note": ""},
+    {"id": "guitare", "fr": "la guitare", "en": "the guitar", "icon": "guitar", "note": ""},
+    {"id": "micro", "fr": "le micro", "en": "the microphone", "icon": "microphone", "note": ""},
+    {"id": "public", "fr": "le public", "en": "the audience", "icon": "audience", "note": ""},
+    {"id": "timide", "fr": "timide", "en": "shy", "icon": "timid", "note": ""},
+    {"id": "inviter", "fr": "inviter", "en": "to invite", "icon": "invite", "note": ""},
+    {"id": "surprise", "fr": "la surprise", "en": "the surprise", "icon": "surprise", "note": ""},
+    {"id": "il_va_chanter", "fr": "Il va chanter !", "en": "He's going to sing!", "icon": "will_sing", "note": ""}
+  ],
+  "bonus": [
+    {"id": "cravate", "fr": "la cravate", "en": "the tie", "icon": "man", "note": ""},
+    {
+      "id": "detective_hotel",
+      "fr": "la détective de l'hôtel",
+      "en": "the hotel's detective",
+      "icon": "detective_badge",
+      "note": ""
+    }
+  ],
+  "tips": [
+    {
+      "id": "champs40",
+      "title": "The avenue",
+      "text": "The Champs-Élysées runs from the Place de la Concorde up to the Arc de Triomphe. People go there for the big moments: 14 July, the end of the Tour de France, and New Year's Eve."
+    },
+    {
+      "id": "fetemusique",
+      "title": "La Fête de la musique",
+      "text": "Every 21 June people play music in the streets all over France, for free. It began in 1982."
+    },
+    {
+      "id": "tuvous",
+      "title": "Tu or vous?",
+      "text": "Say vous to grown-ups you do not know, and to more than one person. Say tu to friends, family, children and animals."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "The plan",
+        "words": ["plan_mot", "se_cacher", "attendre", "en_face"],
+        "tip": "champs40",
+        "bringBack": ["a_cote", "coin", "filet"],
+        "builds": [
+          {
+            "en": "I'm going to wait across from the café.",
+            "tiles": ["Je vais attendre", "en face", "du café."],
+            "extra": ["à côté", "J'ai mangé"],
+            "say": "Je vais attendre en face du café."
+          }
+        ],
+        "quiz": {
+          "en": "En face de la rue is…",
+          "options": ["on the other side", "on this side", "under the street"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Ready?",
+        "words": ["pret_mot", "je_vais_tu_vas"],
+        "tip": "tuvous",
+        "bringBack": ["on_va", "maintenant"],
+        "builds": [
+          {
+            "en": "You're going to hide, and I'm going to wait.",
+            "tiles": ["Tu vas te cacher", "et je vais attendre."],
+            "extra": ["Tu vas manger", "et je vais dormir."],
+            "say": "Tu vas te cacher et je vais attendre."
+          },
+          {
+            "en": "Are you ready?",
+            "tiles": ["Vous êtes", "prêts ?"],
+            "extra": ["perdus ?", "Il est"],
+            "say": "Vous êtes prêts ?"
+          }
+        ],
+        "quiz": {
+          "en": "You talk to a small mouse. Which one?",
+          "options": ["Tu vas te cacher.", "Vous allez vous cacher."],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Music",
+        "words": ["concert", "guitare", "micro", "public"],
+        "tip": "fetemusique",
+        "bringBack": ["musique", "chanter", "scene"],
+        "builds": [
+          {
+            "en": "The singer needs a microphone.",
+            "tiles": ["Le chanteur", "a besoin", "d'un micro."],
+            "extra": ["d'un vélo.", "a peur"],
+            "say": "Le chanteur a besoin d'un micro."
+          }
+        ],
+        "quiz": {
+          "en": "Le public is…",
+          "options": ["the people who listen", "the person who sings", "the guitar"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Too shy",
+        "words": ["timide", "inviter", "surprise", "il_va_chanter"],
+        "bringBack": ["gene", "chanson", "ce_soir"],
+        "builds": [
+          {
+            "en": "He is too shy to invite people.",
+            "tiles": ["Il est trop timide", "pour inviter", "les gens."],
+            "extra": ["pour manger", "Il est grand"],
+            "say": "Il est trop timide pour inviter les gens."
+          },
+          {
+            "en": "He's going to sing tonight.",
+            "tiles": ["Il va", "chanter", "ce soir."],
+            "extra": ["a", "hier."],
+            "say": "Il va chanter ce soir."
+          }
+        ],
+        "quiz": {
+          "en": "Une personne timide…",
+          "options": ["does not dare to speak", "shouts all day", "is never tired"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "avenue": {
+      "tileset": "street",
+      "rows": ["            ", "t..t..t..t..", "............", "rrrrrrrrrrrr", "rrrrrrrrrrrr", ".t..t..t..t."],
+      "night": true,
+      "sprites": [{"look": "hero", "x": 2.0, "y": 1.7, "scale": 1.2}, {"look": "noir", "x": 3.4, "y": 1.7, "scale": 1.2}],
+      "icons": [{"name": "arc", "x": 9.6, "y": -0.4, "size": 34}, {"name": "stage_sheet", "x": 6.2, "y": 1.6, "size": 56}]
+    },
+    "crowd": {
+      "tileset": "street",
+      "rows": ["            ", "t..t..t..t..", "............", "............", "............", "............"],
+      "night": true,
+      "sprites": [
+        {"look": "fan_f", "x": 1.0, "y": 1.8, "scale": 1.2},
+        {"look": "blue_hat2", "x": 2.6, "y": 2.4, "scale": 1.2},
+        {"look": "tourist", "x": 7.6, "y": 1.8, "scale": 1.2},
+        {"look": "dancer_f", "x": 9.0, "y": 2.6, "scale": 1.2},
+        {"look": "blue_hat3", "x": 10.4, "y": 1.8, "scale": 1.2},
+        {"look": "shopper_f", "x": 6.4, "y": 3.6, "scale": 1.2},
+        {"look": "boy", "x": 8.2, "y": 4.0, "scale": 1.2},
+        {"look": "hero", "x": 4.6, "y": 2.8, "scale": 1.2}
+      ],
+      "icons": [{"name": "arc", "x": 5.0, "y": -0.4, "size": 34}]
+    },
+    "net": {
+      "tileset": "street",
+      "rows": ["            ", "t..t..t..t..", "............", "............", "............", "............"],
+      "night": true,
+      "sprites": [{"look": "blue_hat", "x": 6.4, "y": 2.0, "scale": 1.2}, {"look": "hero", "x": 3.6, "y": 2.4, "scale": 1.2}],
+      "icons": [{"name": "net", "x": 5.7, "y": 1.6, "size": 44}]
+    },
+    "stage": {
+      "tileset": "cabaret",
+      "rows": ["############", "WWWUUUUUUWWW", "...SSSSSS...", "............", "............", "............"],
+      "sprites": [
+        {"look": "jo", "x": 5.4, "y": 1.4, "scale": 1.4},
+        {"look": "noir", "x": 1.2, "y": 3.0, "scale": 1.2, "frame": -1},
+        {"look": "king", "x": 2.6, "y": 3.6, "scale": 1.2, "frame": -1},
+        {"look": "georges", "x": 3.8, "y": 4.2, "scale": 0.9, "frame": -1},
+        {"look": "hero", "x": 5.2, "y": 3.6, "scale": 1.2},
+        {"look": "shopper_f", "x": 6.8, "y": 4.1, "scale": 1.2, "frame": -1},
+        {"look": "chef", "x": 8.0, "y": 3.5, "scale": 1.2, "frame": -1},
+        {"look": "dancer_f", "x": 9.2, "y": 4.1, "scale": 1.2, "frame": -1},
+        {"look": "driver", "x": 10.4, "y": 3.2, "scale": 1.2, "frame": -1}
+      ],
+      "icons": [
+        {"name": "guitar", "x": 6.7, "y": 2.0, "size": 22},
+        {"name": "microphone", "x": 4.9, "y": 2.0, "size": 16},
+        {"name": "song", "x": 2.4, "y": 0.8, "size": 20},
+        {"name": "song", "x": 8.8, "y": 0.8, "size": 20}
+      ]
+    },
+    "lobby": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "sprites": [{"look": "hero", "x": 4.0, "y": 2.8, "scale": 1.2}, {"look": "manager", "x": 7.2, "y": 2.8, "scale": 1.2}],
+      "icons": [{"name": "detective_badge", "x": 5.3, "y": 2.2, "size": 28}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "avenue",
+        "text": "He is here. And this time he will not get away. {name} calls all her friends.",
+        "line": {"who": "hero", "fr": "J'ai besoin de vous !"}
+      },
+      {
+        "scene": "icon:net",
+        "text": "And she calls the fish seller at the market. She needs to borrow the big net once more."
+      }
+    ],
+    "toPlan": [
+      {
+        "scene": "avenue",
+        "text": "Behind a tree Monsieur Noir unrolls a map of the avenue. One by one, her friends come running."
+      }
+    ],
+    "toCrowd": [
+      {
+        "scene": "crowd",
+        "text": "People keep arriving, hundreds of them, all in hats and very good shoes. Why have they come?"
+      }
+    ],
+    "toChase": [
+      {
+        "scene": "avenue",
+        "text": "Then the man in the blue hat looks up and sees her. He runs!",
+        "line": {"who": "hero", "fr": "Arrêtez-vous !", "gloss": ["arrêtez-vous = stop"]}
+      },
+      {
+        "scene": "icon:plan_paper",
+        "text": "Now for the plan. Her friends must close the way, so that he can only run back to the avenue."
+      }
+    ],
+    "toNet": [
+      {
+        "scene": "crowd",
+        "text": "He runs into the crowd. And half the crowd is wearing blue hats! {name} takes the big net. Which one is he? The one in the black coat."
+      }
+    ],
+    "caught": [
+      {
+        "scene": "net",
+        "text": "The big net comes down.",
+        "line": {"who": "jo", "fr": "Aïe ! Pardon ! Pardon !", "gloss": ["aïe = ouch"]}
+      },
+      {
+        "scene": "people",
+        "people": [{"hair": "33302e", "hairStyle": "short", "hat": "none", "hatColor": "3f6db5", "clothes": "22223b"}],
+        "text": "He takes off his hat. He is young, and he is as red as a tomato."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "stage",
+        "text": "The sheet comes off. It is a stage! Jo takes his guitar, shuts his eyes, and sings. By the second song everyone is dancing.",
+        "line": {"who": "crowd", "fr": "Bravo ! Encore ! Encore !", "gloss": ["encore = again"]}
+      },
+      {
+        "scene": "stage",
+        "text": "Paul dances with Madame Martin. The baker dances with the cat. King Loir dances with himself.",
+        "line": {"who": "loir", "fr": "Vive la musique !"}
+      },
+      {
+        "scene": "lobby",
+        "text": "Later that night, the Ritz is full of people who came for the concert. The manager is so happy that he can hardly speak.",
+        "line": {
+          "who": "manager",
+          "fr": "Madame ! Voulez-vous être la détective de l'hôtel ?",
+          "gloss": ["voulez-vous être = would you like to be"]
+        }
+      },
+      {
+        "scene": "icon:detective_badge",
+        "text": "A room, breakfast every day, and all the cases she can solve.",
+        "line": {"who": "hero", "fr": "Oui ! Avec plaisir !", "gloss": ["avec plaisir = with pleasure"]}
+      },
+      {
+        "scene": "paris_night",
+        "text": "Case five is closed. Good night, Paris. Good night, detective.",
+        "line": {"who": "noir", "fr": "Bonne nuit, Madame.", "gloss": ["bonne nuit = good night"]}
+      }
+    ]
+  },
+  "talks": {
+    "places": {
+      "name": "The plan",
+      "who": "noir",
+      "wall": "20274a",
+      "counter": false,
+      "face": {
+        "hair": "22223b",
+        "hairStyle": "short",
+        "hat": "hat",
+        "hatColor": "22223b",
+        "clothes": "22223b",
+        "scarf": "d9534f",
+        "moustache": true
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "narr": "Monsieur Noir holds the map. Begin.",
+          "npc": {"fr": "Tout le monde est là, Madame !", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Voilà le plan. Vous êtes prêts ?", "next": "paul"},
+            {
+              "fr": "Voilà le brie. Vous avez faim ?",
+              "react": {"fr": "Oui ! Mais… après, Madame.", "mood": "smile"},
+              "narr": "First the plan!"
+            },
+            {
+              "fr": "Voilà la pluie. Vous êtes tristes ?",
+              "react": {"fr": "Il ne pleut pas !", "mood": "confused"},
+              "narr": "Show them the plan."
+            }
+          ]
+        },
+        "paul": {
+          "narr": "Each friend says where to wait. Tap the place.",
+          "npc": {
+            "who": "paul",
+            "fr": "Moi, je vais attendre au coin de la rue, avec mon taxi.",
+            "gloss": ["moi = me", "mon = my"]
+          },
+          "ask": "plan",
+          "plan": {
+            "icons": true,
+            "rooms": [
+              {
+                "id": "scene",
+                "x": 33,
+                "y": 40,
+                "w": 34,
+                "h": 24,
+                "label": "???",
+                "icon": "stage_sheet",
+                "fixed": true
+              },
+              {"id": "coin", "x": 3, "y": 8, "w": 26, "h": 24, "label": "au coin", "icon": "taxi", "fixed": false},
+              {"id": "metro", "x": 37, "y": 8, "w": 26, "h": 24, "label": "le métro", "icon": "metro", "fixed": false},
+              {"id": "cafe", "x": 71, "y": 8, "w": 26, "h": 24, "label": "le café", "icon": "cafe", "fixed": false},
+              {"id": "egout", "x": 3, "y": 70, "w": 26, "h": 24, "label": "l'égout", "icon": "sewer", "fixed": false},
+              {
+                "id": "magasin",
+                "x": 71,
+                "y": 70,
+                "w": 26,
+                "h": 24,
+                "label": "le magasin",
+                "icon": "dept_store",
+                "fixed": false
+              }
+            ],
+            "answer": "coin",
+            "prompt": "Tap where this friend will wait."
+          },
+          "tip": "Au coin: at the corner. Look for the taxi.",
+          "next": "insp"
+        },
+        "insp": {
+          "npc": {"who": "inspector", "fr": "Je vais attendre à côté du métro."},
+          "ask": "plan",
+          "plan": {
+            "icons": true,
+            "rooms": [
+              {
+                "id": "scene",
+                "x": 33,
+                "y": 40,
+                "w": 34,
+                "h": 24,
+                "label": "???",
+                "icon": "stage_sheet",
+                "fixed": true
+              },
+              {"id": "coin", "x": 3, "y": 8, "w": 26, "h": 24, "label": "au coin", "icon": "taxi", "fixed": true},
+              {"id": "metro", "x": 37, "y": 8, "w": 26, "h": 24, "label": "le métro", "icon": "metro", "fixed": false},
+              {"id": "cafe", "x": 71, "y": 8, "w": 26, "h": 24, "label": "le café", "icon": "cafe", "fixed": false},
+              {"id": "egout", "x": 3, "y": 70, "w": 26, "h": 24, "label": "l'égout", "icon": "sewer", "fixed": false},
+              {
+                "id": "magasin",
+                "x": 71,
+                "y": 70,
+                "w": 26,
+                "h": 24,
+                "label": "le magasin",
+                "icon": "dept_store",
+                "fixed": false
+              }
+            ],
+            "answer": "metro",
+            "prompt": "Tap where this friend will wait."
+          },
+          "tip": "À côté du métro.",
+          "next": "mart"
+        },
+        "mart": {
+          "npc": {"who": "martin", "fr": "Et moi, devant le café, avec mes amis !", "gloss": ["mes amis = my friends"]},
+          "ask": "plan",
+          "plan": {
+            "icons": true,
+            "rooms": [
+              {
+                "id": "scene",
+                "x": 33,
+                "y": 40,
+                "w": 34,
+                "h": 24,
+                "label": "???",
+                "icon": "stage_sheet",
+                "fixed": true
+              },
+              {"id": "coin", "x": 3, "y": 8, "w": 26, "h": 24, "label": "au coin", "icon": "taxi", "fixed": true},
+              {"id": "metro", "x": 37, "y": 8, "w": 26, "h": 24, "label": "le métro", "icon": "metro", "fixed": true},
+              {"id": "cafe", "x": 71, "y": 8, "w": 26, "h": 24, "label": "le café", "icon": "cafe", "fixed": false},
+              {"id": "egout", "x": 3, "y": 70, "w": 26, "h": 24, "label": "l'égout", "icon": "sewer", "fixed": false},
+              {
+                "id": "magasin",
+                "x": 71,
+                "y": 70,
+                "w": 26,
+                "h": 24,
+                "label": "le magasin",
+                "icon": "dept_store",
+                "fixed": false
+              }
+            ],
+            "answer": "cafe",
+            "prompt": "Tap where this friend will wait."
+          },
+          "tip": "Devant le café.",
+          "next": "mice"
+        },
+        "mice": {
+          "npc": {"who": "georges", "fr": "Les souris vont se cacher dans l'égout !"},
+          "ask": "plan",
+          "plan": {
+            "icons": true,
+            "rooms": [
+              {
+                "id": "scene",
+                "x": 33,
+                "y": 40,
+                "w": 34,
+                "h": 24,
+                "label": "???",
+                "icon": "stage_sheet",
+                "fixed": true
+              },
+              {"id": "coin", "x": 3, "y": 8, "w": 26, "h": 24, "label": "au coin", "icon": "taxi", "fixed": true},
+              {"id": "metro", "x": 37, "y": 8, "w": 26, "h": 24, "label": "le métro", "icon": "metro", "fixed": true},
+              {"id": "cafe", "x": 71, "y": 8, "w": 26, "h": 24, "label": "le café", "icon": "cafe", "fixed": true},
+              {"id": "egout", "x": 3, "y": 70, "w": 26, "h": 24, "label": "l'égout", "icon": "sewer", "fixed": false},
+              {
+                "id": "magasin",
+                "x": 71,
+                "y": 70,
+                "w": 26,
+                "h": 24,
+                "label": "le magasin",
+                "icon": "dept_store",
+                "fixed": false
+              }
+            ],
+            "answer": "egout",
+            "prompt": "Tap where this friend will wait."
+          },
+          "tip": "Dans l'égout: down below.",
+          "next": "you"
+        },
+        "you": {
+          "narr": "And Monsieur Noir? Tell him.",
+          "npc": {"fr": "Et moi, Madame ? Où est-ce que je vais ?", "mood": "curious"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Vous allez surveiller le magasin.", "next": "bye"},
+            {
+              "fr": "Vous allez manger le magasin.",
+              "react": {"fr": "Le magasin ? Tout entier ?", "gloss": ["tout entier = all of it"], "mood": "confused"},
+              "narr": "He should keep watch: surveiller."
+            },
+            {
+              "fr": "Vous allez dormir.",
+              "react": {"fr": "Dormir ? Maintenant ?", "mood": "sad"},
+              "narr": "He should keep watch: surveiller."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Très bien ! Tout le monde est prêt.", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "fan": {
+      "name": "A woman in a pink hat",
+      "who": "fan",
+      "wall": "20274a",
+      "counter": false,
+      "face": {"hair": "33302e", "hairStyle": "long", "hat": "hat", "hatColor": "f59bbb", "clothes": "7c3f8c"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say good evening, and ask why she has come.",
+          "npc": {"fr": "La la la…", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonsoir ! Pourquoi êtes-vous ici ?", "next": "msg"},
+            {
+              "fr": "Bonjour ! Pourquoi êtes-vous ici ?",
+              "react": {"fr": "Bonjour ? Il est vingt heures !", "mood": "smile"},
+              "narr": "It is evening: bonsoir."
+            },
+            {
+              "fr": "Bonsoir ! Vous êtes le voleur ?",
+              "react": {"fr": "Moi ? Non !", "mood": "scared"},
+              "narr": "Ask her why she has come."
+            }
+          ]
+        },
+        "msg": {
+          "npc": {
+            "fr": "J'ai lu un message, dans un livre de la bibliothèque !",
+            "gloss": ["j'ai lu = I read"],
+            "mood": "smile",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Why did she come?",
+            "options": ["she read a message", "she lost her hat", "she lives here"],
+            "answer": "she read a message",
+            "hint": "J'ai lu un message !",
+            "key": "fn1",
+            "label": "Pourquoi :",
+            "card": "hear"
+          },
+          "next": "what"
+        },
+        "what": {
+          "narr": "Ask what is going to happen.",
+          "npc": {
+            "fr": "Et regardez : ils ont tous un message !",
+            "gloss": ["ils ont tous = they all have"],
+            "mood": "smile"
+          },
+          "ask": "choice",
+          "options": [
+            {"fr": "Qu'est-ce qu'il va faire ?", "next": "sur"},
+            {
+              "fr": "Qu'est-ce qu'il a mangé ?",
+              "react": {"fr": "Mangé ? Je ne sais pas !", "gloss": ["je ne sais pas = I don't know"], "mood": "confused"},
+              "narr": "Ask what he is going to do."
+            },
+            {
+              "fr": "Qu'est-ce que c'est, un chapeau ?",
+              "react": {"fr": "Mais… vous avez un chapeau !", "mood": "confused"},
+              "narr": "Ask what he is going to do."
+            }
+          ]
+        },
+        "sur": {
+          "npc": {"fr": "C'est une surprise ! Il y a une guitare et un micro !", "mood": "smile"},
+          "ask": "auto",
+          "next": "crime"
+        },
+        "crime": {
+          "narr": "A guitar and a microphone. Is he a thief?",
+          "npc": {"fr": "Un voleur ? Avec une guitare ?", "mood": "confused"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Ce n'est pas un voleur !", "next": "bye"},
+            {
+              "fr": "C'est un poisson !",
+              "react": {"fr": "Un poisson avec une guitare ?", "mood": "confused"},
+              "narr": "Think: messages, a guitar, a microphone…"
+            },
+            {
+              "fr": "C'est la police !",
+              "react": {"fr": "La police ? Avec un micro ?", "mood": "confused"},
+              "narr": "Think: messages, a guitar, a microphone…"
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Non ! Mais il est très timide. Regardez !", "mood": "curious"}, "ask": "end"}
+      }
+    },
+    "jo": {
+      "name": "Jo Dessin",
+      "who": "jo",
+      "wall": "20274a",
+      "counter": false,
+      "face": {"hair": "33302e", "hairStyle": "short", "hat": "hat", "hatColor": "3f6db5", "clothes": "22223b"},
+      "start": "who",
+      "nodes": {
+        "who": {
+          "narr": "Ask him who he is.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonsoir. Qui êtes-vous ?", "next": "name"},
+            {
+              "fr": "Bonsoir. Où êtes-vous ?",
+              "react": {"fr": "Euh… Dans un filet.", "mood": "shy"},
+              "narr": "He is in your net! Ask who he is."
+            },
+            {
+              "fr": "Bonsoir. Combien êtes-vous ?",
+              "react": {"fr": "Un… seulement un.", "mood": "confused"},
+              "narr": "Ask who he is."
+            }
+          ],
+          "mood": "scared"
+        },
+        "name": {"npc": {"fr": "Je m'appelle Jo Dessin. Je suis chanteur.", "mood": "shy"}, "ask": "auto", "next": "why"},
+        "why": {
+          "npc": {
+            "fr": "Je voulais inviter tout Paris à un concert gratuit. Mais je suis trop timide !",
+            "gloss": ["je voulais = I wanted"],
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What did he want?",
+            "options": ["to invite everyone to a free concert", "to steal the statue", "to buy a hat"],
+            "answer": "to invite everyone to a free concert",
+            "hint": "Inviter tout Paris à un concert gratuit.",
+            "key": "jo1",
+            "label": "Jo voulait :",
+            "card": "hear"
+          },
+          "next": "duel"
+        },
+        "duel": {
+          "narr": "He is too shy to sing. Give him courage!",
+          "npc": {
+            "fr": "Chanter ? Maintenant ? Oh non… J'ai peur !",
+            "en": "Sing? Now? Oh no… I am scared!",
+            "mood": "scared"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Jo Dessin",
+            "moves": [
+              {"kind": "plead", "fr": "Chantez, s'il vous plaît !", "en": "Sing, please!"},
+              {"kind": "insist", "fr": "Le public vous attend !", "en": "The audience is waiting for you!"},
+              {"kind": "who", "fr": "Je suis votre amie, Jo !", "en": "I am your friend, Jo!"}
+            ],
+            "win": {"fr": "Bon… Je vais chanter !", "en": "All right… I'm going to sing!", "mood": "smile"}
+          },
+          "next": "yes"
+        },
+        "yes": {
+          "narr": "Say it to the crowd!",
+          "npc": {"fr": "Oui. Pour vous, Madame.", "mood": "shy"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Il va chanter !", "next": "bye"},
+            {
+              "fr": "Il va dormir !",
+              "react": {"fr": "Dormir ? Non, non !", "mood": "confused"},
+              "narr": "Tell them the good news!"
+            },
+            {
+              "fr": "Il a chanté hier !",
+              "react": {"fr": "Hier ? Non, ce soir !", "mood": "smile"},
+              "narr": "Not yesterday. About to happen: il va…"
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Merci, Madame. Où est ma guitare ?", "gloss": ["ma = my"], "mood": "smile"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "surround": {
+      "kind": "block",
+      "who": "crowd",
+      "tip": "The man in the blue hat runs round and round the block. Tap a yellow street and send your friends there. Then he has only one way to go: back to the avenue.",
+      "hint": "Tap a yellow street. Then wait for the man in the blue hat.",
+      "runner": "blue_hat",
+      "friends": ["driver", "lady", "georges", "police"],
+      "groups": 1,
+      "speed": 40,
+      "start": "bottom",
+      "texts": {
+        "home": "Your friends leave that street.",
+        "alley": "Leave that way open: it goes back to the avenue.",
+        "here": "He is on that street now! Pick another one.",
+        "out": "All your friends are busy. Tap a street to call them back.",
+        "far": "Too far away. Try a yellow street.",
+        "left": "Friends left"
+      },
+      "nodes": {"A": [60, 74], "J": [200, 74], "B": [340, 74], "C": [340, 192], "D": [60, 192], "Z": [200, 140]},
+      "streets": [
+        {"id": "top1", "name": "rue de Berri", "a": "A", "b": "J"},
+        {"id": "top2", "name": "rue de Berri", "a": "J", "b": "B"},
+        {"id": "right", "name": "rue de Ponthieu", "a": "B", "b": "C"},
+        {"id": "bottom", "name": "rue du Colisée", "a": "C", "b": "D"},
+        {"id": "left", "name": "rue La Boétie", "a": "D", "b": "A"},
+        {"id": "alley", "name": "vers l'avenue", "a": "J", "b": "Z", "alley": true}
+      ],
+      "marks": [{"at": [278, 134], "icon": "metro", "name": "Métro"}],
+      "chants": [
+        {"who": "martin", "fr": "On est là !", "gloss": ["on est là = here we are"]},
+        {"who": "paul", "fr": "Par ici, les amis !", "gloss": ["par ici = this way"]}
+      ],
+      "blocked": {"who": "jo", "fr": "Oh non ! Une souris !"},
+      "stuck": {"who": "jo", "fr": "Zut ! Il y a des gens partout !", "gloss": ["partout = everywhere"]},
+      "doneNarr": "He has nowhere to go but back into the crowd."
+    }
+  },
+  "walks": {
+    "catch": {
+      "tileset": "street",
+      "start": [3, 10],
+      "carry": ["net"],
+      "tip": "Many people wear blue hats tonight. Find the one with the black coat, and walk up to him with the net.",
+      "map": [
+        "                                  ",
+        " ################################ ",
+        " GWWGKKWGWWGWWKKGWWGWWGKKWGWWGWWG ",
+        " ................................ ",
+        " .t.....t.....t.....t.....t.....t ",
+        " ................................ ",
+        " ................................ ",
+        " .............AAAA............... ",
+        " ................................ ",
+        " ................................ ",
+        " ................................ ",
+        " .t.....t.....t.....t.....t.....t ",
+        " ................................ ",
+        "                                  "
+      ],
+      "quest": [
+        {
+          "type": "catch",
+          "runner": "jo",
+          "needs": "net",
+          "hint": "Catch the man with the blue hat and the black coat!",
+          "doneNarr": "Got him!"
+        }
+      ],
+      "bump": {"who": "hero", "fr": "Oh, pardon !"},
+      "pardon": {"who": "hero", "fr": "Pardon !"},
+      "npcs": [
+        {
+          "id": "a",
+          "x": 9,
+          "y": 9,
+          "look": "blue_hat2",
+          "line": {"who": "noir", "fr": "Ce n'est pas moi ! J'ai un manteau rouge.", "gloss": ["moi = me"]}
+        },
+        {
+          "id": "b",
+          "x": 20,
+          "y": 10,
+          "look": "blue_hat3",
+          "line": {"who": "paul", "fr": "Moi ? Mon manteau est vert !", "gloss": ["mon = my"]}
+        },
+        {"id": "c", "x": 16, "y": 10, "look": "fan_f", "line": {"who": "fan", "fr": "Il est parti par là !"}},
+        {
+          "id": "d",
+          "x": 30,
+          "y": 12,
+          "look": "boy",
+          "line": {"who": "fan", "fr": "Le chapeau bleu ! Le manteau noir !"}
+        }
+      ],
+      "runners": [
+        {
+          "id": "jo",
+          "look": "blue_hat",
+          "mode": "loop",
+          "speed": 38,
+          "path": [[29, 6], [20, 6], [12, 6], [6, 6], [6, 8], [14, 8], [24, 8], [29, 8], [29, 6]]
+        }
+      ],
+      "movers": [
+        {
+          "look": "blue_hat2",
+          "path": [[5, 5], [13, 5]],
+          "speed": 18,
+          "line": {"who": "noir", "fr": "Pardon, Madame !"}
+        },
+        {"look": "blue_hat3", "path": [[16, 12], [27, 12]], "speed": 18, "line": {"who": "paul", "fr": "Pardon !"}},
+        {"look": "tourist", "path": [[8, 12], [14, 12]], "speed": 16},
+        {"look": "dancer_f", "path": [[20, 9], [25, 9]], "speed": 16}
+      ]
+    }
+  },
+  "names": {
+    "martin": "Madame Martin",
+    "fan": "A woman in a pink hat",
+    "jo": "Jo Dessin",
+    "manager": "The manager of the Ritz",
+    "loir": "King Loir XVI"
+  }
+}

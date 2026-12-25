@@ -1,0 +1,871 @@
+{
+  "id": "unit28",
+  "number": 28,
+  "title": "The Christmas market",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "BARBE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "seller": "siwis_low",
+    "manager": "tom_high",
+    "chestnut": "tom_low",
+    "ginger1": "tom",
+    "ginger2": "siwis_high",
+    "santon": "siwis_low",
+    "lantern": "tom",
+    "noisette": "siwis_high"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "For the tree",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La boule, l'étoile, la guirlande. Next: the first stall."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Dress the tree",
+      "icon": "fir_dressed",
+      "steps": [{"story": "toStall"}, {"talk": "decor"}],
+      "done": "En haut, au milieu, en bas. Next: more things to buy."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "At the market",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La liste, moins cher, la lanterne. Next: prices, and news."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "Prices and news",
+      "icon": "xmas_market",
+      "steps": [{"story": "toHuts"}, {"talk": "chestnut"}, {"talk": "ginger"}, {"talk": "robbed"}],
+      "done": "A lantern and a santon are gone. Four gold papers now!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Six things",
+      "icon": "list",
+      "steps": [{"story": "toShop"}, {"game": "market"}, {"story": "outro"}],
+      "done": "The tree is dressed. Next: a gift for Monsieur Noir."
+    }
+  ],
+  "case": [
+    "At the Christmas market someone took a lantern and a santon, a small painted figure.",
+    "In place of each was a present in a blank gold paper: a ribbon and a coin.",
+    "{name} has four blank gold papers now. What are they for?"
+  ],
+  "words": [
+    {
+      "id": "boule_noel",
+      "fr": "la boule",
+      "en": "the ball for the tree",
+      "icon": "bauble",
+      "note": "The same word as in pétanque!"
+    },
+    {"id": "guirlande", "fr": "la guirlande", "en": "the garland", "icon": "garland", "note": ""},
+    {"id": "etoile", "fr": "l'étoile", "en": "the star", "icon": "xmas_star", "note": ""},
+    {"id": "bougie", "fr": "la bougie", "en": "the candle", "icon": "candle", "note": ""},
+    {"id": "ruban", "fr": "le ruban", "en": "the ribbon", "icon": "ribbon", "note": ""},
+    {"id": "accrocher", "fr": "accrocher", "en": "to hang up", "icon": "hang", "note": ""},
+    {"id": "liste", "fr": "la liste", "en": "the list", "icon": "list", "note": ""},
+    {"id": "moins_cher", "fr": "moins cher", "en": "cheaper", "icon": "cheaper", "note": "Word for word: less dear."},
+    {
+      "id": "je_prends",
+      "fr": "Je prends…",
+      "en": "I'll take…",
+      "icon": "take_it",
+      "note": "Say it in a shop when you have chosen.",
+      "say": "Je prends"
+    },
+    {
+      "id": "jai_achete",
+      "fr": "J'ai acheté…",
+      "en": "I bought…",
+      "icon": "bought",
+      "note": "Learn it whole.",
+      "say": "J'ai acheté"
+    },
+    {
+      "id": "pain_epices",
+      "fr": "le pain d'épices",
+      "en": "gingerbread",
+      "icon": "gingerbread",
+      "note": "Word for word: spice bread."
+    },
+    {"id": "marrons", "fr": "les marrons chauds", "en": "hot chestnuts", "icon": "chestnuts", "note": ""},
+    {
+      "id": "santon",
+      "fr": "le santon",
+      "en": "the small painted figure",
+      "icon": "santon",
+      "note": "From Provence, in the south."
+    },
+    {"id": "lanterne", "fr": "la lanterne", "en": "the lantern", "icon": "lantern", "note": ""},
+    {
+      "id": "on_a_vole",
+      "fr": "On a volé…",
+      "en": "Someone stole…",
+      "icon": "stolen_lantern",
+      "note": "Learn it whole.",
+      "say": "On a volé"
+    }
+  ],
+  "bonus": [
+    {"id": "neige", "fr": "la neige", "en": "the snow", "icon": "snow", "note": ""},
+    {"id": "luge", "fr": "la luge", "en": "the sledge", "icon": "sledge", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "tuileriesnoel",
+      "title": "The market in the park",
+      "text": "There is a real Christmas market in the Tuileries, with wooden huts and a Christmas merry-go-round."
+    },
+    {
+      "id": "strasbourg",
+      "title": "The oldest market",
+      "text": "Strasbourg, in the east, has the oldest Christmas market in France. It began in 1570."
+    },
+    {
+      "id": "santons",
+      "title": "Les santons",
+      "text": "Santons are small painted figures from Provence. They stand in a crib scene at Christmas, often with a whole village around them."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "On the tree",
+        "words": ["boule_noel", "guirlande", "etoile", "bougie", "ruban"],
+        "bringBack": ["sapin", "en_haut", "en_bas"],
+        "builds": [
+          {
+            "en": "The star is at the top.",
+            "tiles": ["L'étoile", "est", "en haut."],
+            "extra": ["en bas.", "Le ruban"],
+            "say": "L'étoile est en haut."
+          }
+        ],
+        "quiz": {"en": "Which one gives light?", "options": ["la bougie", "le ruban", "la boule"], "answer": 0, "speak": true}
+      },
+      {
+        "title": "Hang it up",
+        "words": ["accrocher"],
+        "tip": "tuileriesnoel",
+        "bringBack": ["rouge", "bleu", "jaune"],
+        "builds": [
+          {
+            "en": "I am going to hang up the garland.",
+            "tiles": ["Je vais", "accrocher", "la guirlande."],
+            "extra": ["manger", "la bougie."],
+            "say": "Je vais accrocher la guirlande."
+          },
+          {
+            "en": "Three red balls, please.",
+            "tiles": ["Trois boules rouges,", "s'il vous plaît."],
+            "extra": ["Treize boules rouges,", "merci."],
+            "say": "Trois boules rouges, s'il vous plaît."
+          }
+        ],
+        "quiz": {"en": "Treize boules : how many?", "options": ["13", "3", "30"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Buying",
+        "words": ["liste", "moins_cher", "je_prends", "jai_achete"],
+        "tip": "strasbourg",
+        "bringBack": ["combien", "tres_cher"],
+        "builds": [
+          {
+            "en": "I'll take the ribbon.",
+            "tiles": ["Je prends", "le ruban."],
+            "extra": ["Je perds", "la liste."],
+            "say": "Je prends le ruban."
+          },
+          {
+            "en": "I bought the balls.",
+            "tiles": ["J'ai acheté", "les boules."],
+            "extra": ["J'ai vu", "la bougie."],
+            "say": "J'ai acheté les boules."
+          }
+        ],
+        "quiz": {
+          "en": "One costs 6 euros, the other 10. The first one is…",
+          "options": ["moins cher", "très cher", "trop grand"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "At the stalls",
+        "words": ["pain_epices", "marrons", "santon", "lanterne", "on_a_vole"],
+        "tip": "santons",
+        "bringBack": ["vole", "delicieux"],
+        "builds": [
+          {
+            "en": "Someone stole my lantern!",
+            "tiles": ["On a volé", "ma lanterne !"],
+            "extra": ["J'ai acheté", "mon santon !"],
+            "say": "On a volé ma lanterne !"
+          }
+        ],
+        "quiz": {
+          "en": "On a volé mon santon ! What happened?",
+          "options": ["Someone stole it", "Someone bought it", "It is broken"],
+          "answer": 0,
+          "speak": false
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "market": {
+      "tileset": "snow",
+      "rows": ["XX.XX.XX.XX.", "............", "AA..EE..AA..", "............", "......f.....", "............"],
+      "sprites": [
+        {"look": "hero", "x": 3.0, "y": 3.6, "scale": 1.2},
+        {"look": "shopper_f", "x": 7.6, "y": 3.2, "scale": 1.2},
+        {"look": "boy", "x": 9.6, "y": 3.6, "scale": 1.2}
+      ]
+    },
+    "hut": {
+      "tileset": "snow",
+      "rows": ["X..X..X..X..", "............", "....AEAE....", "............", "............", "............"],
+      "sprites": [
+        {"look": "santon_seller", "x": 5.4, "y": 2.6, "scale": 1.2},
+        {"look": "hero", "x": 3.4, "y": 3.6, "scale": 1.2}
+      ],
+      "icons": [{"name": "fir", "x": 6.8, "y": 1.6, "size": 26}]
+    },
+    "lobby": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "sprites": [
+        {"look": "hero", "x": 3.0, "y": 3.0, "scale": 1.2},
+        {"look": "manager", "x": 8.4, "y": 3.0, "scale": 1.2},
+        {"look": "noisette", "x": 7.6, "y": 3.4, "scale": 0.8}
+      ],
+      "icons": [{"name": "fir_dressed", "x": 5.0, "y": 0.7, "size": 66}]
+    },
+    "papers": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "............", "............"],
+      "sprites": [{"look": "hero", "x": 1.4, "y": 3.0, "scale": 1.2}],
+      "icons": [
+        {"name": "gold_paper", "x": 3.6, "y": 1.6, "size": 34},
+        {"name": "gold_paper", "x": 5.6, "y": 1.9, "size": 34},
+        {"name": "gold_paper", "x": 7.6, "y": 1.6, "size": 34},
+        {"name": "gold_paper", "x": 9.6, "y": 1.9, "size": 34}
+      ]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "lobby",
+        "text": "The tree at the Ritz has no star now, and nothing else on it either.",
+        "line": {"who": "manager", "fr": "Il faut une étoile, des boules, des bougies !"}
+      },
+      {
+        "scene": "icon:list",
+        "text": "The manager gives {name} a list and sends her to the Christmas market. In the night it has snowed."
+      }
+    ],
+    "toStall": [
+      {
+        "scene": "hut",
+        "text": "The park is white. Little wooden huts stand in rows. At the first hut a woman has a tiny tree on her counter."
+      }
+    ],
+    "toHuts": [{"scene": "market", "text": "It smells of hot chestnuts and spices. But some of the sellers look unhappy."}],
+    "toShop": [
+      {
+        "scene": "icon:sledge",
+        "text": "Now the shopping! {name} has the list, 60 euros and two arms. She has left a sledge by the fountain."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "lobby",
+        "text": "Everyone helps. Noisette hangs the last ball.",
+        "line": {
+          "who": "hero",
+          "fr": "J'ai acheté les boules, l'étoile, la guirlande… C'est fini !",
+          "gloss": ["c'est fini = it's done"]
+        }
+      },
+      {
+        "scene": "papers",
+        "text": "In her room {name} lays four small gold papers in a row. From the star, the letters, the lantern and the santon. Nothing on any of them. Or is there?"
+      }
+    ]
+  },
+  "talks": {
+    "decor": {
+      "board": "NOËL",
+      "name": "The decoration seller",
+      "who": "seller",
+      "wall": "8f6230",
+      "face": {"hair": "5b3a1e", "hairStyle": "bun", "clothes": "d9534f", "scarf": "f2b233"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello.",
+          "npc": {"fr": "Entrez, entrez !", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Madame ! Je voudrais des boules.", "next": "many"},
+            {
+              "fr": "Des boules !",
+              "react": {"fr": "On dit bonjour, Madame.", "mood": "cold"},
+              "narr": "Bonjour first."
+            },
+            {
+              "fr": "Bonjour ! Je voudrais des bus.",
+              "react": {"fr": "Des bus ? Au marché ?", "mood": "confused"},
+              "narr": "Boules, with an l!"
+            }
+          ]
+        },
+        "many": {
+          "narr": "The list says: three red ones.",
+          "npc": {
+            "fr": "Bonjour ! Combien ? De quelle couleur ?",
+            "gloss": ["de quelle couleur = what colour"],
+            "mood": "smile"
+          },
+          "ask": "choice",
+          "options": [
+            {"fr": "Trois boules rouges.", "next": "star"},
+            {
+              "fr": "Treize boules rouges.",
+              "react": {"fr": "Treize ? Oh là là ! Pour un petit sapin ?", "mood": "confused"},
+              "narr": "Three: trois."
+            },
+            {
+              "fr": "Trois boules bleues.",
+              "react": {"fr": "Les bleues ? Et la liste ?", "mood": "confused"},
+              "narr": "The list says red."
+            }
+          ]
+        },
+        "star": {
+          "narr": "Show her where it goes on the tiny tree.",
+          "npc": {"fr": "Et maintenant, le petit sapin ! L'étoile ? En haut !", "mood": "smile"},
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "h", "x": 36, "y": 4, "w": 28, "h": 26, "label": "étoile", "icon": "xmas_star", "fixed": false},
+              {"id": "m", "x": 24, "y": 36, "w": 52, "h": 26, "label": "guirlande", "icon": "garland", "fixed": false},
+              {"id": "b", "x": 12, "y": 68, "w": 76, "h": 26, "label": "boules", "icon": "bauble", "fixed": false}
+            ],
+            "answer": "h",
+            "prompt": "Tap the place on the tree.",
+            "picture": "fir"
+          },
+          "tip": "En haut: at the top.",
+          "next": "garland"
+        },
+        "garland": {
+          "npc": {"fr": "La guirlande ? Au milieu !", "gloss": ["au milieu = in the middle"]},
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "h", "x": 36, "y": 4, "w": 28, "h": 26, "label": "étoile", "icon": "xmas_star", "fixed": true},
+              {"id": "m", "x": 24, "y": 36, "w": 52, "h": 26, "label": "guirlande", "icon": "garland", "fixed": false},
+              {"id": "b", "x": 12, "y": 68, "w": 76, "h": 26, "label": "boules", "icon": "bauble", "fixed": false}
+            ],
+            "answer": "m",
+            "prompt": "Tap the place on the tree.",
+            "picture": "fir"
+          },
+          "next": "balls"
+        },
+        "balls": {
+          "npc": {"fr": "Et les boules ? En bas !"},
+          "ask": "plan",
+          "plan": {
+            "rooms": [
+              {"id": "h", "x": 36, "y": 4, "w": 28, "h": 26, "label": "étoile", "icon": "xmas_star", "fixed": true},
+              {"id": "m", "x": 24, "y": 36, "w": 52, "h": 26, "label": "guirlande", "icon": "garland", "fixed": true},
+              {"id": "b", "x": 12, "y": 68, "w": 76, "h": 26, "label": "boules", "icon": "bauble", "fixed": false}
+            ],
+            "answer": "b",
+            "prompt": "Tap the place on the tree.",
+            "picture": "fir"
+          },
+          "next": "candle"
+        },
+        "candle": {
+          "narr": "She holds out a candle.",
+          "npc": {"fr": "Et ça ? C'est un cadeau.", "gloss": ["ça = this"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Une bougie ? Oui, merci !", "next": "bye"},
+            {
+              "fr": "Un ruban ? Oui, merci !",
+              "react": {"fr": "Non, ce n'est pas un ruban !", "mood": "confused"},
+              "narr": "What is she holding?"
+            },
+            {
+              "fr": "Un poisson ? Non, merci !",
+              "react": {"fr": "Un poisson ? Ha, ha !", "mood": "smile"},
+              "narr": "What is she holding?"
+            }
+          ],
+          "show": "candle"
+        },
+        "bye": {
+          "npc": {"fr": "Revenez avec la liste ! Bonne journée !", "gloss": ["revenez = come back"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "chestnut": {
+      "board": "MARRONS",
+      "name": "The chestnut seller",
+      "who": "chestnut",
+      "wall": "6b4a2f",
+      "face": {
+        "hair": "8a8a8a",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "6b4a2f",
+        "clothes": "a9854e",
+        "moustache": true,
+        "scarf": "d9534f"
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He talks only to people who buy. Win him over!",
+          "npc": {
+            "fr": "Marrons chauds ! Pas de questions ! Marrons chauds !",
+            "en": "Hot chestnuts! No questions! Hot chestnuts!",
+            "mood": "busy"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le marchand de marrons",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {"kind": "plead", "fr": "Des marrons, s'il vous plaît !", "en": "Some chestnuts, please!"},
+              {"kind": "insist", "fr": "Je prends les marrons !", "en": "I'll take the chestnuts!"},
+              {"kind": "who", "fr": "Je cherche un voleur !", "en": "I am looking for a thief!"}
+            ]
+          },
+          "next": "pay"
+        },
+        "pay": {
+          "npc": {"fr": "Ah, une cliente ! Quatre euros.", "gloss": ["une cliente = a customer"], "mood": "smile"},
+          "ask": "pay",
+          "pay": {"amount": 4, "coins": [2, 2, 1, 5]},
+          "wrong": {"fr": "Non, quatre euros !"},
+          "next": "tell"
+        },
+        "tell": {
+          "npc": {
+            "fr": "Un voleur ? Oui, oui. Parlez à la dame des santons. On a volé un santon !",
+            "gloss": ["parlez à = talk to"],
+            "mood": "curious",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What did someone steal from her?",
+            "options": ["a santon", "a chestnut", "a tree"],
+            "answer": "a santon",
+            "hint": "On a volé un santon !",
+            "key": "m1",
+            "label": "Volé :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Attention, les marrons sont chauds !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "ginger": {
+      "board": "PAIN D'ÉPICES",
+      "name": "The first gingerbread stall",
+      "who": "ginger1",
+      "wall": "8f6230",
+      "face": {"hair": "5b3a1e", "hairStyle": "short", "clothes": "b5733a", "hat": "beret", "hatColor": "d9534f"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Ask the price of the gingerbread.",
+          "npc": {"fr": "Goûtez ! Goûtez !", "gloss": ["goûtez = taste"], "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour ! C'est combien, le pain d'épices ?", "next": "ten"},
+            {
+              "fr": "Bonjour ! C'est où, le pain ?",
+              "react": {"fr": "Ici ! Devant vous !", "mood": "smile"},
+              "narr": "Ask how much it is."
+            },
+            {
+              "fr": "Bonjour ! J'ai acheté le pain d'épices.",
+              "react": {"fr": "Ah non, pas encore !", "gloss": ["pas encore = not yet"], "mood": "confused"},
+              "narr": "Not yet! Ask how much it is."
+            }
+          ]
+        },
+        "ten": {
+          "npc": {"fr": "Dix euros, Madame !", "test": true},
+          "ask": "fact",
+          "fact": {
+            "prompt": "How much is it here?",
+            "options": ["10 €", "6 €", "12 €"],
+            "answer": "10 €",
+            "hint": "Dix euros.",
+            "key": "g1",
+            "label": "Stand rouge :",
+            "card": "hear"
+          },
+          "next": "other"
+        },
+        "other": {
+          "narr": "A girl calls from the next hut.",
+          "npc": {"who": "ginger2", "fr": "Ici, c'est six euros !"},
+          "ask": "auto",
+          "next": "say"
+        },
+        "say": {
+          "narr": "Which one do you take?",
+          "npc": {"who": "ginger2", "fr": "Le petit pain d'épices, six euros."},
+          "ask": "choice",
+          "options": [
+            {"fr": "Six euros ? C'est moins cher ! Je prends ça.", "next": "bye"},
+            {
+              "fr": "Dix euros ? C'est moins cher ! Je prends ça.",
+              "react": {"fr": "Euh… Dix, c'est plus que six.", "gloss": ["plus que = more than"], "mood": "confused"},
+              "narr": "Six is less than ten."
+            },
+            {
+              "fr": "C'est très cher. Je pars.",
+              "react": {"fr": "Oh… Et mon pain d'épices ?", "mood": "sad"},
+              "narr": "One of them is cheap. Take it."
+            }
+          ]
+        },
+        "bye": {"npc": {"who": "ginger2", "fr": "Merci, Madame ! Il est délicieux !"}, "ask": "end"}
+      }
+    },
+    "robbed": {
+      "board": "LANTERNES",
+      "name": "The lantern seller",
+      "who": "lantern",
+      "wall": "8f6230",
+      "face": {"hair": "33302e", "hairStyle": "short", "clothes": "7c3f8c", "beard": "5b3a1e"},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "He looks sad. Ask him why.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour. Pourquoi êtes-vous triste ?", "next": "stole"},
+            {
+              "fr": "Bonjour. Pourquoi êtes-vous petit ?",
+              "react": {"fr": "Je ne suis pas petit !", "mood": "angry"},
+              "narr": "Triste: sad."
+            },
+            {
+              "fr": "Bonjour. Je prends la lanterne !",
+              "react": {"fr": "Quelle lanterne ? Il n'y a plus de lanterne !", "mood": "sad"},
+              "narr": "Ask him why he is sad."
+            }
+          ],
+          "mood": "sad"
+        },
+        "stole": {
+          "npc": {
+            "fr": "On a volé ma lanterne ! Ma belle lanterne rouge !",
+            "gloss": ["belle = beautiful"],
+            "mood": "sad",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What was stolen?",
+            "options": ["his lantern", "his hat", "his dog"],
+            "answer": "his lantern",
+            "hint": "On a volé ma lanterne !",
+            "key": "m2",
+            "label": "Volé :",
+            "card": "hear"
+          },
+          "next": "left"
+        },
+        "left": {
+          "narr": "Ask if the thief left something.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Il y a un petit cadeau ?", "next": "ribbon"},
+            {
+              "fr": "Il y a un petit gâteau ?",
+              "react": {"fr": "Un gâteau ? Non !", "mood": "confused"},
+              "narr": "A present: un cadeau."
+            },
+            {
+              "fr": "Il y a un grand sapin ?",
+              "react": {"fr": "Oui, là-bas. Pourquoi ?", "gloss": ["là-bas = over there"], "mood": "confused"},
+              "narr": "This thief always leaves a small present."
+            }
+          ]
+        },
+        "ribbon": {
+          "npc": {
+            "fr": "Oui ! Un ruban, dans un papier en or. C'est bizarre !",
+            "gloss": ["bizarre = strange"],
+            "mood": "curious"
+          },
+          "ask": "auto",
+          "show": "ribbon",
+          "next": "both"
+        },
+        "both": {
+          "narr": "The santon seller leans out of the next hut.",
+          "npc": {
+            "who": "santon",
+            "fr": "Moi aussi ! On a volé mon santon ! Et voilà : une pièce.",
+            "gloss": ["moi aussi = me too"]
+          },
+          "ask": "auto",
+          "show": "coin:1",
+          "next": "paper"
+        },
+        "paper": {
+          "narr": "Ask for the gold papers.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je peux avoir les papiers, s'il vous plaît ?", "next": "bye"},
+            {
+              "fr": "Je peux avoir la barbe, s'il vous plaît ?",
+              "react": {"fr": "Ma barbe ? Non !", "mood": "scared"},
+              "narr": "You want the papers."
+            },
+            {
+              "fr": "Je peux avoir froid ?",
+              "react": {"fr": "Euh… Il fait froid, oui.", "gloss": ["il fait froid = it's cold"], "mood": "confused"},
+              "narr": "Ask for the papers."
+            }
+          ]
+        },
+        "bye": {
+          "npc": {"fr": "Les papiers ? Oui, voilà. Trouvez ma lanterne !", "gloss": ["trouvez = find"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    }
+  },
+  "games": {
+    "market": {
+      "kind": "market",
+      "who": "chestnut",
+      "tip": "Buy the six things on the list. You have 60 euros. Carry three things at a time to the sledge. The same thing can cost less at another stall!",
+      "hint": "",
+      "found": ["neige", "luge"],
+      "budget": 60,
+      "arms": 3,
+      "notList": {"who": "hero", "fr": "Ce n'est pas sur la liste !"},
+      "got": {"who": "hero", "fr": "Non, je l'ai déjà !", "gloss": ["je l'ai déjà = I already have it"]},
+      "full": {"who": "hero", "fr": "J'ai les bras pleins !", "gloss": ["les bras = the arms", "pleins = full"]},
+      "poor": {"who": "hero", "fr": "Je n'ai pas assez d'argent !"},
+      "back": {"who": "hero", "fr": "Je rends ça. Pardon !", "gloss": ["je rends = I am giving back"]},
+      "done": {"fr": "La liste est finie ! Bravo, Madame !", "gloss": ["finie = done"], "mood": "smile"},
+      "doneNarr": "Six things, one sledge, and money left over.",
+      "list": [
+        {"id": "boules", "text": "trois boules rouges"},
+        {"id": "guirlande", "text": "une guirlande"},
+        {"id": "etoile", "text": "une étoile"},
+        {"id": "bougies", "text": "des bougies"},
+        {"id": "ruban", "text": "un ruban bleu"},
+        {"id": "pain", "text": "un pain d'épices"}
+      ],
+      "stalls": [
+        {
+          "name": "Tout pour Noël",
+          "color": "d9534f",
+          "goods": [
+            {
+              "id": "boules",
+              "icon": "bauble",
+              "price": 12,
+              "text": "trois boules rouges",
+              "take": {"who": "hero", "fr": "Je prends les boules rouges."}
+            },
+            {
+              "id": "boulesb",
+              "icon": "bauble_blue",
+              "price": 8,
+              "text": "trois boules bleues",
+              "take": {"who": "hero", "fr": "Je prends les boules bleues."}
+            },
+            {
+              "id": "etoile",
+              "icon": "xmas_star",
+              "price": 16,
+              "text": "une étoile",
+              "take": {"who": "hero", "fr": "Je prends l'étoile."}
+            }
+          ]
+        },
+        {
+          "name": "Chez Lulu",
+          "color": "3a9e6a",
+          "goods": [
+            {
+              "id": "guirlande",
+              "icon": "garland",
+              "price": 11,
+              "text": "une guirlande",
+              "take": {"who": "hero", "fr": "Je prends la guirlande."}
+            },
+            {
+              "id": "boules",
+              "icon": "bauble",
+              "price": 9,
+              "text": "trois boules rouges",
+              "take": {"who": "hero", "fr": "Je prends les boules rouges."}
+            },
+            {
+              "id": "santa",
+              "icon": "santa_hat",
+              "price": 7,
+              "text": "un bonnet",
+              "take": {"who": "hero", "fr": "Je prends le bonnet."}
+            }
+          ]
+        },
+        {
+          "name": "Les bougies",
+          "color": "f2b233",
+          "goods": [
+            {
+              "id": "bougies",
+              "icon": "candle",
+              "price": 8,
+              "text": "des bougies",
+              "take": {"who": "hero", "fr": "Je prends les bougies."}
+            },
+            {
+              "id": "lampe",
+              "icon": "torch",
+              "price": 15,
+              "text": "une lampe",
+              "take": {"who": "hero", "fr": "Je prends la lampe."}
+            },
+            {
+              "id": "etoile",
+              "icon": "xmas_star",
+              "price": 12,
+              "text": "une étoile",
+              "take": {"who": "hero", "fr": "Je prends l'étoile."}
+            }
+          ]
+        },
+        {
+          "name": "Les rubans",
+          "color": "3f6db5",
+          "goods": [
+            {
+              "id": "rubanr",
+              "icon": "ribbon",
+              "price": 4,
+              "text": "un ruban rouge",
+              "take": {"who": "hero", "fr": "Je prends le ruban rouge."}
+            },
+            {
+              "id": "ruban",
+              "icon": "ribbon_blue",
+              "price": 5,
+              "text": "un ruban bleu",
+              "take": {"who": "hero", "fr": "Je prends le ruban bleu."}
+            },
+            {
+              "id": "guirlande",
+              "icon": "garland",
+              "price": 18,
+              "text": "une guirlande",
+              "take": {"who": "hero", "fr": "Je prends la guirlande."}
+            }
+          ]
+        },
+        {
+          "name": "Pain d'épices",
+          "color": "b5733a",
+          "goods": [
+            {
+              "id": "pain",
+              "icon": "gingerbread",
+              "price": 10,
+              "text": "un pain d'épices",
+              "take": {"who": "hero", "fr": "Je prends le pain d'épices."}
+            },
+            {
+              "id": "marrons",
+              "icon": "chestnuts",
+              "price": 4,
+              "text": "des marrons chauds",
+              "take": {"who": "hero", "fr": "Je prends les marrons."}
+            },
+            {
+              "id": "choc",
+              "icon": "hotchoc",
+              "price": 5,
+              "text": "un chocolat chaud",
+              "take": {"who": "hero", "fr": "Je prends un chocolat chaud."}
+            }
+          ]
+        },
+        {
+          "name": "Miel et épices",
+          "color": "c98a14",
+          "goods": [
+            {
+              "id": "pain",
+              "icon": "gingerbread",
+              "price": 6,
+              "text": "un pain d'épices",
+              "take": {"who": "hero", "fr": "Je prends le pain d'épices."}
+            },
+            {
+              "id": "orange",
+              "icon": "orange",
+              "price": 3,
+              "text": "une orange",
+              "take": {"who": "hero", "fr": "Je prends l'orange."}
+            },
+            {
+              "id": "bougies",
+              "icon": "candle",
+              "price": 14,
+              "text": "des bougies",
+              "take": {"who": "hero", "fr": "Je prends les bougies."}
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "names": {
+    "seller": "The decoration seller",
+    "manager": "The manager of the Ritz",
+    "chestnut": "The chestnut seller",
+    "ginger1": "The first gingerbread seller",
+    "ginger2": "The second gingerbread seller",
+    "santon": "The santon seller",
+    "lantern": "The lantern seller",
+    "noisette": "Noisette"
+  }
+}

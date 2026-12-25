@@ -1,0 +1,562 @@
+{
+  "id": "unit38",
+  "number": 38,
+  "title": "Mont-Saint-Michel",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "LABYRINTHE",
+  "voices": {"teacher": "siwis", "hero": "siwis", "noir": "tom", "guide": "tom_low"},
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "The seaside",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La plage, le sable, la marée. Next: which sea?"
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Which sea?",
+      "icon": "phone",
+      "steps": [{"story": "toPhone"}, {"talk": "phone"}],
+      "done": "An island, but not always. Mont-Saint-Michel!"
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Crossing the bay",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Suivre, lentement, les sables mouvants. Next: the guide."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The guide",
+      "icon": "bay_guide",
+      "steps": [{"story": "toBay"}, {"talk": "guide"}],
+      "done": "She knows the rules. Shoes off!"
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Over the sand",
+      "icon": "footprints",
+      "steps": [{"game": "bay"}, {"story": "outro"}],
+      "done": "“Samedi, à vingt heures.” And today is Friday. Next: the messages."
+    }
+  ],
+  "case": [
+    "The sixth message was written in the sand at Mont-Saint-Michel: “Samedi, à vingt heures.” (Saturday, at eight in the evening.)",
+    "Today is Friday. {name} knows the day and the hour. She does not know the place."
+  ],
+  "words": [
+    {"id": "plage", "fr": "la plage", "en": "the beach", "icon": "beach", "note": ""},
+    {"id": "sable", "fr": "le sable", "en": "the sand", "icon": "sand", "note": ""},
+    {"id": "vague", "fr": "la vague", "en": "the wave", "icon": "sea_wave", "note": ""},
+    {"id": "coquillage", "fr": "le coquillage", "en": "the shell", "icon": "shell", "note": ""},
+    {"id": "maree_haute", "fr": "la marée haute", "en": "high tide", "icon": "high_tide", "note": ""},
+    {"id": "maree_basse", "fr": "la marée basse", "en": "low tide", "icon": "low_tide", "note": ""},
+    {
+      "id": "mer_va_monter",
+      "fr": "La mer va monter.",
+      "en": "The sea is going to rise.",
+      "icon": "sea_rising",
+      "note": ""
+    },
+    {"id": "pieds_nus", "fr": "pieds nus", "en": "barefoot", "icon": "barefoot", "note": "Word for word: bare feet."},
+    {"id": "guide_mot", "fr": "le guide", "en": "the guide", "icon": "bay_guide", "note": ""},
+    {"id": "suivre", "fr": "suivre", "en": "to follow", "icon": "follow", "note": ""},
+    {"id": "suivez_moi", "fr": "Suivez-moi !", "en": "Follow me!", "icon": "follow_me", "note": ""},
+    {"id": "danger", "fr": "le danger", "en": "the danger", "icon": "danger", "note": ""},
+    {
+      "id": "sables_mouvants",
+      "fr": "les sables mouvants",
+      "en": "quicksand",
+      "icon": "quicksand",
+      "note": "Word for word: moving sands."
+    },
+    {"id": "lentement", "fr": "lentement", "en": "slowly", "icon": "slowly", "note": ""},
+    {
+      "id": "traverser",
+      "fr": "traverser",
+      "en": "to cross",
+      "icon": "crossing",
+      "note": "You know: Traversez le pont."
+    }
+  ],
+  "bonus": [
+    {"id": "vent", "fr": "le vent", "en": "the wind", "icon": "wind", "note": ""},
+    {"id": "trace_pas", "fr": "les traces de pas", "en": "the footprints", "icon": "footprints", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "mont",
+      "title": "Mont-Saint-Michel",
+      "text": "It is a small island with an abbey on top. At high tide there is water all round it. At low tide there is sand."
+    },
+    {
+      "id": "galop",
+      "title": "As fast as a horse",
+      "text": "People say the sea comes in here as fast as a galloping horse. It does not quite, but it is faster than you think."
+    },
+    {
+      "id": "guidebaie",
+      "title": "Never alone",
+      "text": "You cross the bay only with a guide. The guide knows the tides and the soft sand."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "At the beach",
+        "words": ["plage", "sable", "vague", "coquillage"],
+        "bringBack": ["mer", "soleil"],
+        "builds": [
+          {
+            "en": "The shell is on the sand.",
+            "tiles": ["Le coquillage", "est sur", "le sable."],
+            "extra": ["est dans", "la vague."],
+            "say": "Le coquillage est sur le sable."
+          }
+        ],
+        "quiz": {
+          "en": "What do you build a castle with?",
+          "options": ["le sable", "la vague", "le train"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "The tide",
+        "words": ["maree_haute", "maree_basse", "mer_va_monter", "pieds_nus"],
+        "tip": "galop",
+        "bringBack": ["ile", "chaussures", "en_haut", "en_bas"],
+        "builds": [
+          {
+            "en": "The sea is going to rise.",
+            "tiles": ["La mer", "va", "monter."],
+            "extra": ["a", "manger."],
+            "say": "La mer va monter."
+          },
+          {
+            "en": "At low tide you can walk.",
+            "tiles": ["À marée basse,", "on peut", "marcher."],
+            "extra": ["À marée haute,", "nager."],
+            "say": "À marée basse, on peut marcher."
+          }
+        ],
+        "quiz": {
+          "en": "À marée haute, the Mont is…",
+          "options": ["an island", "on the beach", "in the mountains"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Follow the guide",
+        "words": ["guide_mot", "suivre", "suivez_moi", "danger"],
+        "tip": "mont",
+        "bringBack": ["attendez", "stop"],
+        "builds": [
+          {
+            "en": "You must follow the guide.",
+            "tiles": ["Il faut", "suivre", "le guide."],
+            "extra": ["manger", "la vague."],
+            "say": "Il faut suivre le guide."
+          }
+        ],
+        "quiz": {
+          "en": "Suivez-moi ! What do you do?",
+          "options": ["walk behind the guide", "wait here", "run ahead"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Slowly",
+        "words": ["sables_mouvants", "lentement", "traverser"],
+        "tip": "guidebaie",
+        "bringBack": ["plus_lent", "pont"],
+        "builds": [
+          {
+            "en": "We cross slowly.",
+            "tiles": ["On traverse", "lentement."],
+            "extra": ["très vite.", "On mange"],
+            "say": "On traverse lentement."
+          }
+        ],
+        "quiz": {
+          "en": "Shiny sand may be…",
+          "options": ["les sables mouvants", "la plage", "le guide"],
+          "answer": 0,
+          "speak": true
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "room": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "....SS......", "............", "............"],
+      "sprites": [{"look": "hero", "x": 4.2, "y": 2.7, "scale": 1.2}],
+      "icons": [
+        {"name": "france", "x": 7.2, "y": 1.6, "size": 50},
+        {"name": "shell_grey", "x": 3.0, "y": 3.0, "size": 20},
+        {"name": "phone", "x": 5.8, "y": 2.6, "size": 22}
+      ]
+    },
+    "bay": {
+      "tileset": "beach",
+      "rows": ["            ", "            ", "~~~~~~~~~~~~", "............", "............", "............"],
+      "sky": true,
+      "sprites": [{"look": "bay_guide", "x": 7.6, "y": 3.0, "scale": 1.2}, {"look": "hero", "x": 5.0, "y": 3.2, "scale": 1.2}],
+      "icons": [{"name": "mont", "x": 1.4, "y": -0.6, "size": 74}]
+    },
+    "sand": {
+      "tileset": "beach",
+      "rows": ["            ", "            ", "~~~~~~~~~~~~", "w.w..w.w.w..", "............", "............"],
+      "sky": true,
+      "sprites": [{"look": "hero", "x": 4.0, "y": 3.4, "scale": 1.2}, {"look": "bay_guide", "x": 2.6, "y": 3.2, "scale": 1.2}],
+      "icons": [{"name": "mont", "x": 7.4, "y": -0.6, "size": 74}]
+    },
+    "far": {
+      "tileset": "beach",
+      "rows": ["            ", "            ", "............", "~~~~~~~~~~~~", "~~~~~~~~~~~~", "............"],
+      "sky": true,
+      "sprites": [{"look": "blue_hat", "x": 10.4, "y": 1.3, "scale": 0.6}, {"look": "hero", "x": 3.0, "y": 4.2, "scale": 1.2}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "icon:shell_grey",
+        "text": "A grey shell and some sand. He must be going to the sea. But France has a great deal of sea!"
+      },
+      {"scene": "icon:sea", "text": "{name} needs words for the seaside. And she needs a very good idea."}
+    ],
+    "toPhone": [
+      {
+        "scene": "room",
+        "text": "{name} spreads out the map from the tourist office. Then she calls Monsieur Noir. Together they will work it out."
+      }
+    ],
+    "toBay": [
+      {
+        "scene": "bay",
+        "text": "There it is: a small mountain in the sea, with a church on top. A man with bare feet and a long stick stands in her way."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "sand",
+        "text": "The letters are as long as a street. {name} walks beside them and reads.",
+        "line": {"who": "hero", "fr": "« Samedi, à vingt heures. »", "say": "Samedi, à vingt heures."}
+      },
+      {"scene": "icon:sea_wave", "text": "Then a wave comes and takes the last word away."},
+      {
+        "scene": "far",
+        "text": "On the far shore a small blue dot goes up the beach. He is gone again. And today is Friday.",
+        "line": {"who": "hero", "fr": "Demain, c'est samedi !"}
+      }
+    ]
+  },
+  "talks": {
+    "phone": {
+      "name": "Monsieur Noir",
+      "who": "noir",
+      "wall": "c9b48e",
+      "phone": true,
+      "start": "a",
+      "nodes": {
+        "a": {
+          "narr": "Say hello.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Allô ? Monsieur Noir ?", "next": "b"},
+            {
+              "fr": "Au revoir, Monsieur Noir.",
+              "react": {"fr": "Déjà ?", "gloss": ["déjà = already"], "mood": "confused"},
+              "narr": "On the phone, start with allô."
+            },
+            {
+              "fr": "Bon appétit, Monsieur Noir.",
+              "react": {"fr": "Merci… C'est Madame ?", "mood": "confused"},
+              "narr": "Start with allô."
+            }
+          ]
+        },
+        "b": {
+          "npc": {
+            "fr": "Allô, Madame ! Alors, le sable ? Il est de quelle couleur ?",
+            "gloss": ["alors = so", "de quelle couleur = what colour"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What does he ask about?",
+            "options": ["the colour of the sand", "the time of the train", "the size of the shell"],
+            "answer": "the colour of the sand",
+            "hint": "Il est de quelle couleur ?",
+            "key": "p1",
+            "label": "Question :",
+            "card": "hear"
+          },
+          "next": "c"
+        },
+        "c": {
+          "narr": "Look at the shell and the sand.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Le sable est gris.", "next": "d"},
+            {
+              "fr": "Le sable est rouge.",
+              "react": {"fr": "Rouge ? Sur la lune ?", "gloss": ["la lune = the moon"]},
+              "narr": "Look again. Like the shell: grey."
+            },
+            {
+              "fr": "Le sable est gentil.",
+              "react": {"fr": "Gentil ? Pardon ?"},
+              "narr": "What colour? Like the shell: grey."
+            }
+          ]
+        },
+        "d": {
+          "npc": {
+            "fr": "Gris ? Alors, ce n'est pas le sud. Dans le sud, le sable est jaune.",
+            "gloss": ["alors = then"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where is he not going?",
+            "options": ["the south", "the west", "the north"],
+            "answer": "the south",
+            "hint": "Ce n'est pas le sud.",
+            "key": "p2",
+            "label": "Pas là :",
+            "card": "hear"
+          },
+          "next": "e"
+        },
+        "e": {
+          "npc": {
+            "fr": "Hmm… À l'ouest, il y a une île. Mais pas toujours !",
+            "gloss": ["mais = but", "pas toujours = not always"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is in the west?",
+            "options": ["an island, but not always", "a mountain", "a very old bridge"],
+            "answer": "an island, but not always",
+            "hint": "Une île, mais pas toujours.",
+            "key": "p3",
+            "label": "À l'ouest :",
+            "card": "hear"
+          },
+          "next": "f"
+        },
+        "f": {
+          "narr": "Now you have it!",
+          "ask": "choice",
+          "options": [
+            {"fr": "C'est le Mont-Saint-Michel !", "next": "g"},
+            {
+              "fr": "C'est la tour Eiffel !",
+              "react": {"fr": "Dans la mer ? Non !"},
+              "narr": "An island, but not always. Where the tide goes out…"
+            },
+            {
+              "fr": "C'est le Ritz !",
+              "react": {"fr": "Le Ritz n'est pas une île !"},
+              "narr": "An island, but not always. Where the tide goes out…"
+            }
+          ]
+        },
+        "g": {"npc": {"fr": "Bravo ! Prenez des bottes !", "gloss": ["prenez = take"]}, "ask": "end"}
+      }
+    },
+    "guide": {
+      "name": "The bay guide",
+      "who": "guide",
+      "wall": "9fd3f2",
+      "counter": false,
+      "face": {
+        "hair": "8a8a8a",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "d9534f",
+        "clothes": "f2b233",
+        "beard": "8a8a8a"
+      },
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The guide thinks that today is too windy. Win him over!",
+          "npc": {
+            "fr": "Non. Trop de vent. Revenez dimanche.",
+            "en": "No. Too much wind. Come back on Sunday.",
+            "mood": "cold"
+          },
+          "ask": "duel",
+          "duel": {
+            "title": "Le guide de la baie",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {
+                "kind": "plead",
+                "fr": "Je voudrais traverser, s'il vous plaît !",
+                "en": "I would like to cross, please!"
+              },
+              {
+                "kind": "insist",
+                "fr": "C'est important ! C'est pour une enquête !",
+                "en": "It is important! It is for a case!"
+              },
+              {
+                "kind": "who",
+                "fr": "Je suis détective. Je cherche un homme !",
+                "en": "I am a detective. I am looking for a man!"
+              }
+            ]
+          },
+          "next": "shoes"
+        },
+        "shoes": {
+          "narr": "What must you do first?",
+          "npc": {"fr": "Bon. Mais il y a des règles. D'abord, vos chaussures ?", "gloss": ["vos = your"], "mood": "neutral"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Pieds nus !", "next": "rules"},
+            {
+              "fr": "Avec des bottes !",
+              "react": {"fr": "Non ! L'eau va dans les bottes !", "mood": "confused"},
+              "narr": "Look at the guide's feet."
+            },
+            {
+              "fr": "Avec un vélo !",
+              "react": {"fr": "Un vélo dans le sable ?", "mood": "smile"},
+              "narr": "Look at the guide's feet."
+            }
+          ]
+        },
+        "rules": {
+          "narr": "Which rules are right? Sort them.",
+          "npc": {"fr": "Dans la baie : oui ou non ?", "gloss": ["la baie = the bay"], "mood": "neutral"},
+          "ask": "sort",
+          "sort": {
+            "bins": [{"fr": "oui"}, {"fr": "non"}],
+            "items": [
+              {"name": "suivre", "icon": "follow", "bin": 0, "line": {"fr": "Suivre le guide ?"}},
+              {
+                "name": "seule",
+                "icon": "nobody",
+                "bin": 1,
+                "line": {"fr": "Aller toute seule ?", "gloss": ["toute seule = all alone"]}
+              },
+              {
+                "name": "brillant",
+                "icon": "quicksand",
+                "bin": 1,
+                "line": {"fr": "Marcher sur le sable brillant ?", "gloss": ["marcher = to walk"]}
+              },
+              {
+                "name": "lentement",
+                "icon": "slowly",
+                "bin": 0,
+                "line": {"fr": "Marcher lentement ?", "gloss": ["marcher = to walk"]}
+              }
+            ]
+          },
+          "wrong": {"fr": "Non ! Danger !", "mood": "scared"},
+          "next": "wait"
+        },
+        "wait": {
+          "npc": {
+            "fr": "Et la mer va monter à cinq heures. Quand je dis « on va », on va !",
+            "say": "Et la mer va monter à cinq heures. Quand je dis on va, on va !",
+            "gloss": ["quand je dis = when I say"],
+            "mood": "neutral",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "When will the sea rise?",
+            "options": ["at 5", "at 8", "at 15"],
+            "answer": "at 5",
+            "hint": "À cinq heures.",
+            "key": "gd1",
+            "label": "La mer monte :",
+            "card": "hear"
+          },
+          "next": "ready"
+        },
+        "ready": {
+          "narr": "Are you ready?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je suis prête !", "next": "bye"},
+            {
+              "fr": "Je suis perdue !",
+              "react": {"fr": "Déjà ?", "gloss": ["déjà = already"], "mood": "scared"},
+              "narr": "Say that you are ready: prête."
+            },
+            {
+              "fr": "Je suis une vague !",
+              "react": {"fr": "Ha, ha ! Non.", "mood": "smile"},
+              "narr": "Say that you are ready: prête."
+            }
+          ]
+        },
+        "bye": {"npc": {"fr": "Suivez-moi !", "mood": "smile"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "bay": {
+      "kind": "tide",
+      "who": "guide",
+      "tip": "Follow the guide's footprints from flag to flag. Hold your finger where you want to walk. Keep off the shiny sand!",
+      "hint": "",
+      "found": ["vent", "trace_pas"],
+      "length": 1540,
+      "letters": "Samedi, à vingt heures",
+      "lettersX": 610,
+      "stuck": {"fr": "Attention ! Les sables mouvants !"},
+      "wet": {"who": "hero", "fr": "Oh ! J'ai les pieds dans l'eau !", "gloss": ["les pieds = my feet"]},
+      "posts": [
+        {"x": 170, "y": 130, "line": {"fr": "Suivez-moi ! Tout droit."}},
+        {"x": 320, "y": 95, "line": {"fr": "À gauche. Attention au sable brillant !"}},
+        {"x": 470, "y": 168, "line": {"fr": "À droite maintenant. Lentement !"}},
+        {"x": 640, "y": 98, "line": {"fr": "Encore à gauche. Oh ! Regardez le sable !", "gloss": ["encore = again"]}},
+        {"x": 860, "y": 96, "line": {"fr": "Des lettres ! Lisez, lisez !", "gloss": ["lisez = read"]}},
+        {"x": 1080, "y": 98, "line": {"fr": "Plus vite ! La mer va monter !"}},
+        {"x": 1280, "y": 108, "line": {"fr": "Tout droit !"}},
+        {"x": 1440, "y": 150, "line": {"fr": "Voilà la rive !"}}
+      ],
+      "soft": [
+        {"x": 250, "y": 170, "r": 30},
+        {"x": 400, "y": 88, "r": 28},
+        {"x": 560, "y": 178, "r": 26},
+        {"x": 760, "y": 76, "r": 20},
+        {"x": 970, "y": 76, "r": 20},
+        {"x": 1190, "y": 190, "r": 26},
+        {"x": 1350, "y": 92, "r": 26}
+      ],
+      "pools": [
+        {"x": 110, "y": 180, "r": 30},
+        {"x": 330, "y": 185, "r": 34},
+        {"x": 520, "y": 90, "r": 26},
+        {"x": 1400, "y": 192, "r": 30}
+      ],
+      "done": {"fr": "On est arrivés ! Bravo, Madame !", "gloss": ["on est arrivés = we made it"]},
+      "doneNarr": "Behind them the water closes over the sand."
+    }
+  },
+  "names": {"guide": "The bay guide"}
+}

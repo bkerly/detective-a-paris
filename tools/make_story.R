@@ -67,8 +67,11 @@ known <- c(teacher = "Voice", hero = hero, noir = "Monsieur Noir", helper = "The
            announcer = "The announcer", staff = "The bookseller", designer = "A designer", ines = "Inès", zoe = "Zoé",
            nina = "Nina", maya = "Maya", concierge = "The concierge", paul = "Paul", inspector = "The inspector",
            celeste = "Céleste Rivière")
+# A unit can name its own speakers ("names" in the unit file); those come first.
+unit_names <- list()
 who_name <- function(who, default = "Someone") {
   if (is.null(who) || !nzchar(who)) return(default)
+  if (!is.null(unit_names[[who]])) return(unit_names[[who]])
   if (!is.na(known[who])) return(unname(known[who]))
   if (grepl("^agent|^gate|^g[0-9]", who)) return("Gate agent")
   if (grepl("^m[0-9]+$", who)) return("A mouse")
@@ -213,6 +216,7 @@ talk_out <- function(tk) {
   }
 }
 
+unit_talks <- list()
 walk_out <- function(a) {
   if (!is.null(a$tip) && nzchar(a$tip)) { say("*", fill(a$tip), "*"); gap() }
   i <- 0
@@ -223,6 +227,7 @@ walk_out <- function(a) {
     # [[ ]] and not $: R's $ would take "doneNarr" when asked for a missing "done"
     line_out(q[["line"]], who_name(q[["who"]]), "   ")
     for (pl in q[["places"]]) line_out(pl[["line"]], who_name(q[["who"]]), "   ")
+    if (identical(q$type, "talk")) for (n in a$npcs) if (identical(n$id, q$npc) && !is.null(n[["talk"]])) talk_out(unit_talks[[n$talk]])
     if (identical(q$type, "carry")) {
       say("   *She carries ", if (length(q$to) > 0) paste0("one to each of ", length(q$to), " people who want it") else "each one to the marked place",
           if (isTRUE(q$melt)) ". In the sun it gets soft and slow; in the shade it firms up again" else "", ".*")
@@ -319,6 +324,41 @@ game_out <- function(gm) {
     }
     if (!short) line_out(gm$wrong, who_name(gm$who))
     line_out(gm$done, who_name(gm$who))
+  } else if (gm$kind %in% c("tree", "post", "store", "market", "ice", "roofs", "returns", "table", "crepe", "bike", "mirror", "canoe", "labyrinth", "tide")) {
+    ln <- function(x) line_out(x, who_name(gm$who))
+    if (gm$kind == "post") for (l in gm$letters) {
+      say("> ", paste(unlist(l$to), collapse = "  \n> ")); gap()
+      ln(l$read); ln(l$floorLine); ln(l$thanks)
+    }
+    if (gm$kind == "store") for (r in gm$rounds) {
+      ln(r$clue); ln(r$floorLine)
+      say("*", hero, " taps the man with green gloves, then: ", gm$floors[[r$floor + 1]]$name, ".*"); gap()
+    }
+    if (gm$kind == "market") {
+      say("*On the list: ", paste(vapply(gm$list, function(e) e$text, ""), collapse = ", "), ". She has ", gm$budget, " euros.*"); gap()
+      if (!short) { for (s in gm$stalls) say("- ", s$name, ": ", paste(vapply(s$goods, function(x) paste0(x$text, " (", x$price, " euros)"), ""), collapse = ", ")); gap() }
+    }
+    if (gm$kind == "roofs") for (h in gm$hops) ln(h[["line"]])
+    if (gm$kind == "returns") for (q in gm$people) {
+      say("**", q$name, "**"); gap()
+      ln(q$ask); ln(q$sorry); ln(q$thanks)
+    }
+    if (gm$kind == "table") for (r in gm$rounds) { ln(r[["line"]]); ln(gm$guests[[r$guest + 1]]$say) }
+    if (gm$kind == "crepe") for (o in gm$orders) { ln(o[["line"]]); if (!short) ln(o$thanks) }
+    if (gm$kind == "bike") for (e in gm$events) { ln(e[["line"]]); ln(gm[[e$need]]) }
+    if (gm$kind == "mirror") {
+      say("*Backwards on five mirrors: ", paste(unlist(gm$chunks), collapse = " / "), "*"); gap()
+      ln(gm$message)
+      if (!is.null(gm$messageNarr)) { say(fill(gm$messageNarr)); gap() }
+    }
+    if (gm$kind == "canoe") for (w in gm$words) ln(w[["line"]])
+    if (gm$kind == "labyrinth") for (f in gm$finds) ln(f[["line"]])
+    if (gm$kind == "tide") for (q in gm$posts) ln(q[["line"]])
+    if (!short) for (k in c("wrong", "noroom", "cat", "bird", "slip", "notList", "poor", "full", "dog", "rock", "ducks", "stuck", "wet")) if (!is.null(gm[[k]])) {
+      say("- When it goes wrong: \"", fill(gm[[k]]$fr), "\"", help_for(gm[[k]]))
+    }
+    gap()
+    ln(gm$done)
   } else if (identical(gm$kind, "belt")) {
     shelves <- vapply(gm$shelves, function(x) x$fr, "")
     if (!short) for (c in gm$cheeses) say("- ", c$name, if (!is.null(c$tag)) paste0(" (", c$tag, ")") else " (no label)", ": ", shelves[c$shelf + 1])
@@ -346,6 +386,8 @@ for (case in index$cases) {
     u <- fromJSON(file.path(assets, "units", paste0(info$id, ".json")), simplifyVector = FALSE)
     say("## ", n, ". ", u$title); gap()
     if (!is.null(u$code) && nzchar(u$code)) { say("Secret code: **", u$code, "**"); gap() }
+    unit_names <- as.list(u$names)
+    unit_talks <- u$talks
     if (!is.null(u$intro)) story_out(u$story[[u$intro]])
     for (st in u$stages) {
       say("### ", st$title, ": ", st$sub); gap()

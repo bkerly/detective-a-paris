@@ -1,0 +1,945 @@
+{
+  "id": "unit25",
+  "number": 25,
+  "title": "No tree at the Ritz",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "NOEL",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "lady": "siwis_low",
+    "boy": "siwis_high",
+    "gardener": "tom_low",
+    "attendant": "siwis_low",
+    "manager": "tom_high",
+    "seller": "tom",
+    "noisette": "siwis_high",
+    "noir": "tom"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "In the park",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "Le jardin, le banc, les toilettes. Next: she asks the way."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "Ask the way",
+      "icon": "park",
+      "steps": [{"story": "toPark"}, {"walk": "park"}],
+      "done": "The toilets in the park are out of order! Next: paying, and trees."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Paying, and trees",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "La pièce, la monnaie, le sapin. Next: the old toilets at the Madeleine."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "At the Madeleine",
+      "icon": "coins_change",
+      "steps": [
+        {"story": "toMadeleine"},
+        {"talk": "attendant"},
+        {"story": "wall"},
+        {"talk": "overhear"},
+        {"story": "outside"},
+        {"talk": "tell"}
+      ],
+      "done": "There is no tree at the Ritz! She will buy one."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Carry the tree",
+      "icon": "fir",
+      "steps": [{"story": "toStall"}, {"talk": "stall"}, {"story": "toCarry"}, {"game": "tree"}, {"story": "outro"}],
+      "done": "The star is gone. A new case! Next: a letter to Père Noël."
+    }
+  ],
+  "case": [
+    "It is December, and small Christmas things are vanishing in Paris.",
+    "{name} bought a tree for the Ritz and put a star on top. In the night, someone took the star.",
+    "The thief left a shiny button, wrapped in a small gold paper with nothing written on it."
+  ],
+  "words": [
+    {
+      "id": "jardin",
+      "fr": "le jardin",
+      "en": "the garden, the park",
+      "icon": "park",
+      "note": "A big park in Paris is often called un jardin."
+    },
+    {"id": "banc", "fr": "le banc", "en": "the bench", "icon": "bench", "note": ""},
+    {"id": "arbre", "fr": "l'arbre", "en": "the tree", "icon": "tree", "note": ""},
+    {"id": "fontaine", "fr": "la fontaine", "en": "the fountain", "icon": "fountain", "note": ""},
+    {"id": "manege", "fr": "le manège", "en": "the merry-go-round", "icon": "merry_go_round", "note": ""},
+    {
+      "id": "urgent",
+      "fr": "C'est urgent !",
+      "en": "It's urgent!",
+      "icon": "urgent",
+      "note": "For when you cannot wait."
+    },
+    {"id": "piece", "fr": "la pièce", "en": "the coin", "icon": "coin:2", "note": "Round metal money."},
+    {"id": "monnaie", "fr": "la monnaie", "en": "change, small coins", "icon": "coins_change", "note": ""},
+    {"id": "payer", "fr": "payer", "en": "to pay", "icon": "pay_coins", "note": ""},
+    {
+      "id": "libre",
+      "fr": "libre",
+      "en": "free, not in use",
+      "icon": "free_door",
+      "note": "A door that is libre: you can go in."
+    },
+    {"id": "occupe", "fr": "occupé", "en": "in use, busy", "icon": "busy_door", "note": ""},
+    {"id": "sapin", "fr": "le sapin", "en": "the fir tree, the Christmas tree", "icon": "fir_star", "note": ""},
+    {
+      "id": "jai_entendu",
+      "fr": "J'ai entendu…",
+      "en": "I heard…",
+      "icon": "heard",
+      "note": "Learn it whole. It tells what you heard before now.",
+      "say": "J'ai entendu"
+    }
+  ],
+  "bonus": [
+    {"id": "branche", "fr": "la branche", "en": "the branch", "icon": "tree", "note": ""},
+    {"id": "place_mot", "fr": "la place", "en": "the square", "icon": "street", "note": "Also: room for something."}
+  ],
+  "tips": [
+    {
+      "id": "toilettes25",
+      "title": "Toilets in Paris",
+      "text": "Most public toilets in Paris are free. A few still cost money. You say Bonjour to the person at the table before anything else."
+    },
+    {
+      "id": "tuileries",
+      "title": "Le jardin des Tuileries",
+      "text": "The Tuileries is a very big park in the middle of Paris, close to the Ritz. It has fountains, green chairs and a merry-go-round."
+    },
+    {
+      "id": "madeleine",
+      "title": "The Madeleine toilets",
+      "text": "Under the square by the Madeleine church are toilets from 1905, with polished wood and coloured glass. They cost 2 euros."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "In the park",
+        "words": ["jardin", "banc", "arbre", "fontaine", "manege"],
+        "tip": "tuileries",
+        "bringBack": ["pres", "derriere"],
+        "builds": [
+          {
+            "en": "The bench is near the fountain.",
+            "tiles": ["Le banc", "est", "près de la fontaine."],
+            "extra": ["sous", "le manège."],
+            "say": "Le banc est près de la fontaine."
+          }
+        ],
+        "quiz": {
+          "en": "Le manège is…",
+          "options": ["the merry-go-round", "the bench", "the fountain"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Out of order",
+        "words": ["urgent"],
+        "bringBack": ["toilettes", "en_panne", "pour_aller", "tout_droit"],
+        "builds": [
+          {
+            "en": "How do I get to the toilets?",
+            "tiles": ["Pour aller", "aux toilettes,", "s'il vous plaît ?"],
+            "extra": ["au banc,", "merci"],
+            "say": "Pour aller aux toilettes, s'il vous plaît ?"
+          },
+          {
+            "en": "The toilets are out of order.",
+            "tiles": ["Les toilettes", "sont", "en panne."],
+            "extra": ["est", "urgent."],
+            "say": "Les toilettes sont en panne."
+          }
+        ],
+        "quiz": {
+          "en": "A sign says EN PANNE. Can you go in?",
+          "options": ["No, it does not work", "Yes, it is open", "Yes, but you must pay"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Paying",
+        "words": ["piece", "monnaie", "payer", "libre", "occupe"],
+        "tip": "toilettes25",
+        "bringBack": ["euro", "combien"],
+        "builds": [
+          {
+            "en": "The toilet is free now.",
+            "tiles": ["Les toilettes", "sont", "libres."],
+            "extra": ["occupées.", "la pièce"],
+            "say": "Les toilettes sont libres."
+          }
+        ],
+        "quiz": {
+          "en": "One door is occupé. The other is libre. Which one do you take?",
+          "options": ["libre", "occupé"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "A tree",
+        "words": ["sapin", "jai_entendu"],
+        "tip": "madeleine",
+        "bringBack": ["trop_grand", "trop_petit", "parfait", "acheter"],
+        "builds": [
+          {
+            "en": "There is no tree at the Ritz.",
+            "tiles": ["Il n'y a pas", "de sapin", "au Ritz."],
+            "extra": ["de banc", "Il y a"],
+            "say": "Il n'y a pas de sapin au Ritz."
+          },
+          {
+            "en": "I heard the manager.",
+            "tiles": ["J'ai entendu", "le directeur."],
+            "extra": ["J'ai peur", "la fontaine."],
+            "say": "J'ai entendu le directeur."
+          }
+        ],
+        "quiz": {"en": "J'ai entendu means…", "options": ["I heard", "I saw", "I am hungry"], "answer": 0, "speak": false}
+      }
+    ]
+  },
+  "scenes": {
+    "bench": {
+      "tileset": "park",
+      "rows": [",,t,,,,t,,,t", ",,,,,,,,,,,,", "....f.......", ".b..........", "............", "L..........L"],
+      "sprites": [{"look": "hero", "x": 1.0, "y": 2.5, "scale": 1.2}, {"look": "pigeon", "x": 3.6, "y": 4.0, "scale": 1.0}],
+      "icons": [{"name": "hotchoc", "x": 2.1, "y": 3.1, "size": 22}, {"name": "croissant", "x": 3.2, "y": 3.3, "size": 18}]
+    },
+    "gate": {
+      "tileset": "park",
+      "rows": ["HHHHH..HHHHH", ",,t,....,,t,", "....f.......", "............", ".b.......b..", "............"],
+      "sprites": [{"look": "hero", "x": 5.4, "y": 3.4, "scale": 1.4}]
+    },
+    "stairs": {
+      "tileset": "street",
+      "rows": ["WWGWWWGWWWWW", "............", "...======...", "...======...", "...======...", "............"],
+      "signs": [{"x": 3.2, "y": 1.2, "text": "TOILETTES", "dir": ""}],
+      "sprites": [{"look": "hero", "x": 5.4, "y": 1.2, "scale": 1.2}]
+    },
+    "stall": {
+      "tileset": "park",
+      "rows": ["WGWWGWWGWWGW", "XXXX....XXXX", "XXX......XXX", "............", ".XX......XX.", "............"],
+      "signs": [{"x": 4.2, "y": 0.7, "text": "SAPINS", "dir": ""}],
+      "sprites": [
+        {"look": "lantern_seller", "x": 7.4, "y": 2.4, "scale": 1.2},
+        {"look": "hero", "x": 4.6, "y": 2.8, "scale": 1.2}
+      ]
+    },
+    "lobby": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "sprites": [{"look": "hero", "x": 3.4, "y": 3.0, "scale": 1.2}, {"look": "manager", "x": 8.0, "y": 3.0, "scale": 1.2}],
+      "icons": [{"name": "fir_star", "x": 5.0, "y": 0.7, "size": 66}]
+    },
+    "gone": {
+      "tileset": "hotel",
+      "rows": ["############", "WGWWWWWWWGWW", "............", "............", "...mmmmmm...", "............"],
+      "sprites": [{"look": "hero", "x": 3.0, "y": 3.0, "scale": 1.2}, {"look": "manager", "x": 8.4, "y": 3.0, "scale": 1.2}],
+      "icons": [{"name": "fir", "x": 5.0, "y": 0.9, "size": 62}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "bench",
+        "text": "A cold, bright morning in December. {name} has a late breakfast on a bench in the Tuileries, the big park near the Ritz: a croissant and a very large hot chocolate."
+      },
+      {
+        "scene": "icon:urgent",
+        "text": "The hot chocolate was very, very large. Now she needs the toilet. And soon!",
+        "line": {"who": "hero", "fr": "C'est urgent !", "gloss": ["urgent = it cannot wait"]}
+      }
+    ],
+    "toPark": [
+      {
+        "scene": "gate",
+        "text": "The park is big. {name} does not know the way. She will ask people. Bonjour first, always!"
+      }
+    ],
+    "toMadeleine": [
+      {
+        "scene": "stairs",
+        "text": "The gardener sent her up the street, to the Madeleine. Stairs go down under the square. At the bottom sits a woman at a small table with a dish of coins."
+      }
+    ],
+    "wall": [
+      {
+        "scene": "icon:heard",
+        "text": "Ah. That is better. While {name} washes her hands, she hears a man on the telephone on the other side of the wall. She knows that voice. It is the manager of the Ritz!"
+      }
+    ],
+    "outside": [
+      {
+        "scene": "stairs",
+        "text": "Up in the street, there he is: the manager of the Ritz, with his telephone in his hand and a sad face."
+      }
+    ],
+    "toStall": [{"scene": "stall", "text": "On the next square a man sells fir trees. They smell of the forest."}],
+    "toCarry": [
+      {
+        "scene": "icon:fir",
+        "text": "{name} picks up her tree. It is longer than she is! She needs room to turn, and the pavement is full of tables."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "lobby",
+        "text": "The tree is up in the hall of the Ritz. {name} climbs the ladder and puts a star on top.",
+        "line": {"who": "manager", "fr": "Il est parfait ! Merci, Madame !"}
+      },
+      {
+        "scene": "gone",
+        "text": "The next morning, the manager runs to her door.",
+        "line": {
+          "who": "manager",
+          "fr": "Madame ! L'étoile ! Il n'y a plus d'étoile !",
+          "gloss": ["l'étoile = the star", "il n'y a plus = there is no more"]
+        }
+      },
+      {
+        "scene": "icon:button_gift",
+        "text": "The star is gone. In its place hangs a shiny button, wrapped in a small gold paper. The paper is blank. Who takes a star and leaves a button?"
+      },
+      {
+        "scene": "people",
+        "people": [{"kind": "mouse", "skin": "c09468", "hat": "cap", "hatColor": "3a9e6a", "clothes": "d9534f"}],
+        "text": "Then something falls out of the branches. It is a very small mouse, with a green cap.",
+        "line": {"who": "noisette", "fr": "Bonjour ! Je m'appelle Noisette."}
+      }
+    ]
+  },
+  "talks": {
+    "askLady": {
+      "name": "A lady on a walk",
+      "who": "lady",
+      "wall": "9fd3f2",
+      "counter": false,
+      "face": {"hair": "8a8a8a", "hairStyle": "bun", "clothes": "7c3f8c", "scarf": "f2b233"},
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello, then ask the way.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Madame.", "next": "ask"},
+            {
+              "fr": "Où sont les toilettes ?",
+              "react": {"fr": "On dit bonjour, d'abord !"},
+              "narr": "In France you say Bonjour first."
+            },
+            {
+              "fr": "Au revoir, Madame.",
+              "react": {"fr": "Au revoir ?", "mood": "confused"},
+              "narr": "You have only just met. Say hello."
+            }
+          ]
+        },
+        "ask": {
+          "narr": "Ask the way to the toilets.",
+          "npc": {"fr": "Bonjour, Madame."},
+          "ask": "build",
+          "build": {
+            "en": "How do I get to the toilets, please?",
+            "tiles": ["Pour aller", "aux toilettes,", "s'il vous plaît ?"],
+            "extra": ["à la fontaine,", "merci"],
+            "say": "Pour aller aux toilettes, s'il vous plaît ?"
+          },
+          "next": "way"
+        },
+        "way": {
+          "npc": {
+            "fr": "Les toilettes ? Allez à la fontaine. Puis demandez au garçon, près du manège.",
+            "gloss": ["allez = go", "demandez = ask", "le garçon = the boy"],
+            "mood": "smile"
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where does she send you first?",
+            "options": ["la fontaine", "le banc", "la sortie"],
+            "answer": "la fontaine",
+            "hint": "Allez à la fontaine.",
+            "key": "park1",
+            "label": "D'abord :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Bonne journée !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "askBoy": {
+      "name": "A boy by the merry-go-round",
+      "who": "boy",
+      "wall": "9fd3f2",
+      "counter": false,
+      "face": {"hair": "e8c55a", "hairStyle": "short", "clothes": "3f6db5", "scarf": "d9534f"},
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello.",
+          "npc": {"fr": "Un tour, deux tours, trois tours !", "gloss": ["un tour = one turn"]},
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour !", "next": "ask"},
+            {
+              "fr": "Bonsoir !",
+              "react": {"fr": "Bonsoir ? C'est le matin !", "gloss": ["le matin = the morning"], "mood": "confused"},
+              "narr": "It is morning. Which hello do you use by day?"
+            },
+            {
+              "fr": "Le manège !",
+              "react": {"fr": "Oui… Bonjour, Madame ?", "mood": "confused"},
+              "narr": "Say hello first."
+            }
+          ]
+        },
+        "ask": {
+          "narr": "Tell him what you need.",
+          "npc": {"fr": "Bonjour, Madame."},
+          "ask": "choice",
+          "options": [
+            {"fr": "Où sont les toilettes ? C'est urgent !", "next": "way"},
+            {
+              "fr": "Où est le musée ?",
+              "react": {"fr": "Le musée ? Là-bas. Il est très grand.", "gloss": ["là-bas = over there"]},
+              "narr": "You need the toilets, and quickly!"
+            },
+            {
+              "fr": "Je voudrais une glace.",
+              "react": {"fr": "Une glace ? En décembre ?", "mood": "confused"},
+              "narr": "No ice cream now. Ask for the toilets."
+            }
+          ]
+        },
+        "way": {
+          "npc": {"fr": "Oh ! Derrière les arbres, à droite. Vite, vite !", "mood": "scared"},
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where are the toilets?",
+            "options": ["behind the trees, on the right", "under the fountain", "near the bench, on the left"],
+            "answer": "behind the trees, on the right",
+            "hint": "Derrière les arbres, à droite.",
+            "key": "park2",
+            "label": "Toilettes :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Vite, Madame !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "askGardener": {
+      "name": "The gardener",
+      "who": "gardener",
+      "wall": "9fd3f2",
+      "counter": false,
+      "face": {
+        "hair": "8a5a2b",
+        "hairStyle": "short",
+        "clothes": "3a9e6a",
+        "hat": "hat",
+        "hatColor": "c9a46a",
+        "moustache": true
+      },
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The door is locked. Say hello to the gardener.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur.", "next": "ask"},
+            {
+              "fr": "C'est en panne !",
+              "react": {"fr": "Bonjour d'abord, Madame !", "mood": "cold"},
+              "narr": "Say hello first."
+            },
+            {
+              "fr": "Merci, Monsieur.",
+              "react": {"fr": "Merci ? Pour quoi ?", "mood": "confused"},
+              "narr": "Say hello first."
+            }
+          ]
+        },
+        "ask": {
+          "narr": "Tell him what is wrong.",
+          "npc": {"fr": "Bonjour, Madame."},
+          "ask": "build",
+          "build": {
+            "en": "The toilets are out of order!",
+            "tiles": ["Les toilettes", "sont", "en panne !"],
+            "extra": ["le jardin", "libres !"],
+            "say": "Les toilettes sont en panne !"
+          },
+          "next": "yes"
+        },
+        "yes": {
+          "npc": {
+            "fr": "Oui, je suis désolé. C'est la glace dans les tuyaux.",
+            "gloss": ["la glace = here: the ice", "les tuyaux = the pipes"],
+            "mood": "sad"
+          },
+          "ask": "auto",
+          "next": "where"
+        },
+        "where": {
+          "narr": "Ask where there are other toilets.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Pour aller à d'autres toilettes ?", "next": "mad"},
+            {
+              "fr": "C'est combien ?",
+              "react": {"fr": "C'est gratuit. Mais c'est en panne.", "gloss": ["gratuit = free", "mais = but"]},
+              "narr": "Ask the way to other toilets."
+            },
+            {
+              "fr": "Vous aimez le manège ?",
+              "react": {"fr": "Oui… Mais… C'est urgent, non ?", "gloss": ["mais = but"], "mood": "smile"},
+              "narr": "It is urgent. Ask the way to other toilets."
+            }
+          ]
+        },
+        "mad": {
+          "npc": {
+            "fr": "Prenez la rue, tout droit, jusqu'à la Madeleine. Les toilettes sont sous la place.",
+            "gloss": ["jusqu'à = as far as", "la place = the square"]
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Where are the toilets at the Madeleine?",
+            "options": ["under the square", "on the roof", "behind the church"],
+            "answer": "under the square",
+            "hint": "Les toilettes sont sous la place.",
+            "key": "park3",
+            "label": "Madeleine :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {
+          "npc": {"fr": "C'est deux euros. Bonne chance !", "gloss": ["bonne chance = good luck"], "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "attendant": {
+      "board": "TOILETTES",
+      "name": "The attendant",
+      "who": "attendant",
+      "wall": "6b4a2f",
+      "face": {"hair": "8a8a8a", "hairStyle": "bun", "clothes": "3f6db5", "glasses": true},
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The attendant is counting her coins, very, very slowly. It is urgent. Win her over!",
+          "npc": {"fr": "Un… deux… trois… quatre…", "en": "One… two… three… four…", "mood": "busy"},
+          "ask": "duel",
+          "duel": {
+            "title": "La dame des toilettes",
+            "she": true,
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Madame !", "en": "Hello, ma'am!"},
+              {"kind": "plead", "fr": "S'il vous plaît, Madame !", "en": "Please, ma'am!"},
+              {"kind": "insist", "fr": "C'est très, très urgent !", "en": "It is very, very urgent!"},
+              {"kind": "who", "fr": "Je suis détective. Voilà une pièce !", "en": "I am a detective. Here is a coin!"}
+            ]
+          },
+          "next": "price"
+        },
+        "price": {
+          "narr": "Ask the price.",
+          "npc": {"fr": "Oui, Madame ?", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "C'est combien ?", "next": "two"},
+            {
+              "fr": "C'est où ?",
+              "react": {"fr": "C'est ici, Madame !", "mood": "smile"},
+              "narr": "You are there. Ask how much it costs."
+            },
+            {
+              "fr": "C'est qui ?",
+              "react": {"fr": "C'est moi !", "gloss": ["moi = me"], "mood": "smile"},
+              "narr": "Ask how much it costs."
+            }
+          ]
+        },
+        "two": {
+          "narr": "Pay with coins.",
+          "npc": {"fr": "C'est deux euros."},
+          "ask": "pay",
+          "pay": {"amount": 2, "coins": [2, 1, 1]},
+          "wrong": {"fr": "Non, deux euros !"},
+          "tip": "Deux: 2.",
+          "next": "door"
+        },
+        "door": {
+          "npc": {"fr": "Merci. La porte à gauche est occupée. La porte à droite est libre."},
+          "ask": "plan",
+          "plan": {
+            "icons": true,
+            "rooms": [
+              {"id": "g", "x": 8, "y": 20, "w": 36, "h": 60, "label": "à gauche", "icon": "enter", "fixed": false},
+              {"id": "d", "x": 56, "y": 20, "w": 36, "h": 60, "label": "à droite", "icon": "enter", "fixed": false}
+            ],
+            "answer": "d",
+            "prompt": "Tap the door you can go through.",
+            "here": [50, 92]
+          },
+          "tip": "Libre: you can go in.",
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Voilà ! Bonne journée, Madame !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "overhear": {
+      "name": "Through the wall",
+      "who": "manager",
+      "wall": "6b4a2f",
+      "phone": true,
+      "start": "a",
+      "nodes": {
+        "a": {
+          "narr": "You cannot see him. Listen.",
+          "npc": {"fr": "Allô ? Oui, c'est le directeur du Ritz.", "gloss": ["le directeur = the manager"]},
+          "ask": "auto",
+          "next": "b"
+        },
+        "b": {
+          "npc": {
+            "fr": "C'est terrible ! Il n'y a pas de sapin au Ritz ! Pas de sapin !",
+            "gloss": ["terrible = awful"],
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "What is missing at the Ritz?",
+            "options": ["a Christmas tree", "a key", "a cook"],
+            "answer": "a Christmas tree",
+            "hint": "Il n'y a pas de sapin au Ritz !",
+            "key": "ritz1",
+            "label": "Au Ritz :",
+            "card": "hear"
+          },
+          "next": "c"
+        },
+        "c": {
+          "npc": {"fr": "Le camion des sapins est en panne. Noël sans sapin ! Oh, mon Dieu !", "gloss": ["sans = without"]},
+          "ask": "auto",
+          "next": "d"
+        },
+        "d": {"npc": {"fr": "Au revoir. Je suis très triste."}, "ask": "end"}
+      }
+    },
+    "tell": {
+      "name": "The manager of the Ritz",
+      "who": "manager",
+      "wall": "c9b48e",
+      "counter": false,
+      "face": {"hair": "33302e", "hairStyle": "short", "clothes": "22223b", "scarf": "f2b233", "glasses": true},
+      "sky": true,
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur.", "next": "heard"},
+            {
+              "fr": "Bonsoir, Monsieur.",
+              "react": {"fr": "Bonsoir ? Non, c'est le matin…", "gloss": ["le matin = the morning"], "mood": "sad"},
+              "narr": "It is still morning."
+            },
+            {"fr": "Joyeux… euh…", "react": {"fr": "Pardon ?", "mood": "confused"}, "narr": "Start with hello."}
+          ],
+          "mood": "sad"
+        },
+        "heard": {
+          "narr": "Tell him what you heard.",
+          "npc": {"fr": "Bonjour, Madame. Je suis triste.", "mood": "sad"},
+          "ask": "build",
+          "build": {
+            "en": "I heard: there is no tree at the Ritz.",
+            "tiles": ["J'ai entendu :", "il n'y a pas", "de sapin", "au Ritz."],
+            "extra": ["J'ai peur :", "de banc"],
+            "say": "J'ai entendu : il n'y a pas de sapin au Ritz."
+          },
+          "next": "help"
+        },
+        "help": {
+          "narr": "Offer to help.",
+          "npc": {
+            "fr": "Oui ! Et Noël, c'est dans trois semaines !",
+            "gloss": ["dans trois semaines = in three weeks"],
+            "mood": "sad"
+          },
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais acheter un sapin !", "next": "yes"},
+            {
+              "fr": "Je vais acheter une glace !",
+              "react": {"fr": "Une glace ? Non, un sapin !", "mood": "sad"},
+              "narr": "He needs a tree: un sapin."
+            },
+            {
+              "fr": "Je vais manger un sapin !",
+              "react": {"fr": "Manger un sapin ?", "mood": "scared"},
+              "narr": "Buy, not eat!"
+            }
+          ]
+        },
+        "yes": {
+          "npc": {"fr": "Vous ? C'est vrai ? Oh, merci, Madame !", "gloss": ["c'est vrai = is it true"], "mood": "smile"},
+          "ask": "auto",
+          "next": "money"
+        },
+        "money": {
+          "npc": {"fr": "Voilà cinquante euros. Un sapin pas trop grand, pas trop petit !", "mood": "smile"},
+          "ask": "end"
+        }
+      }
+    },
+    "stall": {
+      "board": "SAPINS",
+      "name": "The tree seller",
+      "who": "seller",
+      "wall": "8fbf7a",
+      "face": {
+        "hair": "33302e",
+        "hairStyle": "short",
+        "hat": "cap",
+        "hatColor": "27774c",
+        "clothes": "7a5226",
+        "beard": "5b3a1e"
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello and say what you want.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur. Je voudrais un sapin.", "next": "big"},
+            {
+              "fr": "Je voudrais un sapin.",
+              "react": {"fr": "Bonjour, Madame. Bonjour !", "mood": "cold"},
+              "narr": "Say Bonjour first."
+            },
+            {
+              "fr": "Bonjour. Je voudrais un banc.",
+              "react": {"fr": "Un banc ? Ici, ce sont des sapins !", "mood": "confused"},
+              "narr": "You want a tree: un sapin."
+            }
+          ]
+        },
+        "big": {
+          "narr": "Look at the tree. Then tell him.",
+          "npc": {"fr": "Celui-ci ? Il a cinq mètres !", "gloss": ["celui-ci = this one"]},
+          "ask": "choice",
+          "options": [
+            {"fr": "Non, il est trop grand.", "next": "small"},
+            {
+              "fr": "Non, il est trop petit.",
+              "react": {"fr": "Petit ? Il est énorme !", "gloss": ["énorme = huge"], "mood": "confused"},
+              "narr": "This tree would not fit through the door of the Ritz."
+            },
+            {
+              "fr": "Parfait !",
+              "react": {"fr": "Et la porte du Ritz ? Elle est petite !", "mood": "confused"},
+              "narr": "It is far too big. Say so."
+            }
+          ],
+          "show": "fir"
+        },
+        "small": {
+          "narr": "And this one?",
+          "npc": {"fr": "Et celui-là ? Il a trente centimètres.", "gloss": ["celui-là = that one"]},
+          "ask": "choice",
+          "options": [
+            {"fr": "Non, il est trop petit.", "next": "ok"},
+            {
+              "fr": "Non, il est trop grand.",
+              "react": {"fr": "Grand ? C'est un sapin pour une souris !", "mood": "smile"},
+              "narr": "It is tiny. Say it is too small."
+            },
+            {
+              "fr": "C'est délicieux !",
+              "react": {"fr": "On ne mange pas les sapins !", "gloss": ["on ne mange pas = we don't eat"], "mood": "confused"},
+              "narr": "It is tiny. Say it is too small."
+            }
+          ]
+        },
+        "ok": {
+          "narr": "And this one?",
+          "npc": {
+            "fr": "Et ce sapin ? Il est grand comme vous.",
+            "gloss": ["grand comme vous = as tall as you"],
+            "mood": "smile"
+          },
+          "ask": "choice",
+          "options": [
+            {"fr": "Oui, il est parfait !", "next": "price"},
+            {
+              "fr": "Non, il est fermé.",
+              "react": {"fr": "Fermé ? Un sapin ?", "mood": "confused"},
+              "narr": "This one is just right."
+            },
+            {
+              "fr": "Non, il est en panne.",
+              "react": {"fr": "Un sapin en panne ? Ha, ha !", "mood": "smile"},
+              "narr": "This one is just right."
+            }
+          ],
+          "show": "fir_star"
+        },
+        "price": {
+          "npc": {"fr": "Quarante-cinq euros, s'il vous plaît.", "gloss": ["quarante-cinq = 45"]},
+          "ask": "pay",
+          "pay": {"amount": 45, "coins": [20, 20, 5, 5, 2]},
+          "wrong": {"fr": "Non, quarante-cinq euros !"},
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Merci ! Attention aux tables !", "mood": "smile"}, "ask": "end"}
+      }
+    }
+  },
+  "walks": {
+    "park": {
+      "tileset": "park",
+      "start": [4, 12],
+      "tip": "Walk through the park. Go up to people and ask them the way.",
+      "map": [
+        "HHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+        "H,,,,,,,,,,,,,,,,,,WWCWW,,,H",
+        "H,t,,,t,,,t,,,t,,,,.....,,tH",
+        "H,,,,,,,,,,,,,,,,,,t.t.t,,,H",
+        "H,,t,,,t,,,t,,,,,,t..t..t,,H",
+        "H.......................,,,H",
+        "H.....,,,,,,.........*..,,tH",
+        "H.....,,t,,,............,,,H",
+        "H..b..,,,,,,..........f.,,,H",
+        "H.............f.........,,tH",
+        "H........................,,H",
+        "H,,,,.....,,,,,.....,,,,,,,H",
+        "H,b,,.....,,t,,.....,,t,,t,H",
+        "HHHHHHHHHHHHHHHHHHHHHHHHHHHH"
+      ],
+      "quest": [
+        {"type": "talk", "npc": "lady", "hint": "Ask the lady the way."},
+        {
+          "type": "reach",
+          "at": [13, 10],
+          "w": 3,
+          "h": 1,
+          "hint": "Go to la fontaine.",
+          "img": "arrow",
+          "who": "hero",
+          "done": {"who": "hero", "fr": "Voilà la fontaine !"}
+        },
+        {"type": "talk", "npc": "boy", "hint": "Ask the boy near le manège."},
+        {
+          "type": "enter",
+          "at": [21, 1],
+          "hint": "Derrière les arbres, à droite.",
+          "who": "hero",
+          "done": {"who": "hero", "fr": "Oh non ! En panne !"},
+          "doneNarr": "The sign on the door says EN PANNE. Out of order! There is a gardener by the trees."
+        },
+        {"type": "talk", "npc": "gardener", "hint": "Ask the gardener."}
+      ],
+      "bump": {"who": "hero", "fr": "Oh, pardon !"},
+      "signs": [{"x": 18.4, "y": 0.9, "text": "TOILETTES", "dir": ""}, {"x": 20.0, "y": 2.15, "text": "EN PANNE", "dir": ""}],
+      "npcs": [
+        {"id": "lady", "x": 8, "y": 10, "look": "shopper_f", "talk": "askLady"},
+        {"id": "boy", "x": 18, "y": 8, "look": "boy", "talk": "askBoy"},
+        {"id": "gardener", "x": 23, "y": 4, "look": "gardener", "talk": "askGardener"},
+        {
+          "id": "merry",
+          "x": 16,
+          "y": 7,
+          "look": "merry",
+          "line": {"who": "boy", "fr": "Le manège ! Un tour, deux tours !", "gloss": ["un tour = one turn"]}
+        },
+        {"id": "sitter", "x": 4, "y": 9, "look": "passer_m", "line": {"who": "gardener", "fr": "Bonjour, Madame."}}
+      ],
+      "movers": [
+        {"look": "pigeon", "path": [[6, 5], [12, 5]], "speed": 16},
+        {"look": "passer_f", "path": [[2, 6], [2, 11]], "speed": 18, "line": {"who": "lady", "fr": "Pardon !"}}
+      ]
+    }
+  },
+  "games": {
+    "tree": {
+      "kind": "tree",
+      "who": "hero",
+      "tip": "You and the tree take two squares. Hold an arrow to walk. Tap Tourner to turn. If people are in the way, say Pardon !",
+      "hint": "Carry the tree to the door of the Ritz.",
+      "found": ["place_mot", "branche"],
+      "tileset": "street",
+      "arrow": "up",
+      "map": [
+        "#########################",
+        "WGWKKWGWWGWWKKWGWWWOWWGWW",
+        "........b................",
+        "...L..........b.....L....",
+        "cTcTcTcTcTc.TcTcTcTcTcTcT",
+        ".........................",
+        "....b.......L......b.....",
+        "cTcT.TcTcTcTcTcT.cTcTcTcT",
+        ".........................",
+        ".....L.....b..........L..",
+        "WGWWGWWGWWGWWGWWGWWGWWGWW"
+      ],
+      "start": [2, 8, 1],
+      "goal": [19, 1],
+      "signs": [{"x": 18.4, "y": -0.1, "text": "RITZ"}],
+      "people": [
+        {"x": 4, "y": 7, "to": [3, 6], "look": "tourist"},
+        {"x": 16, "y": 7, "to": [15, 6], "look": "shopper_f"},
+        {"x": 11, "y": 4, "to": [10, 3], "look": "diner_m"},
+        {"x": 8, "y": 6, "to": [8, 5], "look": "passer_f"},
+        {"x": 16, "y": 3, "to": [17, 2], "look": "bellhop"}
+      ],
+      "pardon": {"fr": "Pardon !"},
+      "okay": {"who": "seller", "fr": "Oh ! Passez, Madame !", "gloss": ["passez = go ahead"]},
+      "noroom": {"fr": "Il n'y a pas de place !", "en": "There is no room!", "gloss": ["la place = the room"]},
+      "done": {"fr": "Et voilà le sapin !"},
+      "doneNarr": "Through the door of the Ritz!"
+    }
+  },
+  "names": {
+    "lady": "A lady",
+    "boy": "A boy",
+    "gardener": "The gardener",
+    "attendant": "The attendant",
+    "manager": "The manager of the Ritz",
+    "seller": "The tree seller",
+    "noisette": "Noisette"
+  }
+}

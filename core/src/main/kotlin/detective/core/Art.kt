@@ -161,14 +161,16 @@ class FaceSpec(
     val skin: Int = 0xFFF2C9A0.toInt(),
     val hair: Int = 0xFF5B3A1E.toInt(),
     val hairStyle: String = "short",   // short, bun, long, bald
-    val hat: String = "none",          // none, cap, beret, fedora
+    val hat: String = "none",          // none, cap, beret, kepi, fedora, hat, santa, helmet
     val hatColor: Int = 0xFF1D2B53.toInt(),
     val clothes: Int = 0xFF1D2B53.toInt(),
     val scarf: Int = 0,                // 0 = no scarf
     val moustache: Boolean = false,
     val glasses: Boolean = false,
     val stripes: Int = 0,              // 0 = plain top; otherwise the colour of the stripes
-    val kind: String = "person"        // person, mouse
+    val kind: String = "person",       // person, mouse, cat
+    val beard: Int = 0,                // 0 = no beard; otherwise its colour
+    val gloves: Int = 0                // 0 = no hands shown; otherwise the colour of two gloved hands
 ) {
     companion object {
         fun from(j: J): FaceSpec {
@@ -188,7 +190,9 @@ class FaceSpec(
                 moustache = j.bool("moustache"),
                 glasses = j.bool("glasses"),
                 stripes = col("stripes", 0),
-                kind = j.str("kind", "person")
+                kind = j.str("kind", "person"),
+                beard = col("beard", 0),
+                gloves = col("gloves", 0)
             )
         }
     }
@@ -361,8 +365,36 @@ object Faces {
         return r.toImg()
     }
 
+    /** The large black cat on the roofs of unit 30. */
+    private fun drawCat(s: FaceSpec, mood: String): Img {
+        val r = Raster(W, H)
+        val cx = 22f
+        val fur = s.skin
+        val furL = mix(fur, 0xFFFFFFFF.toInt(), 0.18f)
+        val pink = 0xFFF2A0B0.toInt()
+        r.ellipse(cx, 50f, 19f, 14f, fur)
+        r.ellipse(cx, 46f, 6f, 8f, furL)
+        // pointed ears
+        for (k in 0 until 14) { val w = 1 + k * 9 / 14; r.rect(9 + (9 - w) / 3, 1 + k, w, 1, fur); r.rect(35 - (9 - w) / 3 - w, 1 + k, w, 1, fur) }
+        for (k in 5 until 12) { val w = 1 + (k - 5) / 2; r.rect(12, 1 + k, w, 1, pink); r.rect(32 - w, 1 + k, w, 1, pink) }
+        r.ellipse(cx, 23f, 15f, 13f, fur)
+        r.ellipse(cx - 3.5f, 30f, 5f, 4f, furL); r.ellipse(cx + 3.5f, 30f, 5f, 4f, furL)
+        val yellow = 0xFFF2D04A.toInt()
+        when (mood) {
+            "busy", "cold" -> { r.rect(12, 22, 6, 2, yellow); r.rect(26, 22, 6, 2, yellow); r.rect(14, 22, 2, 2, INK); r.rect(28, 22, 2, 2, INK) }
+            "smile" -> { r.rect(12, 21, 6, 1, yellow); r.rect(11, 22, 1, 1, yellow); r.rect(18, 22, 1, 1, yellow); r.rect(26, 21, 6, 1, yellow); r.rect(25, 22, 1, 1, yellow); r.rect(32, 22, 1, 1, yellow) }
+            else -> { r.ellipse(15f, 22f, 3.5f, 3f, yellow); r.ellipse(29f, 22f, 3.5f, 3f, yellow); r.rect(14, 19, 2, 6, INK); r.rect(28, 19, 2, 6, INK) }
+        }
+        r.rect(20, 27, 4, 2, pink)
+        if (mood == "talk") r.rect(20, 31, 4, 3, 0xFFB5484D.toInt()) else { r.rect(19, 31, 2, 1, INK); r.rect(23, 31, 2, 1, INK); r.rect(21, 30, 2, 1, INK) }
+        for (k in 0 until 3) { val wy = 28 + k * 2; for (i in 0 until 8) { r.set(12 - i, wy - (k - 1) * i / 3, 0xFFC9CED8.toInt()); r.set(31 + i, wy - (k - 1) * i / 3, 0xFFC9CED8.toInt()) } }
+        r.outline(INK)
+        return r.toImg()
+    }
+
     private fun draw(s: FaceSpec, mood: String): Img {
         if (s.kind == "mouse") return drawMouse(s, mood)
+        if (s.kind == "cat") return drawCat(s, mood)
         val r = Raster(W, H)
         val cx = 22f
         val skinD = shade(s.skin, 0.86f)
@@ -408,6 +440,20 @@ object Faces {
         r.ellipse(cx, 20f, 12f, 14f, s.skin)
         if (feminine) { r.rect(8, 26, 2, 2, 0xFFF2B233.toInt()); r.rect(34, 26, 2, 2, 0xFFF2B233.toInt()) }
 
+        if (s.beard != 0) {
+            // a big beard round the mouth
+            r.ellipse(cx, 32f, 12.5f, 11f, shade(s.beard, 0.88f))
+            r.ellipse(cx, 31f, 11.5f, 10f, s.beard)
+            r.rect(10, 20, 3, 12, s.beard); r.rect(31, 20, 3, 12, s.beard)
+            r.ellipse(cx, 20f, 9.5f, 7f, s.skin)
+            r.ellipse(cx - 5f, 26.5f, 5.5f, 2f, s.beard); r.ellipse(cx + 5f, 26.5f, 5.5f, 2f, s.beard)
+        }
+
+        if (s.gloves != 0) for (gx in intArrayOf(6, 38)) {
+            r.ellipse(gx.toFloat(), 43f, 5f, 5f, s.gloves)
+            r.rect(gx - 4, 38, 8, 2, shade(s.gloves, 0.75f))
+        }
+
         // hair on top
         if (s.hairStyle != "bald") {
             r.ellipse(cx, 11f, 12.5f, 7.5f, s.hair)
@@ -434,6 +480,21 @@ object Faces {
                 r.rect(11, 2, 22, 9, s.hatColor)
                 r.rect(11, 9, 22, 2, 0xFFF2B233.toInt())
                 r.ellipse(cx, 13f, 13f, 2.4f, shade(s.hatColor, 0.6f))
+            }
+            "santa" -> {
+                // a floppy hat with a white band and a white ball
+                r.ellipse(cx, 8f, 12f, 6.5f, s.hatColor)
+                r.ellipse(cx + 8f, 7f, 7f, 5f, s.hatColor)
+                r.ellipse(cx + 14f, 13f, 4f, 6f, shade(s.hatColor, 0.85f))
+                r.rect(9, 11, 27, 4, 0xFFFFFFFF.toInt())
+                r.rect(9, 14, 27, 1, 0xFFD8DBE6.toInt())
+                r.ellipse(37f, 19f, 3.5f, 3.5f, 0xFFFFFFFF.toInt())
+            }
+            "helmet" -> {
+                // a bicycle helmet
+                r.ellipse(cx, 9f, 14f, 8f, s.hatColor)
+                r.rect(9, 12, 26, 2, shade(s.hatColor, 0.7f))
+                r.rect(14, 4, 3, 6, 0xFFFFFFFF.toInt()); r.rect(21, 3, 3, 7, 0xFFFFFFFF.toInt()); r.rect(28, 4, 3, 6, 0xFFFFFFFF.toInt())
             }
             "fedora", "hat" -> {
                 r.ellipse(cx, 7f, 10f, 6f, s.hatColor)

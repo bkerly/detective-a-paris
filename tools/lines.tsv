@@ -1727,3 +1727,1401 @@ siwis	À droite !
 siwis	Tout droit !
 tom_low	Oh là là, on l'a perdue ! Je fais le tour.
 tom_low	Regardez, Madame ! La police !
+siwis	le jardin
+siwis	le banc
+siwis	l'arbre
+siwis	la fontaine
+siwis	le manège
+siwis	C'est urgent !
+siwis	la pièce
+siwis	la monnaie
+siwis	payer
+siwis	libre
+siwis	occupé
+siwis	le sapin
+siwis	J'ai entendu
+siwis	la branche
+siwis	la place
+siwis	Le banc est près de la fontaine.
+siwis	Pour aller aux toilettes, s'il vous plaît ?
+siwis	Les toilettes sont en panne.
+siwis	Les toilettes sont libres.
+siwis	Il n'y a pas de sapin au Ritz.
+siwis	J'ai entendu le directeur.
+tom_high	Il est parfait ! Merci, Madame !
+tom_high	Madame ! L'étoile ! Il n'y a plus d'étoile !
+siwis_high	Bonjour ! Je m'appelle Noisette.
+siwis_low	Au revoir ?
+siwis	Au revoir, Madame.
+siwis_low	Bonjour, Madame.
+siwis_low	Les toilettes ? Allez à la fontaine. Puis demandez au garçon, près du manège.
+siwis_low	Bonne journée !
+siwis_high	Bonsoir ? C'est le matin !
+siwis_high	Oui… Bonjour, Madame ?
+siwis	Le manège !
+siwis_high	Un tour, deux tours, trois tours !
+siwis	Où sont les toilettes ? C'est urgent !
+siwis_high	Le musée ? Là-bas. Il est très grand.
+siwis	Où est le musée ?
+siwis_high	Une glace ? En décembre ?
+siwis_high	Bonjour, Madame.
+siwis_high	Oh ! Derrière les arbres, à droite. Vite, vite !
+siwis_high	Vite, Madame !
+tom_low	Bonjour d'abord, Madame !
+siwis	C'est en panne !
+tom_low	Merci ? Pour quoi ?
+siwis	Les toilettes sont en panne !
+tom_low	Oui, je suis désolé. C'est la glace dans les tuyaux.
+siwis	Pour aller à d'autres toilettes ?
+tom_low	C'est gratuit. Mais c'est en panne.
+tom_low	Oui… Mais… C'est urgent, non ?
+siwis	Vous aimez le manège ?
+tom_low	Prenez la rue, tout droit, jusqu'à la Madeleine. Les toilettes sont sous la place.
+tom_low	C'est deux euros. Bonne chance !
+siwis	C'est très, très urgent !
+siwis	Je suis détective. Voilà une pièce !
+siwis_low	Un… deux… trois… quatre…
+siwis_low	C'est ici, Madame !
+siwis	C'est où ?
+siwis_low	C'est moi !
+siwis	C'est qui ?
+siwis_low	Oui, Madame ?
+siwis_low	C'est deux euros.
+siwis_low	Non, deux euros !
+siwis_low	Merci. La porte à gauche est occupée. La porte à droite est libre.
+siwis_low	Voilà ! Bonne journée, Madame !
+tom_high	Allô ? Oui, c'est le directeur du Ritz.
+tom_high	C'est terrible ! Il n'y a pas de sapin au Ritz ! Pas de sapin !
+tom_high	Le camion des sapins est en panne. Noël sans sapin ! Oh, mon Dieu !
+tom_high	Au revoir. Je suis très triste.
+tom_high	Bonsoir ? Non, c'est le matin…
+tom_high	Pardon ?
+siwis	Joyeux… euh…
+tom_high	Bonjour, Madame. Je suis triste.
+siwis	J'ai entendu : il n'y a pas de sapin au Ritz.
+siwis	Je vais acheter un sapin !
+tom_high	Une glace ? Non, un sapin !
+siwis	Je vais acheter une glace !
+tom_high	Manger un sapin ?
+siwis	Je vais manger un sapin !
+tom_high	Oui ! Et Noël, c'est dans trois semaines !
+tom_high	Vous ? C'est vrai ? Oh, merci, Madame !
+tom_high	Voilà cinquante euros. Un sapin pas trop grand, pas trop petit !
+siwis	Bonjour, Monsieur. Je voudrais un sapin.
+tom	Bonjour, Madame. Bonjour !
+siwis	Je voudrais un sapin.
+tom	Un banc ? Ici, ce sont des sapins !
+siwis	Bonjour. Je voudrais un banc.
+siwis	Non, il est trop grand.
+tom	Petit ? Il est énorme !
+siwis	Non, il est trop petit.
+tom	Et la porte du Ritz ? Elle est petite !
+tom	Celui-ci ? Il a cinq mètres !
+tom	Grand ? C'est un sapin pour une souris !
+tom	On ne mange pas les sapins !
+tom	Et celui-là ? Il a trente centimètres.
+siwis	Oui, il est parfait !
+tom	Fermé ? Un sapin ?
+siwis	Non, il est fermé.
+tom	Un sapin en panne ? Ha, ha !
+siwis	Non, il est en panne.
+tom	Et ce sapin ? Il est grand comme vous.
+tom	Quarante-cinq euros, s'il vous plaît.
+tom	Non, quarante-cinq euros !
+tom	Merci ! Attention aux tables !
+siwis_high	Le manège ! Un tour, deux tours !
+siwis_low	Pardon !
+siwis	Voilà la fontaine !
+siwis	Oh non ! En panne !
+siwis	Oh, pardon !
+tom	Oh ! Passez, Madame !
+siwis	Il n'y a pas de place !
+siwis	Et voilà le sapin !
+siwis	la lettre
+siwis	l'enveloppe
+siwis	le timbre
+siwis	l'adresse
+siwis	Cher Père Noël
+siwis	J'ai été sage.
+siwis	le jouet
+siwis	la poste
+siwis	la factrice
+siwis	la boîte aux lettres
+siwis	envoyer
+siwis	Il manque
+siwis	la noix
+siwis	J'ai perdu
+siwis	sous les toits
+siwis	le troisième étage
+siwis	Le timbre est sur l'enveloppe.
+siwis	Je voudrais un jouet, s'il vous plaît.
+siwis	Je voudrais envoyer une lettre.
+siwis	Il manque un sac !
+siwis	J'ai perdu l'adresse.
+siwis_high	Je veux écrire une lettre !
+siwis_low	Merci, Madame ! Lisez bien l'adresse !
+siwis	Il n'y a pas de roi à Paris…
+siwis_high	Bonjour ! Je veux écrire au Père Noël. Vous aidez ?
+siwis	Cher Père Noël,
+siwis_high	Non ! Je n'ai pas perdu !
+siwis	J'ai perdu.
+siwis_high	Un peu… Mais pas dans la lettre !
+siwis_high	Ooh ! Et après ?
+siwis	Je voudrais un petit vélo.
+siwis	Je voudrais un livre.
+siwis	Je voudrais une écharpe rouge.
+siwis_high	J'ai été sage ! Oui ! Et maintenant, un jouet ?
+siwis_high	Un petit vélo ! Oh oui ! Pour aller très vite !
+siwis_high	Un livre ! Oh oui ! Avec des chats gentils !
+siwis_high	Une écharpe rouge ! Oh oui ! J'ai froid !
+siwis	Merci, Père Noël !
+siwis_high	Voilà la lettre ! Et maintenant ?
+siwis_high	Non, pas ça !
+siwis_high	L'enveloppe ! Et il manque… ?
+siwis_high	Le timbre ! Merci ! À la poste, vite !
+siwis	Je voudrais envoyer une lettre !
+siwis	C'est pour le Père Noël !
+siwis	Je suis détective. Il y a un problème ?
+tom_high	Cent un timbres… cent deux timbres… Chute !
+tom_high	Le Père Noël ? Oh, Madame… J'ai perdu un sac ! Un sac de lettres pour le Père Noël !
+tom_high	La noix ? Elle n'est pas à moi !
+tom_high	Ce n'est pas une personne…
+siwis	Qui est-ce ?
+tom_high	Ici, il y a une petite chose…
+tom_high	C'est une noix. Avec un papier en or. Mais il n'y a pas de mots…
+siwis	Qui était ici ?
+tom_high	Le chat ? Quel chat ?
+siwis	Où était le chat ?
+tom_high	Je ne sais pas !
+siwis	Pourquoi une noix ?
+tom_high	Un homme en rouge, avec une barbe blanche !
+siwis	Je peux aider ?
+tom_high	Dormir ? Non ! Il y a trop de lettres !
+siwis	Je peux dormir ici ?
+tom_high	Non ! C'est important !
+siwis	Je peux manger la noix ?
+tom_high	Et il y a six lettres ici. Et il manque une factrice !
+tom_high	Oh oui, merci ! Voilà six lettres !
+siwis	Non, ce n'est pas ici.
+siwis	Cinq lettres ! Et la sixième ?
+siwis	Madame Petit, douze, rue de la Paix, premier étage.
+siwis_low	Une lettre ! Merci, Madame !
+siwis	Monsieur Max, six, rue du Chat, troisième étage.
+tom	Pour moi ? Merci beaucoup !
+siwis	Monsieur Blanc, quinze, quai du Louvre, rez-de-chaussée.
+tom_low	Ah ! Enfin ! Bonne journée !
+siwis	Léa Moreau, quarante-deux, rue des Bons-Enfants.
+tom_low	Léa ? Elle est au quatrième étage !
+siwis_high	C'est du Père Noël ? Oh, merci !
+siwis	Madame Duval, trente et un, rue Saint-Honoré.
+tom	Madame Duval ? Au deuxième étage. Elle danse !
+siwis_low	Plié ! Une lettre ! Merci !
+siwis	la barbe
+siwis	la hotte
+siwis	les bottes
+siwis	la ceinture
+siwis	le bonnet
+siwis	les gants
+siwis	J'ai vu
+siwis	le grand magasin
+siwis	la vitrine
+siwis	le rayon des jouets
+siwis	l'escalier roulant
+siwis	hier
+siwis	J'étais à
+siwis	le lutin
+siwis	le rayon des livres
+siwis	Il a une barbe blanche.
+siwis	J'ai vu un homme en rouge.
+siwis	Il porte des gants verts.
+siwis	Le rayon des jouets est au troisième étage.
+siwis	Hier, j'étais à la poste.
+siwis	J'étais ici.
+siwis	Oh là là…
+siwis	Attendez, Monsieur !
+tom_low	Bonjour.
+tom_low	J'étais à la poste pour mes lettres. Mais il manque un sac !
+siwis	Je vais trouver les lettres !
+siwis	S'il vous plaît, j'ai une question !
+siwis	Je cherche un homme en rouge !
+tom_low	Où est mon gant ? Où est le petit garçon ?
+tom_low	Un homme en rouge ? Il y a dix hommes en rouge ici ! Ce sont des lutins du Père Noël.
+siwis	Je peux parler aux lutins ?
+tom_low	Manger ? Oh, mon Dieu !
+siwis	Je peux manger les lutins ?
+tom_low	Quelle robe ?
+siwis	Je peux essayer la robe ?
+tom_low	Oui, oui. Mais vite ! C'est Noël !
+siwis	Bonjour. Où étiez-vous hier ?
+tom_high	Demain ? Je ne sais pas encore !
+siwis	Bonjour. Où êtes-vous demain ?
+tom_high	Bonjour d'abord ! Ho, ho !
+siwis	Où étiez-vous hier ?
+tom_high	Ho, ho, ho !
+tom_high	Hier ? J'étais ici, au rayon des jouets.
+tom_high	Joyeux Noël ! Ho, ho !
+tom	Bonjour, Madame !
+tom	J'étais ici aussi. Au premier étage, avec les livres.
+siwis	Vous portez des gants blancs.
+tom	Verts ? Non. Regardez !
+siwis	Vous portez des gants verts.
+tom	Une robe ? C'est un manteau !
+siwis	Vous portez une robe.
+tom	Oui ! Des gants verts ? Demandez là-bas !
+siwis	Bonjour, Monsieur. Où étiez-vous hier ?
+tom_low	Ils ne sont pas à vendre !
+siwis	Bonjour. C'est combien, les gants ?
+tom_low	Moi ? Oh non, Madame.
+tom_low	Hier ? J'étais à la poste.
+siwis	Pourquoi étiez-vous à la poste ?
+tom_low	Le vingt-cinq décembre ! Tout le monde sait ça !
+siwis	Quand est-ce, Noël ?
+tom_low	Bien, merci. Très occupé !
+tom_low	Pour… Pardon, Madame. Je suis en retard !
+siwis	Il porte un manteau bleu.
+siwis	Il porte un manteau rouge.
+siwis	Il porte un manteau vert.
+siwis	Il a une barbe noire.
+siwis	Il a une barbe rousse.
+siwis	Il porte un bonnet jaune.
+siwis	Il porte un bonnet rouge.
+siwis	Il porte un bonnet noir.
+tom	J'ai vu un homme en rouge !
+siwis_low	J'ai vu un homme en rouge aussi !
+siwis	Il porte des gants blancs !
+siwis	Il porte des gants verts !
+siwis	Il porte des gants jaunes !
+siwis_high	Il porte des gants verts !
+siwis_low	Non, pas ça !
+siwis_low	Oui ! C'est lui !
+tom_high	Ho, ho ! Ce n'est pas moi !
+siwis_high	Non, pas cet étage !
+siwis	Où est l'homme aux gants verts ?
+siwis_high	Il est au premier étage, au rayon des livres !
+siwis	Des gants verts ! Pas une écharpe verte !
+siwis_low	Il est au deuxième étage. Vite, l'escalier roulant !
+siwis	Des gants verts ! Pas des bottes vertes, pas un bonnet vert !
+tom_high	Il est au troisième étage, avec les jouets !
+siwis	Le voilà ! Attendez, Monsieur !
+siwis	la guirlande
+siwis	l'étoile
+siwis	la bougie
+siwis	le ruban
+siwis	accrocher
+siwis	la liste
+siwis	moins cher
+siwis	Je prends
+siwis	J'ai acheté
+siwis	le pain d'épices
+siwis	les marrons chauds
+siwis	le santon
+siwis	la lanterne
+siwis	On a volé
+siwis	la neige
+siwis	la luge
+siwis	L'étoile est en haut.
+siwis	Je vais accrocher la guirlande.
+siwis	Trois boules rouges, s'il vous plaît.
+siwis	Je prends le ruban.
+siwis	J'ai acheté les boules.
+siwis	très cher
+siwis	On a volé ma lanterne !
+tom_high	Il faut une étoile, des boules, des bougies !
+siwis	J'ai acheté les boules, l'étoile, la guirlande… C'est fini !
+siwis	Bonjour, Madame ! Je voudrais des boules.
+siwis_low	On dit bonjour, Madame.
+siwis	Des boules !
+siwis_low	Des bus ? Au marché ?
+siwis	Bonjour ! Je voudrais des bus.
+siwis_low	Entrez, entrez !
+siwis	Trois boules rouges.
+siwis_low	Treize ? Oh là là ! Pour un petit sapin ?
+siwis	Treize boules rouges.
+siwis_low	Les bleues ? Et la liste ?
+siwis	Trois boules bleues.
+siwis_low	Bonjour ! Combien ? De quelle couleur ?
+siwis_low	Et maintenant, le petit sapin ! L'étoile ? En haut !
+siwis_low	La guirlande ? Au milieu !
+siwis_low	Et les boules ? En bas !
+siwis	Une bougie ? Oui, merci !
+siwis_low	Non, ce n'est pas un ruban !
+siwis	Un ruban ? Oui, merci !
+siwis_low	Un poisson ? Ha, ha !
+siwis	Un poisson ? Non, merci !
+siwis_low	Et ça ? C'est un cadeau.
+siwis_low	Revenez avec la liste ! Bonne journée !
+siwis	Des marrons, s'il vous plaît !
+siwis	Je prends les marrons !
+siwis	Je cherche un voleur !
+tom_low	Marrons chauds ! Pas de questions ! Marrons chauds !
+tom_low	Ah, une cliente ! Quatre euros.
+tom_low	Non, quatre euros !
+tom_low	Un voleur ? Oui, oui. Parlez à la dame des santons. On a volé un santon !
+tom_low	Attention, les marrons sont chauds !
+siwis	Bonjour ! C'est combien, le pain d'épices ?
+tom	Ici ! Devant vous !
+siwis	Bonjour ! C'est où, le pain ?
+tom	Ah non, pas encore !
+siwis	Bonjour ! J'ai acheté le pain d'épices.
+tom	Goûtez ! Goûtez !
+tom	Dix euros, Madame !
+siwis_high	Ici, c'est six euros !
+siwis	Six euros ? C'est moins cher ! Je prends ça.
+tom	Euh… Dix, c'est plus que six.
+siwis	Dix euros ? C'est moins cher ! Je prends ça.
+tom	Oh… Et mon pain d'épices ?
+siwis	C'est très cher. Je pars.
+siwis_high	Le petit pain d'épices, six euros.
+siwis_high	Merci, Madame ! Il est délicieux !
+siwis	Bonjour. Pourquoi êtes-vous triste ?
+tom	Je ne suis pas petit !
+siwis	Bonjour. Pourquoi êtes-vous petit ?
+tom	Quelle lanterne ? Il n'y a plus de lanterne !
+siwis	Bonjour. Je prends la lanterne !
+tom	On a volé ma lanterne ! Ma belle lanterne rouge !
+siwis	Il y a un petit cadeau ?
+tom	Un gâteau ? Non !
+siwis	Il y a un petit gâteau ?
+tom	Oui, là-bas. Pourquoi ?
+siwis	Il y a un grand sapin ?
+tom	Oui ! Un ruban, dans un papier en or. C'est bizarre !
+siwis_low	Moi aussi ! On a volé mon santon ! Et voilà : une pièce.
+siwis	Je peux avoir les papiers, s'il vous plaît ?
+tom	Ma barbe ? Non !
+siwis	Je peux avoir la barbe, s'il vous plaît ?
+tom	Euh… Il fait froid, oui.
+siwis	Je peux avoir froid ?
+tom	Les papiers ? Oui, voilà. Trouvez ma lanterne !
+siwis	Ce n'est pas sur la liste !
+siwis	Non, je l'ai déjà !
+siwis	J'ai les bras pleins !
+siwis	Je n'ai pas assez d'argent !
+siwis	Je rends ça. Pardon !
+tom_low	La liste est finie ! Bravo, Madame !
+siwis	Je prends les boules rouges.
+siwis	Je prends les boules bleues.
+siwis	Je prends l'étoile.
+siwis	Je prends la guirlande.
+siwis	Je prends le bonnet.
+siwis	Je prends les bougies.
+siwis	Je prends la lampe.
+siwis	Je prends le ruban rouge.
+siwis	Je prends le ruban bleu.
+siwis	Je prends le pain d'épices.
+siwis	Je prends les marrons.
+siwis	Je prends un chocolat chaud.
+siwis	Je prends l'orange.
+siwis	l'espion, l'espionne
+siwis	la loupe
+siwis	les jumelles
+siwis	l'appareil photo
+siwis	le déguisement
+siwis	Vous avez ?
+siwis	la papeterie
+siwis	le papier à lettres
+siwis	le stylo
+siwis	l'encre invisible
+siwis	la lumière
+siwis	C'est pour offrir ?
+siwis	J'ai pris
+siwis	J'ai choisi
+siwis	la glace
+siwis	les traces
+siwis	L'espion a des jumelles.
+siwis	l'espion
+siwis	Je cherche un cadeau.
+siwis	Vous avez des jumelles ?
+siwis	Vous avez des stylos ?
+siwis	Vous aimez les stylos ?
+siwis	Où sont mes stylos ?
+siwis	Le stylo est sur le papier.
+siwis	à la papeterie
+siwis	à la librairie
+siwis	à la poste
+siwis	J'ai pris l'étoile. Pardon !
+siwis	J'ai choisi les stylos.
+siwis	Oui !
+siwis	Au revoir.
+siwis	De l'encre invisible !
+siwis_low	On a volé une bouteille d'encre ! Et la bouteille coule !
+siwis	Bonjour ! Je cherche un cadeau pour un espion.
+siwis_high	Un poisson ? Ici, ce sont des jouets !
+siwis	Bonjour ! Je cherche un poisson.
+siwis_high	Bonjour, Madame !
+siwis_high	Pouet, pouet !
+siwis_high	Un espion ? J'ai une loupe ! Regardez !
+siwis_high	Oh… Avec cette loupe, tout est plus petit.
+siwis	Non, merci. Au revoir !
+siwis_high	C'est vrai ? Mais elle ne marche pas !
+siwis	Je prends la loupe !
+siwis_high	Quoi ? Où ?
+siwis_high	Au revoir ! Pouet !
+tom_low	Oui ? Je vous vois très bien.
+siwis	Bonjour, Monsieur. Vous avez des jumelles ?
+tom_low	Des jumelles ? Bien sûr ! Voilà. C'est cinq cents euros.
+siwis	Oh ! C'est très cher !
+tom_low	Moins cher ? Non, non…
+siwis	Oh ! C'est moins cher !
+tom_low	On ne mange pas les jumelles.
+siwis	Oh ! C'est délicieux !
+tom_low	Oui. Mais on voit la lune !
+siwis	Bonjour ! Vous avez un déguisement d'espion ?
+tom_high	Oui, il dort. Mais il n'est pas à vendre !
+siwis	Bonjour ! Vous avez un chat ?
+tom_high	Moi ? Chute !
+siwis	Bonsoir ! Vous êtes un espion ?
+tom_high	Bienvenue ! Roi ? Reine ? Fromage ?
+tom_high	Oui ! J'ai une belle moustache !
+siwis	Non, merci. Il a une moustache !
+tom_high	Ah bon ? Vous êtes sûre ?
+siwis	Oui ! Il n'a pas de moustache !
+tom_high	Une barbe ? Vous êtes sûre ?
+siwis	Non, merci. Il a une barbe !
+tom_high	Alors, deux moustaches ? Non ? Au revoir !
+siwis	Vous avez un cadeau pour un espion ?
+siwis	C'est pour un très bon espion !
+siwis	Je suis détective à Paris !
+siwis_low	Ici, je n'ai pas de secrets. Au revoir.
+siwis_low	Pour un espion ? Ah ! Voilà : du papier à lettres et deux stylos.
+siwis_low	Ces stylos ont une encre invisible. Avec cette lampe, on voit les mots.
+siwis	Je peux essayer la lampe ?
+siwis_low	Non, Madame.
+siwis	Je peux manger la lampe ?
+siwis_low	Non ! Il n'y a qu'une lampe !
+siwis	Je peux perdre la lampe ?
+siwis_low	Bien sûr. Vous avez un papier ?
+siwis_low	Regardez, des mots ! Lisez !
+siwis_low	Et le deuxième papier ?
+siwis_low	Et les deux autres ?
+siwis	Qui est L ?
+siwis_low	M ? Non. Regardez la lettre.
+siwis	Qui est M ?
+siwis_low	Sur le papier ! Mais qui est-ce ?
+siwis	Où est L ?
+siwis_low	Je ne sais pas. Un voleur très poli !
+siwis_low	Alors, Madame ?
+siwis	J'ai choisi le papier et les stylos.
+siwis_low	Très bien. Trente-huit euros.
+siwis_low	Non, trente-huit euros !
+siwis	Oui, c'est pour offrir.
+siwis_low	Du papier ? Bon appétit !
+siwis	Non, c'est pour manger.
+siwis_low	Pour dormir ? Un stylo ?
+siwis	Oui, c'est pour dormir.
+siwis_low	C'est pour offrir ?
+siwis_low	Voilà, un beau paquet ! Oh… Mon encre ! Où est mon encre ?
+siwis	Non, c'est un chat !
+siwis	Non, c'est un pigeon !
+siwis	Encore des gouttes !
+siwis	La porte de la boulangerie !
+siwis	le gâteau
+siwis	la bûche de Noël
+siwis	le chocolat
+siwis	la crème
+siwis	la clochette
+siwis	le piège
+siwis	Il a pris
+siwis	le toit
+siwis	la cheminée
+siwis	la fenêtre
+siwis	l'échelle
+siwis	J'entends
+siwis	Il est parti par là.
+siwis	la lune
+siwis	le grenier
+siwis	La bûche est délicieuse.
+siwis	Il a pris mon gâteau !
+siwis	D'abord le gâteau, puis la clochette.
+siwis	Le chat est près de la cheminée.
+siwis	J'entends une clochette.
+siwis	J'ai entendu une clochette.
+tom_low	Ma bûche ! Ma plus belle bûche !
+siwis	J'entends la clochette !
+tom_low	Cher Père Noël, j'ai été sage…
+siwis	Bonjour, Monsieur. Qu'est-ce qu'il a pris ?
+tom_low	Du pain ? Maintenant ? Oh, Madame…
+siwis	Bonjour, Monsieur. Je voudrais du pain.
+tom_low	La poste ? Et ma bûche ?
+siwis	Bonsoir ! Où est la poste ?
+tom_low	Il a pris ma bûche de Noël ! Au chocolat, avec de la crème !
+siwis	un petit cadeau
+tom_low	L'étoile ?
+tom_low	La noix ?
+tom_low	Les lettres ?
+tom_low	Le ruban ?
+tom_low	La lanterne ?
+tom_low	La bûche ?
+tom_low	Vous avez des indices ? Regardez bien !
+tom_low	Non, regardez votre carnet !
+siwis	Quelqu'un prépare Noël !
+tom_low	Avec une étoile et une bûche ?
+siwis	Quelqu'un prépare une voiture !
+tom_low	Aux pieds ? Et l'étoile ?
+siwis	Quelqu'un a froid aux pieds !
+tom_low	Une étoile, des lettres, une lanterne, un gâteau… Pourquoi ?
+siwis	On met un gâteau à la fenêtre.
+siwis	On accroche une clochette.
+siwis	On attend. Chut !
+tom_low	Noël ! Bien sûr ! Et votre plan ?
+tom_low	Un piège ! J'ai une autre bûche. Vite !
+siwis	Bonsoir, Monsieur le chat !
+siwis	J'ai de la crème pour vous !
+siwis	Je suis détective. Je cherche un gâteau !
+tom_low	Miaou. Je dors. Revenez demain.
+tom_low	De la crème ? Ah. Bonsoir, Madame.
+tom_low	Non. La crème !
+tom_low	J'ai vu un gâteau. Il est parti par là, vers la lumière.
+siwis	les deux cheminées
+siwis	la petite fenêtre
+tom_low	D'abord, passez deux cheminées. Puis montez l'échelle. Après, allez à la petite fenêtre.
+tom_low	Bonne nuit, Madame. Mmm… la crème…
+siwis	Je saute !
+tom_low	Non, elle est loin !
+tom_low	Oups ! Doucement !
+tom_low	Montez l'échelle !
+tom_low	La petite fenêtre, avec la lumière !
+siwis	J'entends une voix…
+siwis	la famille
+siwis	la mère
+siwis	le père
+siwis	le frère
+siwis	la sœur
+siwis	les enfants
+siwis	ensemble
+siwis	le premier Noël
+siwis	rendre
+siwis	J'ai rendu
+siwis	partager
+siwis	le réveillon
+siwis	la figue
+siwis	la datte
+siwis	l'orange
+siwis	le nougat
+siwis	les treize desserts
+siwis	l'histoire
+siwis	La mère et les enfants.
+siwis	sœur
+siwis	frère
+siwis	père
+siwis	C'est leur premier Noël.
+siwis	Ils ont peur la nuit.
+siwis	J'ai rendu l'étoile.
+siwis	On partage les desserts.
+tom	De l'encre invisible ! Oh, Madame… Merci !
+tom_low	Bonsoir ! J'entends que mes lettres sont ici !
+siwis_high	Joyeux Noël !
+siwis	Bonsoir, Monsieur Loir.
+tom_low	Bonjour ? Il fait nuit !
+siwis	Bonjour, Monsieur Loir.
+tom_low	Chute ! Les petits ont peur !
+siwis	Pourquoi avez-vous pris l'étoile ?
+tom_low	Le métro ? Jamais !
+siwis	Quand avez-vous pris le métro ?
+tom_low	Le musée ? À cette heure ?
+tom_low	Bonsoir, Madame la détective. Oh là là…
+tom_low	Pour les enfants. C'est leur premier Noël.
+siwis	les parents
+tom_low	Voilà Mimi. C'est la mère.
+tom_low	Voilà Titi. C'est le petit frère.
+tom_low	Voilà Gaston. C'est le père.
+tom_low	Voilà Lili. C'est la petite sœur.
+tom_low	Voilà ma famille ! Écoutez bien.
+tom_low	Non, écoutez bien !
+tom_low	Et j'ai pris la lanterne, parce qu'ils ont peur la nuit.
+tom_low	Et les lettres ? Ce sont des histoires. Une par nuit.
+tom_low	Vous êtes fâchée ?
+siwis	Il faut rendre la lanterne.
+tom_low	Oui… Vous avez raison.
+siwis	S'il vous plaît, Monsieur Loir !
+siwis	Il faut dire : je suis désolé !
+siwis	Je suis votre amie !
+tom_low	Désolé ? Moi ? Jamais ! Un roi n'est pas désolé !
+siwis	J'ai pris votre lanterne.
+tom_low	J'ai vu… Non. Je l'ai prise.
+siwis	J'ai vu votre lanterne.
+tom_low	Mangé ? Une lanterne ?
+siwis	J'ai mangé votre lanterne.
+tom_low	Bon. Qu'est-ce que je dis ?
+tom_low	Délicieux ? Oui, un peu…
+siwis	Je suis délicieux.
+tom_low	Oui ! Je suis le roi !
+siwis	Je suis le roi.
+tom_low	J'ai pris votre lanterne. Oui. Et après ?
+tom_low	J'ai pris votre lanterne. Je suis… je suis… désolé !
+siwis	Bravo ! C'est parfait !
+tom_low	Oh… C'est trop difficile !
+siwis	Zut ! C'est mauvais !
+tom_low	Pardon… désolé… Oh ! Encore !
+siwis	Chute ! C'est la nuit !
+tom_low	Ce n'est pas si difficile ! Allons-y !
+siwis_high	Non, ce n'est pas ça !
+tom_high	Mon sapin est triste. Il n'y a pas d'étoile en haut.
+tom_low	J'ai pris votre étoile. Je suis désolé.
+tom_high	L'étoile ! Merci ! Voilà une orange et des dattes.
+tom_high	Un sac de lettres ! J'ai perdu un sac de lettres !
+tom_low	J'ai pris vos lettres. Je suis désolé.
+tom_high	Mes lettres ! Voilà des noix et des figues !
+tom	La nuit est noire. Où est ma lumière ?
+tom_low	J'ai pris votre lanterne. Je suis désolé.
+tom	Ma lanterne ! Tenez : du nougat et du chocolat.
+siwis_low	Il manque un petit santon dans mon village.
+tom_low	J'ai pris votre santon. Je suis désolé.
+siwis_low	C'est gentil ! Voilà une pomme et une poire.
+siwis_low	Je ne peux plus écrire mes secrets !
+tom_low	J'ai pris votre encre. Je suis désolé.
+siwis_low	Merci ! Voilà du pain d'épices et des marrons.
+tom_low	Il a pris deux bûches ! Deux !
+tom_low	J'ai pris votre bûche. Et… l'autre est mangée. Désolé !
+tom_low	Ha ! Alors, on partage ! Et voilà des croissants.
+tom_low	Et treize : mon meilleur brie !
+siwis	Joyeux Noël !
+siwis	Bonne année !
+siwis	Bonne santé !
+siwis	janvier
+siwis	décembre
+siwis	le jour de l'An
+siwis	À vous aussi !
+siwis	la galette des rois
+siwis	la part
+siwis	la fève
+siwis	la couronne
+siwis	C'est pour qui ?
+siwis	J'ai trouvé
+siwis	J'ai gagné !
+siwis	l'Épiphanie
+siwis	la nappe
+siwis	Bonne année, et bonne santé !
+siwis	Noël est en décembre.
+siwis	La fève est dans la galette.
+siwis	C'est pour le roi !
+siwis	J'ai trouvé la fève !
+tom_high	Un roi ? Dans un gâteau ? Non, non et non !
+tom_low	J'ai trouvé la fève ! J'ai gagné !
+siwis_low	Vive le roi !
+siwis	Bonjour, Georges ! Bonne année !
+tom_high	Joyeux Noël ? C'est trop tard !
+siwis	Bonjour, Georges ! Joyeux Noël !
+tom_high	Bonjour d'abord, Madame !
+siwis	Bonne année, Georges !
+tom_high	Toc, toc, toc !
+tom_high	À vous aussi ! Et bonne santé !
+siwis	Merci ! À vous aussi, bonne santé !
+tom_high	Au revoir ? Mais j'ai faim !
+siwis	Non merci. Au revoir !
+tom_high	Rien ! C'est un cadeau !
+tom_high	Voilà un petit brie. Pour vous !
+tom_high	Où est la galette ? Mmm !
+siwis	Bonjour ! Bonne année et bonne santé !
+siwis_low	À vous aussi ! Mon anniversaire est en janvier aussi : le douze.
+siwis_low	On joue à la pétanque après ?
+siwis_high	Madame ! Madame ! Le Père Noël a lu ma lettre !
+siwis	Tu as le cadeau ?
+siwis_high	Non ! Elle est sur la table !
+siwis	Tu as la galette ?
+siwis_high	Un train ? Non, j'ai une couronne… demain !
+siwis	Tu as le train ?
+siwis_high	Oui ! Dans ma chaussure ! Il est parfait !
+siwis	Bonne année, Noisette !
+siwis_high	Pas encore ! Après !
+siwis	Bon appétit, Noisette !
+siwis_high	La nuit ? Non, je veux la galette !
+siwis	Bonne nuit, Noisette !
+siwis_high	À vous aussi, Madame !
+siwis	Bonjour ! Bonne année !
+siwis	Une petite part, s'il vous plaît ?
+siwis	C'est pour tout le monde !
+siwis	Je suis une amie des souris !
+tom_high	Pas de roi ! C'est la galette de l'égalité !
+siwis	Tout le monde peut trouver la fève !
+tom_high	Quoi ? À bas le roi !
+siwis	Le roi mange toute la galette !
+tom_high	Pas de fève ? Alors, pourquoi une galette ?
+siwis	Il n'y a pas de fève !
+tom_high	Et le roi, alors ?
+siwis	Tout le monde peut être roi ou reine !
+tom_high	Les chats ?! Au secours !
+siwis	Seulement les chats peuvent être rois !
+tom_high	Oui ! Mais… et la couronne ?
+siwis	Personne ne peut être roi !
+tom_high	Tout le monde ? Même moi ?
+siwis	Pour un jour seulement.
+tom_high	Cent ans ? La révolution !
+siwis	Pour cent ans !
+tom_high	On ne paie pas ! C'est l'égalité !
+siwis	Pour deux euros !
+tom_high	Et… pour combien de jours ?
+tom_high	Un jour… Bon. D'accord. Une grande part, s'il vous plaît !
+tom_low	Non ! Regardez les chaussures !
+siwis	C'est pour Monsieur Noir !
+siwis	C'est pour Georges !
+siwis	C'est pour Madame Martin !
+siwis	C'est pour le roi Loir !
+siwis	C'est pour Paul !
+siwis	C'est pour Noisette !
+siwis	C'est pour le boulanger !
+siwis	C'est pour Rongespierre !
+tom_low	C'est pour qui ?
+tom_low	Et cette part, c'est pour qui ?
+tom_high	Moi ! J'ai des chaussures bleues !
+tom_low	Et cette part ?
+tom_low	Et moi ? J'ai des chaussures grises.
+tom_low	Une grande part ! C'est pour qui ?
+tom_low	La plus grande part ! J'ai des chaussures jaunes !
+tom_low	Tout le monde a une part ! Bon appétit !
+siwis	la banane
+siwis	la fraise
+siwis	la pomme
+siwis	la poire
+siwis	le citron
+siwis	la cerise
+siwis	la pâte à tartiner
+siwis	Je vais prendre
+siwis	coûter
+siwis	trop cher
+siwis	gratuit
+siwis	la facture
+siwis	travailler
+siwis	une enquête
+siwis	chercher
+siwis	le chien
+siwis	la poêle
+siwis	Une pomme et une poire.
+siwis	Je vais prendre une crêpe à la banane.
+siwis	Avec de la pâte à tartiner, s'il vous plaît.
+siwis	La chambre est trop chère.
+siwis	Je cherche une enquête.
+siwis	Je vais travailler.
+siwis	une cerise
+siwis	un citron
+siwis	J'ai faim !
+tom_high	Au secours ! Madame, vous pouvez m'aider ?
+siwis	Cherchez-moi !
+tom_high	Ce n'est pas moi !
+siwis	Je voudrais une crêpe, s'il vous plaît !
+siwis	J'ai très, très faim !
+siwis	Je suis une amie de Monsieur Noir !
+tom_high	Ma poêle ! Ne touchez pas ma poêle !
+tom_high	Ah ! Bon. Ce matin, j'ai des bananes, des fraises et des citrons.
+tom_high	Au citron ? Voilà !
+siwis	Je vais prendre une crêpe au citron.
+tom_high	Au poisson ?! Ici, c'est sucré, Madame.
+siwis	Je vais prendre une crêpe au poisson.
+tom_high	Et pour vous ?
+tom_high	À la banane. Et avec ça ?
+tom_high	Très bien ! Ça coûte six euros.
+tom_high	Non, six euros !
+tom_high	Voilà ! Attention, c'est chaud !
+siwis	Bonjour, Monsieur Noir. Vous êtes triste ?
+tom	Petit ? Non ! Triste !
+siwis	Bonjour, Monsieur Noir. Vous êtes petit ?
+tom	Au revoir ? Attendez, attendez !
+siwis	Bonsoir, Monsieur Noir. Au revoir !
+tom	Oui. Regardez : la facture du Ritz !
+siwis	Ça coûte combien ?
+tom	Lundi. Mais regardez la facture !
+siwis	C'est quel jour ?
+tom	La facture ? Non !
+siwis	C'est délicieux ?
+tom	Mille euros ! C'est trop cher pour moi.
+tom	Et le directeur dit : pas d'enquête, pas de chambre !
+siwis	Je vais chercher une enquête !
+tom	Une cerise ? Maintenant ?
+siwis	Je vais chercher une cerise !
+tom	Dormir ? Où ? Il n'y a plus de chambre !
+siwis	Je vais dormir !
+tom	Oui ! Mais vite. Vous avez une semaine.
+tom	Mangez votre crêpe. Ça, c'est gratuit !
+siwis	Hop !
+tom_high	Non, ce n'est pas ça !
+siwis	Le chien est content !
+siwis_low	Je vais prendre une crêpe au citron.
+siwis_low	Merci ! J'aime le citron !
+tom_low	Pour moi, une crêpe à la fraise.
+tom_low	Mmm ! Délicieux !
+siwis_high	Une crêpe à la banane, avec de la pâte à tartiner !
+siwis_high	Oh, merci, Madame !
+tom	Je n'aime pas la banane. Je vais prendre une crêpe à la pomme.
+tom	Parfait ! C'est très bon.
+siwis_low	Une crêpe à la poire, avec de la pâte à tartiner, s'il vous plaît.
+siwis_low	C'est chic ! Merci !
+tom_high	Bravo ! Vous pouvez toucher ma poêle !
+siwis	le journal
+siwis	le titre
+siwis	la une
+siwis	la statue
+siwis	disparu
+siwis	hier soir
+siwis	le casque
+siwis	la sonnette
+siwis	la piste cyclable
+siwis	le trottoir
+siwis	le feu rouge
+siwis	le feu vert
+siwis	freiner
+siwis	Je vais tourner à droite.
+siwis	la vigne
+siwis	le placard
+siwis	Le titre est à la une.
+siwis	La statue a disparu hier soir.
+siwis	On a volé une statue !
+siwis	Le vélo est sur la piste cyclable.
+siwis	Je vais tourner à gauche.
+siwis	Bonjour ! Le journal, s'il vous plaît.
+siwis_high	Du jambon ? Ici, c'est un kiosque !
+siwis	Bonjour ! Le jambon, s'il vous plaît.
+siwis_high	Bonjour, Madame. Bonjour !
+siwis	Le journal !
+siwis_high	Le journal ! Le journal !
+siwis_high	Voilà ! Oh là là, regardez le titre !
+siwis_high	On a volé quoi ? Lisez !
+siwis_high	Et où ?
+siwis_high	Et quand ?
+siwis	Je vais aller à Montmartre !
+siwis_high	Non ! Lisez le journal !
+siwis	Je vais manger le journal !
+siwis_high	Au lit ? Et la statue ?
+siwis	Je vais aller au lit !
+siwis_high	Pauvre statue !
+siwis_high	À vélo, c'est plus vite ! Bonne chance !
+siwis	Un vélo, s'il vous plaît !
+siwis	Je freine très bien !
+siwis	Je suis détective. C'est urgent !
+tom_low	Un vélo ? Vous ? Oh non, non, non !
+tom_low	Bon. D'abord, la tête !
+tom_low	Non ! Sur la tête, un casque !
+siwis	oui
+siwis	non
+tom_low	Rouler sur la piste cyclable ?
+tom_low	Rouler sur le trottoir ?
+tom_low	Freiner au feu rouge ?
+tom_low	Aller plus vite au feu rouge ?
+tom_low	Sonner pour dire attention ?
+tom_low	Et les règles ? Oui ou non ?
+tom_low	Non, non ! Attention !
+tom_low	Très bien ! Et pour tourner ?
+tom_low	Parfait ! Et attention aux touristes !
+siwis	Bonjour. Où est la statue ?
+tom	Devant vous, Madame.
+siwis	Bonjour. Où est mon vélo ?
+tom	Euh… Au revoir ?
+siwis	Au revoir. Merci !
+siwis	On a volé la statue ?
+tom	Mes chaussures ? Non, elles sont là.
+siwis	On a volé vos chaussures ?
+tom	Oui, oui, elle est belle…
+siwis	Vous aimez la statue ?
+tom	La statue ? Euh… Quelle statue ?
+tom	Non… J'ai trouvé la statue… dans le placard.
+siwis	Vous avez vu quelqu'un hier soir ?
+tom	Quel film ? Je travaille, moi !
+siwis	Vous avez vu le film hier soir ?
+tom	Oui, à la fraise. Pourquoi ?
+siwis	Vous avez mangé une crêpe ?
+tom	Oui ! Un homme avec un chapeau bleu !
+siwis	Je vais à gauche !
+siwis	Je vais à droite !
+siwis	Dring !
+siwis	Je freine !
+siwis_low	La piste cyclable est à droite !
+siwis_low	Pas sur la route, Madame !
+siwis_low	Attention, le feu est rouge !
+siwis_low	Stop ! Le feu est rouge !
+tom_high	Oh, la belle tour !
+tom_high	Pardon ? Sonnez, Madame !
+siwis_low	Tournez à droite, rue Lepic.
+siwis_low	Non, à droite !
+siwis_low	Regardez : un petit vélo jaune ! Allez à droite.
+siwis_low	Avec le vélo jaune, vous pouvez aller à droite.
+siwis_low	La piste est à gauche maintenant !
+siwis_low	Pas sur le trottoir, Madame !
+tom_high	On prend une photo ? Souriez !
+tom_high	Oh ! Un vélo ! Sonnez !
+siwis_low	Attention, des enfants traversent !
+siwis_low	Freinez pour les enfants !
+siwis_low	Tournez à gauche. Le musée est en haut !
+siwis_low	Non, à gauche !
+siwis	Voilà Montmartre ! Je suis fatiguée.
+siwis	le château
+siwis	le miroir
+siwis	la salle
+siwis	le plafond
+siwis	les jardins
+siwis	cassé
+siwis	sale
+siwis	propre
+siwis	le savon
+siwis	l'éponge
+siwis	nettoyer
+siwis	effacer
+siwis	à l'envers
+siwis	On va nettoyer.
+siwis	le trône
+siwis	le lustre
+siwis	Le miroir est dans la salle.
+siwis	Les miroirs sont cassés !
+siwis	Le château est très grand.
+siwis	L'éponge est sale.
+siwis	propres
+siwis	sales
+siwis	cassées
+siwis	On va nettoyer les miroirs.
+siwis	Le mot est à l'envers !
+siwis_high	Les miroirs de Versailles sont perdus !
+tom_low	Versailles ? C'est ma maison !
+tom_high	Merci, Madame ! Bravo !
+tom_low	Mais c'est ma chaise !
+siwis	C'est le plafond.
+tom_low	Le trottoir ? En haut ?
+siwis	C'est le trottoir.
+tom_low	Une fontaine ? Dans la salle ?
+siwis	C'est la fontaine.
+tom_low	Regardez en haut ! Qu'est-ce que c'est ?
+tom_low	Oui ! J'ai peint le plafond, moi !
+tom	Euh… Non, Monsieur. C'est un grand artiste.
+siwis	C'est un miroir.
+tom_low	Une fenêtre ? Mais je vois un beau roi !
+siwis	C'est une fenêtre.
+tom_low	Aïe ! Non, ce n'est pas une porte.
+siwis	C'est une porte.
+tom_low	Et ça ? Qui est ce beau roi ?
+tom_low	Un miroir ! J'ai acheté tous les miroirs !
+tom	Non, Monsieur. C'est le roi Louis quatorze.
+siwis	Ce sont les jardins.
+tom_low	Des cuisines avec des arbres ?
+siwis	Ce sont les cuisines.
+tom_low	La gare ? Il n'y a pas de train !
+siwis	C'est la gare.
+tom_low	Et là, dehors ?
+tom_low	Mes jardins ! Avec ma fontaine !
+tom_low	Oh ! Et ça, c'est ma chaise !
+tom	Non, Monsieur ! Ne touchez pas ! C'est la chaise de la reine !
+tom_low	Pff. C'était ma chaise.
+siwis	Je peux entrer, s'il vous plaît ?
+siwis	Je veux voir les miroirs !
+siwis	Je suis la détective du journal !
+tom_high	La salle est fermée ! Revenez demain !
+tom_high	Entrez, Madame. Les miroirs sont blancs ! Ils ne sont pas cassés. Ils sont sales !
+tom_high	On va nettoyer. Voilà la dame avec l'éponge.
+siwis	C'est du savon !
+siwis_low	Du chocolat blanc ? Hmm, non.
+siwis	C'est du chocolat !
+siwis_low	De la neige ? Dans la salle ?
+siwis	C'est de la neige !
+siwis_low	Bon ! On va nettoyer. Un, deux…
+siwis_low	Du savon ? Alors, c'est facile. Trois !
+siwis	Attendez ! C'est un message !
+siwis	Les lettres sont à l'envers.
+siwis_low	En anglais ? Non, regardez !
+siwis	Les lettres sont en anglais.
+siwis_low	En or ? Non, en savon !
+siwis	Les lettres sont en or.
+siwis_low	Un message ? Je ne peux pas lire ça !
+siwis_low	Ah oui ! Lisez vite. Après, on nettoie !
+siwis	Dans l'autre miroir…
+siwis_low	Non, ce n'est pas l'ordre.
+siwis	Apportez un chapeau.
+siwis	Un chapeau bleu ! Derrière moi !
+siwis	le nord
+siwis	le sud
+siwis	l'est
+siwis	l'ouest
+siwis	la mer
+siwis	la montagne
+siwis	la ville
+siwis	le village
+siwis	Je vais visiter
+siwis	les Romains
+siwis	la pierre
+siwis	construire
+siwis	vieux, vieille
+siwis	solide
+siwis	il y a deux mille ans
+siwis	le canoë
+siwis	la rive
+siwis	les canards
+siwis	l'horaire
+siwis	Paris est au nord.
+siwis	Je vais visiter la montagne.
+siwis	Le village est près de la mer.
+siwis	Le pont est vieux et solide.
+siwis	Le canoë passe sous le pont.
+siwis	sur la rive
+siwis	dans la rivière
+tom	On va dans le sud ! C'est loin !
+siwis	Chartres ! Je vais prendre le train !
+siwis	Je peux avoir une carte de France ?
+siwis	Je vais visiter la France !
+siwis	Je suis détective. Aidez-moi !
+tom_high	Et le fromage du nord… Et le fromage du sud…
+tom_high	Une carte ? Avec plaisir ! D'abord, une belle cathédrale, près de Paris, à Chartres.
+tom_high	Puis la montagne ! Le mont Blanc, à l'est. Il est très haut !
+tom_high	Au sud, le pont du Gard ! Les Romains, Madame !
+tom_high	Et à l'ouest, une île… mais pas toujours une île !
+siwis	Je vais visiter tout ça !
+tom_high	Manger une montagne ?
+siwis	Je vais manger tout ça !
+tom_high	La France ? C'est trop cher !
+siwis	Je vais acheter tout ça !
+tom_high	Alors ? C'est beau, la France ?
+tom_high	Bravo ! Voilà votre carte. C'est gratuit !
+tom_high	Un instant… Allô ? Oui, l'office de tourisme.
+tom_high	Quoi ? Des pierres ? Quelles pierres ?
+tom_high	Au pont du Gard ?! Oh non ! Il est si vieux !
+tom_high	Un homme prend les pierres ? Il fait des tas sur la rive ?
+tom_high	Un chapeau ? Bleu ? Merci. Au revoir !
+siwis	Je vais au pont du Gard !
+tom_high	Maintenant ? Et le pont ?
+siwis	Je vais au cinéma !
+tom_high	Non, le pont est au sud !
+siwis	Je vais à la montagne !
+tom_high	Vite ! Les Romains ont construit ce pont il y a deux mille ans !
+tom_high	Il est vieux, mais il est solide. Bonne chance !
+siwis	Attention à la pierre !
+siwis	Coin, coin !
+siwis	Mettez…
+siwis	vos
+siwis	belles
+siwis	chaussures.
+siwis	Mettez vos belles chaussures.
+siwis	le train
+siwis	la voie
+siwis	un aller simple
+siwis	un aller-retour
+siwis	le prochain train
+siwis	direct
+siwis	en retard
+siwis	Le train va partir.
+siwis	le vitrail
+siwis	la main
+siwis	le labyrinthe
+siwis	surveiller
+siwis	Faites attention !
+siwis	le mot
+siwis	la partition
+siwis	la corde de guitare
+siwis	Le prochain train est en retard.
+siwis	perdu
+siwis	Un aller simple pour Chartres, s'il vous plaît.
+siwis	Le train va partir !
+siwis	Le mot est dans la main.
+siwis	Il porte un chapeau bleu.
+siwis	Je vais surveiller la porte.
+siwis_high	Le prochain train pour Chartres…
+siwis_high	Chute… Doucement.
+siwis	À la mer !
+siwis	Bonjour. Je voudrais aller à Chartres.
+siwis_low	Au lit ? Vous êtes fatiguée ?
+siwis	Bonjour. Je voudrais aller au lit.
+siwis_low	Vous êtes… un train ?
+siwis	Bonsoir. Je suis le train.
+siwis_low	Il y a un train à huit heures. Mais il s'arrête partout.
+siwis	Il arrive à quelle heure ?
+siwis_low	Le train ? Il ne mange pas !
+siwis	Il mange à quelle heure ?
+siwis	Il coûte à quelle heure ?
+siwis_low	Il arrive à onze heures.
+siwis_low	Il y a un autre train. Mais il est en retard.
+siwis_low	Et il y a un train direct, à neuf heures. Il arrive à dix heures.
+siwis	Le train direct, s'il vous plaît.
+siwis_low	Il arrive à onze heures !
+siwis	Le train de huit heures, s'il vous plaît.
+siwis_low	En retard ? Vous êtes sûre ?
+siwis	Le train en retard, s'il vous plaît.
+siwis_low	Alors, quel train ?
+siwis	Un aller simple.
+siwis_low	Simple, oui. Très simple, non !
+siwis	Un aller très simple.
+siwis_low	Le café est là-bas.
+siwis	Un petit déjeuner.
+siwis_low	Un aller simple ou un aller-retour ?
+siwis_low	Dix-huit euros, s'il vous plaît.
+siwis_low	Non, dix-huit euros !
+siwis_low	Voie trois. Vite ! Le train va partir !
+siwis	Faites attention, s'il vous plaît !
+siwis	Il va venir ici aujourd'hui !
+tom_low	Un voleur ? Ici ? Il ne se passe rien ici.
+tom_low	Bon. Il est comment, cet homme ?
+siwis	Il porte un chapeau bleu et un manteau noir.
+tom_low	Je vais surveiller la porte. Elle est en bas, au milieu.
+tom_high	Et moi, le grand vitrail bleu, à gauche !
+siwis	Regardez ! Derrière vous !
+tom_low	Il est beau, oui.
+siwis	Regardez ! Le plafond !
+tom_low	Dans la cathédrale ?
+siwis	Regardez ! Il pleut !
+tom_low	Voilà. Il ne se passe rien ici, Madame.
+tom_low	Quoi ? Où ? Un chapeau bleu !
+siwis_high	Oh ! Doucement, Madame.
+siwis	Une page de musique ?
+siwis	Une corde de guitare !
+siwis	Un coquillage gris…
+siwis	Me voilà au milieu.
+siwis	la plage
+siwis	le sable
+siwis	la vague
+siwis	le coquillage
+siwis	la marée haute
+siwis	la marée basse
+siwis	La mer va monter.
+siwis	pieds nus
+siwis	le guide
+siwis	suivre
+siwis	Suivez-moi !
+siwis	le danger
+siwis	les sables mouvants
+siwis	lentement
+siwis	traverser
+siwis	le vent
+siwis	les traces de pas
+siwis	Le coquillage est sur le sable.
+siwis	À marée basse, on peut marcher.
+siwis	Il faut suivre le guide.
+siwis	On traverse lentement.
+siwis	Samedi, à vingt heures.
+siwis	Demain, c'est samedi !
+siwis	Allô ? Monsieur Noir ?
+tom	Déjà ?
+siwis	Au revoir, Monsieur Noir.
+tom	Merci… C'est Madame ?
+siwis	Bon appétit, Monsieur Noir.
+tom	Allô, Madame ! Alors, le sable ? Il est de quelle couleur ?
+siwis	Le sable est gris.
+tom	Rouge ? Sur la lune ?
+siwis	Le sable est rouge.
+tom	Gentil ? Pardon ?
+siwis	Le sable est gentil.
+tom	Gris ? Alors, ce n'est pas le sud. Dans le sud, le sable est jaune.
+tom	Hmm… À l'ouest, il y a une île. Mais pas toujours !
+siwis	C'est le Mont-Saint-Michel !
+tom	Dans la mer ? Non !
+siwis	C'est la tour Eiffel !
+tom	Le Ritz n'est pas une île !
+siwis	C'est le Ritz !
+tom	Bravo ! Prenez des bottes !
+siwis	Je voudrais traverser, s'il vous plaît !
+siwis	C'est important ! C'est pour une enquête !
+siwis	Je suis détective. Je cherche un homme !
+tom_low	Non. Trop de vent. Revenez dimanche.
+siwis	Pieds nus !
+tom_low	Non ! L'eau va dans les bottes !
+siwis	Avec des bottes !
+tom_low	Un vélo dans le sable ?
+siwis	Avec un vélo !
+tom_low	Bon. Mais il y a des règles. D'abord, vos chaussures ?
+tom_low	Suivre le guide ?
+tom_low	Aller toute seule ?
+tom_low	Marcher sur le sable brillant ?
+tom_low	Marcher lentement ?
+tom_low	Dans la baie : oui ou non ?
+tom_low	Non ! Danger !
+tom_low	Et la mer va monter à cinq heures. Quand je dis on va, on va !
+siwis	Je suis prête !
+tom_low	Déjà ?
+siwis	Je suis perdue !
+tom_low	Ha, ha ! Non.
+siwis	Je suis une vague !
+tom_low	Suivez-moi !
+tom_low	Attention ! Les sables mouvants !
+siwis	Oh ! J'ai les pieds dans l'eau !
+tom_low	Suivez-moi ! Tout droit.
+tom_low	À gauche. Attention au sable brillant !
+tom_low	À droite maintenant. Lentement !
+tom_low	Encore à gauche. Oh ! Regardez le sable !
+tom_low	Des lettres ! Lisez, lisez !
+tom_low	Plus vite ! La mer va monter !
+tom_low	Tout droit !
+tom_low	Voilà la rive !
+tom_low	On est arrivés ! Bravo, Madame !
+siwis	la phrase
+siwis	l'alphabet
+siwis	la première lettre
+siwis	la dernière lettre
+siwis	l'ordre
+siwis	fatigué, fatiguée
+siwis	déçu, déçue
+siwis	la radio
+siwis	la chanson
+siwis	le chanteur, la chanteuse
+siwis	chanter
+siwis	écouter
+siwis	plus fort
+siwis	l'avenue
+siwis	J'ai compris !
+siwis	On va trouver !
+siwis	le champ
+siwis	l'embouteillage
+siwis	La première lettre est un C.
+siwis	Je suis fatiguée et déçue.
+siwis	Mettez les phrases dans l'ordre.
+siwis	déçue
+siwis	contente
+siwis	fatiguée
+siwis	J'aime écouter la radio.
+siwis	Plus fort !
+siwis	Moins fort !
+siwis	On va trouver l'avenue.
+siwis	Je suis fatiguée. Et déçue.
+tom	Encore une fois, Madame !
+tom_high	De la musique !
+tom_low	Prenez le métro ! Vite !
+tom	Voilà les six messages. Quel jour, et à quelle heure ?
+tom	Et qu'est-ce qu'il faut ?
+tom	Regardez la première lettre… puis la deuxième phrase…
+siwis	C, H, A, M, P, S.
+siwis	Champs !
+tom	Il y a six lettres, Madame.
+siwis	Chat !
+tom	Non, seulement six lettres.
+siwis	Chaussures !
+tom	C, H, A, M, P, S… Ça fait quel mot ?
+tom	Des champs ? Avec des vaches et de l'herbe ?
+siwis	Mais quel champ ?
+tom	Les vaches sont gentilles !
+siwis	Je n'aime pas les vaches.
+tom	L'herbe ? Non.
+tom	Il y a mille champs en France. Zut !
+siwis	Encore un peu, s'il vous plaît !
+siwis	Je suis une bonne détective !
+tom	C'est fini, Madame. On n'a pas trouvé.
+tom	Bon. Vous avez raison. On va trouver !
+siwis	Plus fort, s'il vous plaît !
+tom_high	Moins fort ? Mais on n'entend rien !
+siwis	Moins fort, s'il vous plaît !
+tom_high	La radio ne court pas !
+siwis	Plus vite, s'il vous plaît !
+tom_high	Voilà la radio. Vous aimez la chanson ?
+siwis_low	samedi soir. Une vieille chanson, de mille neuf cent soixante-neuf.
+siwis_low	Et maintenant : Les Champs-Élysées !
+siwis	J'ai compris ! C'est l'avenue !
+tom_high	Déjà ?
+siwis	J'ai faim ! C'est le dîner !
+tom_high	Un fantôme ? Où ?!
+siwis	J'ai peur ! C'est un fantôme !
+tom_high	Madame ? Ça va ?
+siwis	Sur les Champs-Élysées !
+siwis	Ce soir, à vingt heures !
+siwis	Un chapeau et des chaussures !
+tom_high	L'avenue ? Dites-nous tout !
+tom_high	Ce soir ?! Vite, vite, vite !
+siwis	Qu'est-ce que c'est ? C'est très grand !
+siwis_high	J'ai lu un message !
+tom	Vous aimez ma cravate ?
+siwis_high	Vingt heures ! C'est l'heure !
+siwis	Tout le monde porte un chapeau !
+siwis	Il est vingt heures. Chute !
+siwis_high	Correspondance, ligne un.
+siwis	Champs-Élysées ! Je descends.
+siwis	Voilà la sortie !
+siwis_high	Richelieu – Drouot
+siwis_high	Madeleine
+siwis_high	Concorde
+siwis_high	Invalides
+siwis_high	Tuileries
+siwis_high	Champs-Élysées – Clemenceau
+siwis_high	Franklin D. Roosevelt
+tom	Vous avez votre chapeau ?
+tom	Oh ! Sonnez, Madame !
+siwis_low	La piste cyclable est à gauche !
+siwis_low	Le feu est rouge !
+siwis_high	J'ai mes belles chaussures !
+siwis_high	Oh ! Un vélo ! Sonnez !
+siwis_low	Tournez à droite : l'avenue des Champs-Élysées !
+siwis	Voilà l'avenue !
+siwis	le plan
+siwis	se cacher
+siwis	attendre
+siwis	en face de
+siwis	prêt, prête
+siwis	je vais, tu vas
+siwis	le concert
+siwis	la guitare
+siwis	le micro
+siwis	le public
+siwis	timide
+siwis	inviter
+siwis	la surprise
+siwis	Il va chanter !
+siwis	la cravate
+siwis	la détective de l'hôtel
+siwis	Je vais attendre en face du café.
+siwis	Tu vas te cacher et je vais attendre.
+siwis	Vous êtes prêts ?
+siwis	Tu vas te cacher.
+siwis	Vous allez vous cacher.
+siwis	Le chanteur a besoin d'un micro.
+siwis	Il est trop timide pour inviter les gens.
+siwis	Il va chanter ce soir.
+siwis	J'ai besoin de vous !
+siwis	Arrêtez-vous !
+tom_high	Aïe ! Pardon ! Pardon !
+siwis_low	Bravo ! Encore ! Encore !
+tom_low	Vive la musique !
+tom_high	Madame ! Voulez-vous être la détective de l'hôtel ?
+siwis	Oui ! Avec plaisir !
+tom	Bonne nuit, Madame.
+siwis	Voilà le plan. Vous êtes prêts ?
+tom	Oui ! Mais… après, Madame.
+siwis	Voilà le brie. Vous avez faim ?
+tom	Il ne pleut pas !
+siwis	Voilà la pluie. Vous êtes tristes ?
+tom	Tout le monde est là, Madame !
+tom_low	Moi, je vais attendre au coin de la rue, avec mon taxi.
+tom_low	Je vais attendre à côté du métro.
+siwis_low	Et moi, devant le café, avec mes amis !
+tom_high	Les souris vont se cacher dans l'égout !
+siwis	Vous allez surveiller le magasin.
+tom	Le magasin ? Tout entier ?
+siwis	Vous allez manger le magasin.
+tom	Dormir ? Maintenant ?
+siwis	Vous allez dormir.
+tom	Et moi, Madame ? Où est-ce que je vais ?
+tom	Très bien ! Tout le monde est prêt.
+siwis	Bonsoir ! Pourquoi êtes-vous ici ?
+siwis_high	Bonjour ? Il est vingt heures !
+siwis	Bonjour ! Pourquoi êtes-vous ici ?
+siwis_high	Moi ? Non !
+siwis	Bonsoir ! Vous êtes le voleur ?
+siwis_high	La la la…
+siwis_high	J'ai lu un message, dans un livre de la bibliothèque !
+siwis	Qu'est-ce qu'il va faire ?
+siwis_high	Mangé ? Je ne sais pas !
+siwis	Qu'est-ce qu'il a mangé ?
+siwis_high	Mais… vous avez un chapeau !
+siwis	Qu'est-ce que c'est, un chapeau ?
+siwis_high	Et regardez : ils ont tous un message !
+siwis_high	C'est une surprise ! Il y a une guitare et un micro !
+siwis	Ce n'est pas un voleur !
+siwis_high	Un poisson avec une guitare ?
+siwis	C'est un poisson !
+siwis_high	La police ? Avec un micro ?
+siwis	C'est la police !
+siwis_high	Un voleur ? Avec une guitare ?
+siwis_high	Non ! Mais il est très timide. Regardez !
+siwis	Bonsoir. Qui êtes-vous ?
+tom_high	Euh… Dans un filet.
+siwis	Bonsoir. Où êtes-vous ?
+tom_high	Un… seulement un.
+siwis	Bonsoir. Combien êtes-vous ?
+tom_high	Je m'appelle Jo Dessin. Je suis chanteur.
+tom_high	Je voulais inviter tout Paris à un concert gratuit. Mais je suis trop timide !
+siwis	Chantez, s'il vous plaît !
+siwis	Le public vous attend !
+siwis	Je suis votre amie, Jo !
+tom_high	Bon… Je vais chanter !
+tom_high	Chanter ? Maintenant ? Oh non… J'ai peur !
+tom_high	Dormir ? Non, non !
+siwis	Il va dormir !
+tom_high	Hier ? Non, ce soir !
+siwis	Il a chanté hier !
+tom_high	Oui. Pour vous, Madame.
+tom_high	Merci, Madame. Où est ma guitare ?
+tom	Ce n'est pas moi ! J'ai un manteau rouge.
+tom_low	Moi ? Mon manteau est vert !
+siwis_high	Il est parti par là !
+siwis_high	Le chapeau bleu ! Le manteau noir !
+tom	Pardon, Madame !
+tom_low	Pardon !
+siwis_low	On est là !
+tom_low	Par ici, les amis !
+tom_high	Oh non ! Une souris !
+tom_high	Zut ! Il y a des gens partout !

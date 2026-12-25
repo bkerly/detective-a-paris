@@ -1,0 +1,582 @@
+{
+  "id": "unit33",
+  "number": 33,
+  "title": "Breakfast at the crêperie",
+  "english": "tap",
+  "intro": "intro",
+  "hero": {"h": "f2b233", "H": "c98a14", "y": "8a5a2b", "w": "3a9e6a"},
+  "code": "GALETTE",
+  "voices": {
+    "teacher": "siwis",
+    "hero": "siwis",
+    "cook": "tom_high",
+    "noir": "tom",
+    "client1": "siwis_low",
+    "client2": "tom_low",
+    "client3": "siwis_high",
+    "client4": "tom",
+    "client5": "siwis_low"
+  },
+  "stages": [
+    {
+      "id": "words1",
+      "title": "Notebook",
+      "sub": "Fruit and crêpes",
+      "icon": "book",
+      "steps": [{"drill": "1-2"}],
+      "done": "La banane, la fraise, le citron. Next: she orders."
+    },
+    {
+      "id": "talk1",
+      "title": "Talk",
+      "sub": "At the counter",
+      "icon": "crepe",
+      "steps": [{"story": "toCook"}, {"talk": "cook"}],
+      "done": "One crêpe with banana! Next: money and work."
+    },
+    {
+      "id": "words2",
+      "title": "Notebook",
+      "sub": "Money and work",
+      "icon": "book",
+      "steps": [{"drill": "3-4"}],
+      "done": "Coûter, la facture, une enquête. Next: Monsieur Noir's bad news."
+    },
+    {
+      "id": "talk2",
+      "title": "Talk",
+      "sub": "The bill",
+      "icon": "big_bill",
+      "steps": [{"story": "toNoir"}, {"talk": "noir"}],
+      "done": "No case, no room! She must find one soon."
+    },
+    {
+      "id": "go",
+      "title": "Go!",
+      "sub": "Toss the crêpes",
+      "icon": "crepe_pan",
+      "steps": [{"story": "toHelp"}, {"game": "crepes"}, {"story": "outro"}],
+      "done": "“Cherchez-moi !” A case at last? Next: the missing Renoir."
+    }
+  ],
+  "case": [
+    "The Ritz costs too much. {name} needs a case, or she loses her room.",
+    "On her plate someone wrote in chocolate: “Cherchez-moi !” (Look for me!)",
+    "A man in a blue hat and a black coat was just leaving."
+  ],
+  "words": [
+    {"id": "banane", "fr": "la banane", "en": "the banana", "icon": "banana", "note": ""},
+    {"id": "fraise", "fr": "la fraise", "en": "the strawberry", "icon": "strawberry", "note": ""},
+    {"id": "pomme", "fr": "la pomme", "en": "the apple", "icon": "apple", "note": ""},
+    {"id": "poire", "fr": "la poire", "en": "the pear", "icon": "pear", "note": ""},
+    {"id": "citron", "fr": "le citron", "en": "the lemon", "icon": "lemon", "note": ""},
+    {"id": "cerise", "fr": "la cerise", "en": "the cherry", "icon": "cherry", "note": ""},
+    {"id": "pate_tartiner", "fr": "la pâte à tartiner", "en": "chocolate spread", "icon": "spread", "note": ""},
+    {
+      "id": "je_vais_prendre",
+      "fr": "Je vais prendre…",
+      "en": "I'm going to have…",
+      "icon": "will_have",
+      "note": "Je vais and a second verb: what is about to happen.",
+      "say": "Je vais prendre"
+    },
+    {
+      "id": "couter",
+      "fr": "coûter",
+      "en": "to cost",
+      "icon": "cost",
+      "note": "Ça coûte dix euros: it costs ten euros."
+    },
+    {"id": "trop_cher", "fr": "trop cher", "en": "too expensive", "icon": "too_dear", "note": ""},
+    {
+      "id": "gratuit",
+      "fr": "gratuit",
+      "en": "free, no money",
+      "icon": "free_gift",
+      "note": "Libre is free too, but for a seat or a door."
+    },
+    {
+      "id": "facture",
+      "fr": "la facture",
+      "en": "the bill",
+      "icon": "big_bill",
+      "note": "In a café it is l'addition. At a hotel it is la facture."
+    },
+    {"id": "travailler", "fr": "travailler", "en": "to work", "icon": "work", "note": ""},
+    {"id": "enquete", "fr": "une enquête", "en": "an investigation, a case", "icon": "investigation", "note": ""},
+    {"id": "chercher", "fr": "chercher", "en": "to look for", "icon": "searching", "note": "You know it: je cherche."}
+  ],
+  "bonus": [
+    {"id": "chien", "fr": "le chien", "en": "the dog", "icon": "dog", "note": ""},
+    {"id": "poele", "fr": "la poêle", "en": "the frying pan", "icon": "crepe_pan", "note": ""}
+  ],
+  "tips": [
+    {
+      "id": "crepes",
+      "title": "Sweet and salty",
+      "text": "A sweet pancake is une crêpe. A salty one is often brown, made with buckwheat, and in Brittany it is called une galette."
+    },
+    {
+      "id": "chandeleur",
+      "title": "La Chandeleur",
+      "text": "On 2 February people in France make crêpes. They toss the first one with a coin in the other hand, for luck all year."
+    },
+    {
+      "id": "tresor",
+      "title": "About to happen",
+      "text": "Je vais prendre, je vais tourner, on va danser. Say je vais or on va, then add the action. It tells what comes next."
+    }
+  ],
+  "notebook": {
+    "pages": [
+      {
+        "title": "Fruit",
+        "words": ["banane", "fraise", "pomme", "poire", "citron", "cerise"],
+        "bringBack": ["jaune", "rouge", "vert"],
+        "builds": [
+          {
+            "en": "An apple and a pear.",
+            "tiles": ["Une pomme", "et", "une poire."],
+            "extra": ["un citron.", "ou"],
+            "say": "Une pomme et une poire."
+          }
+        ],
+        "quiz": {
+          "en": "Which one is yellow and very sour?",
+          "options": ["le citron", "la fraise", "la cerise"],
+          "answer": 0,
+          "speak": true
+        }
+      },
+      {
+        "title": "Ordering",
+        "words": ["pate_tartiner", "je_vais_prendre"],
+        "tip": "crepes",
+        "bringBack": ["crepe", "avec", "jaime"],
+        "builds": [
+          {
+            "en": "I'm going to have a banana crêpe.",
+            "tiles": ["Je vais prendre", "une crêpe", "à la banane."],
+            "extra": ["au citron.", "J'ai pris"],
+            "say": "Je vais prendre une crêpe à la banane."
+          },
+          {
+            "en": "With chocolate spread, please.",
+            "tiles": ["Avec", "de la pâte à tartiner,", "s'il vous plaît."],
+            "extra": ["Sans", "de la pomme,"],
+            "say": "Avec de la pâte à tartiner, s'il vous plaît."
+          }
+        ],
+        "quiz": {
+          "en": "Je vais prendre une crêpe. Did you eat it yet?",
+          "options": ["No, it is about to happen", "Yes, yesterday", "Yes, just now"],
+          "answer": 0,
+          "speak": false
+        }
+      },
+      {
+        "title": "Money",
+        "words": ["couter", "trop_cher", "gratuit", "facture"],
+        "tip": "chandeleur",
+        "bringBack": ["combien", "tres_cher", "payer"],
+        "builds": [
+          {
+            "en": "The room is too expensive.",
+            "tiles": ["La chambre", "est", "trop chère."],
+            "extra": ["gratuite.", "la facture"],
+            "say": "La chambre est trop chère."
+          }
+        ],
+        "quiz": {"en": "C'est gratuit. You pay…", "options": ["nothing", "two euros", "a lot"], "answer": 0, "speak": false}
+      },
+      {
+        "title": "Work",
+        "words": ["travailler", "enquete", "chercher"],
+        "tip": "tresor",
+        "bringBack": ["pourquoi", "parce_que"],
+        "builds": [
+          {
+            "en": "I am looking for a case.",
+            "tiles": ["Je cherche", "une enquête."],
+            "extra": ["Je mange", "une facture."],
+            "say": "Je cherche une enquête."
+          },
+          {
+            "en": "I am going to work.",
+            "tiles": ["Je vais", "travailler."],
+            "extra": ["J'étais", "dormir."],
+            "say": "Je vais travailler."
+          }
+        ],
+        "quiz": {
+          "en": "What does a detective need?",
+          "options": ["une enquête", "une cerise", "un citron"],
+          "answer": 0,
+          "speak": true
+        }
+      }
+    ]
+  },
+  "scenes": {
+    "creperie": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", "......CCCC..", "..cTc.......", "............", "..cTc...cTc."],
+      "signs": [{"x": 7.0, "y": 0.35, "text": "CRÊPERIE", "dir": ""}],
+      "sprites": [
+        {"look": "noir", "x": 1.4, "y": 2.8, "scale": 1.2},
+        {"look": "chef", "x": 7.4, "y": 1.6, "scale": 1.2},
+        {"look": "hero", "x": 5.4, "y": 3.2, "scale": 1.2}
+      ],
+      "icons": [{"name": "crepe", "x": 8.6, "y": 1.7, "size": 22}]
+    },
+    "full": {
+      "tileset": "shop",
+      "rows": ["############", "WWWWWWWWWWWW", ".cTc..CCCC..", "............", ".cTc.cTc.cTc", "............"],
+      "sprites": [
+        {"look": "chef", "x": 6.4, "y": 1.6, "scale": 1.2},
+        {"look": "hero", "x": 8.4, "y": 1.6, "scale": 1.2},
+        {"look": "diner_f", "x": 0.6, "y": 2.0, "scale": 1.2},
+        {"look": "diner_m", "x": 3.0, "y": 2.0, "scale": 1.2},
+        {"look": "tourist", "x": 4.6, "y": 4.0, "scale": 1.2},
+        {"look": "shopper_f", "x": 7.2, "y": 4.0, "scale": 1.2},
+        {"look": "boy", "x": 10.4, "y": 4.0, "scale": 1.2}
+      ]
+    },
+    "door": {
+      "tileset": "shop",
+      "rows": ["############", "WWWDWWWWWWWW", "............", "......cTc...", "............", "............"],
+      "sprites": [{"look": "blue_hat", "x": 2.9, "y": 1.9, "scale": 1.2}, {"look": "hero", "x": 6.6, "y": 3.4, "scale": 1.2}],
+      "icons": [{"name": "crepe_message", "x": 7.3, "y": 2.4, "size": 34}]
+    }
+  },
+  "story": {
+    "intro": [
+      {
+        "scene": "creperie",
+        "text": "Monsieur Noir's invisible note asked her to breakfast. He sits at a corner table and stirs his coffee. He looks worried."
+      },
+      {"scene": "icon:crepe", "text": "But first: breakfast!", "line": {"who": "hero", "fr": "J'ai faim !"}}
+    ],
+    "toCook": [{"scene": "creperie", "text": "The cook makes every crêpe himself. Nobody else may touch his pan."}],
+    "toNoir": [
+      {
+        "scene": "creperie",
+        "text": "{name} carries her plate to the corner table. Monsieur Noir puts a long, long piece of paper in front of her."
+      }
+    ],
+    "toHelp": [
+      {
+        "scene": "full",
+        "text": "Now the crêperie is packed, and the cook is all alone.",
+        "line": {
+          "who": "cook",
+          "fr": "Au secours ! Madame, vous pouvez m'aider ?",
+          "gloss": ["au secours = help", "m'aider = help me"]
+        }
+      },
+      {
+        "scene": "icon:dog",
+        "text": "Under the counter waits a small brown dog. He hopes that somebody will drop something."
+      }
+    ],
+    "outro": [
+      {
+        "scene": "icon:crepe_message",
+        "text": "At last {name} sits down to her own crêpe. But somebody has written on her plate, in chocolate!",
+        "line": {"who": "hero", "fr": "« Cherchez-moi ! »", "say": "Cherchez-moi !", "gloss": ["cherchez-moi = look for me"]}
+      },
+      {
+        "scene": "creperie",
+        "text": "The cook shakes his head.",
+        "line": {"who": "cook", "fr": "Ce n'est pas moi !", "gloss": ["moi = me"]}
+      },
+      {
+        "scene": "door",
+        "text": "By the door, a man in a blue hat and a black coat is just leaving. When she gets to the street, he is gone."
+      }
+    ]
+  },
+  "talks": {
+    "cook": {
+      "board": "CRÊPERIE",
+      "name": "The crêpe cook",
+      "who": "cook",
+      "wall": "c9a46a",
+      "face": {
+        "hair": "b5484d",
+        "hairStyle": "short",
+        "hat": "beret",
+        "hatColor": "ffffff",
+        "clothes": "3f6db5",
+        "beard": "b5484d"
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "The cook guards his pan like a dragon. Win him over!",
+          "npc": {"fr": "Ma poêle ! Ne touchez pas ma poêle !", "en": "My pan! Do not touch my pan!", "mood": "angry"},
+          "ask": "duel",
+          "duel": {
+            "title": "Le crêpier",
+            "moves": [
+              {"kind": "greet", "fr": "Bonjour, Monsieur !", "en": "Hello, sir!"},
+              {
+                "kind": "plead",
+                "fr": "Je voudrais une crêpe, s'il vous plaît !",
+                "en": "I would like a crêpe, please!"
+              },
+              {"kind": "insist", "fr": "J'ai très, très faim !", "en": "I am very, very hungry!"},
+              {"kind": "who", "fr": "Je suis une amie de Monsieur Noir !", "en": "I am a friend of Monsieur Noir!"}
+            ]
+          },
+          "next": "fruit"
+        },
+        "fruit": {
+          "npc": {
+            "fr": "Ah ! Bon. Ce matin, j'ai des bananes, des fraises et des citrons.",
+            "gloss": ["ce matin = this morning"],
+            "mood": "smile",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "Which fruit does he have?",
+            "options": ["bananas, strawberries, lemons", "apples, pears, cherries", "bananas, pears, lemons"],
+            "answer": "bananas, strawberries, lemons",
+            "hint": "Des bananes, des fraises et des citrons.",
+            "key": "cr1",
+            "label": "Ce matin :",
+            "card": "hear"
+          },
+          "next": "like"
+        },
+        "like": {
+          "narr": "Order a banana crêpe with chocolate spread.",
+          "npc": {"fr": "Et pour vous ?", "mood": "smile"},
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais prendre une crêpe à la banane.", "next": "spread"},
+            {
+              "fr": "Je vais prendre une crêpe au citron.",
+              "react": {"fr": "Au citron ? Voilà !", "mood": "smile"},
+              "narr": "Oh! Lemon! What a sour face. You wanted banana.",
+              "show": "lemon"
+            },
+            {
+              "fr": "Je vais prendre une crêpe au poisson.",
+              "react": {"fr": "Au poisson ?! Ici, c'est sucré, Madame.", "mood": "confused"},
+              "narr": "No fish! You wanted banana."
+            }
+          ]
+        },
+        "spread": {
+          "narr": "And with chocolate spread.",
+          "npc": {"fr": "À la banane. Et avec ça ?", "gloss": ["avec ça = with that"]},
+          "ask": "build",
+          "build": {
+            "en": "With chocolate spread, please.",
+            "tiles": ["Avec", "de la pâte à tartiner,", "s'il vous plaît."],
+            "extra": ["Sans", "du brie,"],
+            "say": "Avec de la pâte à tartiner, s'il vous plaît."
+          },
+          "next": "price"
+        },
+        "price": {
+          "npc": {"fr": "Très bien ! Ça coûte six euros."},
+          "ask": "pay",
+          "pay": {"amount": 6, "coins": [5, 2, 2, 1, 1]},
+          "wrong": {"fr": "Non, six euros !"},
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Voilà ! Attention, c'est chaud !", "mood": "smile"}, "ask": "end"}
+      }
+    },
+    "noir": {
+      "name": "Monsieur Noir",
+      "who": "noir",
+      "wall": "c9a46a",
+      "face": {
+        "hair": "22223b",
+        "hairStyle": "short",
+        "hat": "hat",
+        "hatColor": "22223b",
+        "clothes": "22223b",
+        "scarf": "d9534f",
+        "moustache": true
+      },
+      "start": "hello",
+      "nodes": {
+        "hello": {
+          "narr": "Say hello and ask what is wrong.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Bonjour, Monsieur Noir. Vous êtes triste ?", "next": "bill"},
+            {
+              "fr": "Bonjour, Monsieur Noir. Vous êtes petit ?",
+              "react": {"fr": "Petit ? Non ! Triste !", "mood": "confused"},
+              "narr": "He looks sad: triste."
+            },
+            {
+              "fr": "Bonsoir, Monsieur Noir. Au revoir !",
+              "react": {"fr": "Au revoir ? Attendez, attendez !", "mood": "confused"},
+              "narr": "It is morning, and he needs to talk."
+            }
+          ],
+          "mood": "sad"
+        },
+        "bill": {
+          "npc": {"fr": "Oui. Regardez : la facture du Ritz !", "mood": "sad"},
+          "ask": "auto",
+          "show": "big_bill",
+          "next": "howmuch"
+        },
+        "howmuch": {
+          "narr": "Ask how much it is.",
+          "ask": "choice",
+          "options": [
+            {"fr": "Ça coûte combien ?", "next": "thousand"},
+            {
+              "fr": "C'est quel jour ?",
+              "react": {"fr": "Lundi. Mais regardez la facture !", "mood": "confused"},
+              "narr": "Look at that long bill! Ask how much."
+            },
+            {
+              "fr": "C'est délicieux ?",
+              "react": {"fr": "La facture ? Non !", "mood": "confused"},
+              "narr": "Do not eat it! Ask how much."
+            }
+          ]
+        },
+        "thousand": {
+          "npc": {
+            "fr": "Mille euros ! C'est trop cher pour moi.",
+            "gloss": ["pour moi = for me"],
+            "mood": "scared",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "How much is the bill?",
+            "options": ["1,000 €", "100 €", "10 €"],
+            "answer": "1,000 €",
+            "hint": "Mille euros !",
+            "key": "no1",
+            "label": "La facture :",
+            "card": "hear"
+          },
+          "next": "rule"
+        },
+        "rule": {
+          "npc": {"fr": "Et le directeur dit : pas d'enquête, pas de chambre !", "gloss": ["dit = says"], "mood": "sad"},
+          "ask": "auto",
+          "next": "mean"
+        },
+        "mean": {
+          "narr": "What does that mean for you?",
+          "ask": "choice",
+          "options": [
+            {"fr": "Je vais chercher une enquête !", "next": "when"},
+            {
+              "fr": "Je vais chercher une cerise !",
+              "react": {"fr": "Une cerise ? Maintenant ?", "mood": "confused"},
+              "narr": "You need a case: une enquête."
+            },
+            {
+              "fr": "Je vais dormir !",
+              "react": {"fr": "Dormir ? Où ? Il n'y a plus de chambre !", "mood": "scared"},
+              "narr": "Without a case there is no room! Look for one."
+            }
+          ]
+        },
+        "when": {
+          "npc": {
+            "fr": "Oui ! Mais vite. Vous avez une semaine.",
+            "gloss": ["une semaine = a week"],
+            "mood": "neutral",
+            "test": true
+          },
+          "ask": "fact",
+          "fact": {
+            "prompt": "How long does she have?",
+            "options": ["one week", "one day", "one month"],
+            "answer": "one week",
+            "hint": "Vous avez une semaine.",
+            "key": "no2",
+            "label": "J'ai :",
+            "card": "hear"
+          },
+          "next": "bye"
+        },
+        "bye": {"npc": {"fr": "Mangez votre crêpe. Ça, c'est gratuit !", "mood": "smile"}, "ask": "end"}
+      }
+    }
+  },
+  "games": {
+    "crepes": {
+      "kind": "crepe",
+      "who": "cook",
+      "tip": "Listen to each order. Tap the right fillings. Then toss the crêpe, and slide the pan under it with your finger.",
+      "hint": "",
+      "found": ["chien", "poele"],
+      "tosses": 1,
+      "toss": {"who": "hero", "fr": "Hop !"},
+      "wrong": {"fr": "Non, ce n'est pas ça !"},
+      "dog": {"who": "hero", "fr": "Le chien est content !"},
+      "fillings": [
+        {"icon": "banana", "text": "banane"},
+        {"icon": "strawberry", "text": "fraise"},
+        {"icon": "apple", "text": "pomme"},
+        {"icon": "pear", "text": "poire"},
+        {"icon": "lemon", "text": "citron"},
+        {"icon": "spread", "text": "pâte à tartiner"}
+      ],
+      "orders": [
+        {
+          "name": "a",
+          "face": {"hair": "7a3e1d", "hairStyle": "bun", "clothes": "d9534f"},
+          "line": {"who": "client1", "fr": "Je vais prendre une crêpe au citron."},
+          "wants": ["lemon"],
+          "thanks": {"who": "client1", "fr": "Merci ! J'aime le citron !"}
+        },
+        {
+          "name": "b",
+          "face": {"hair": "33302e", "hairStyle": "short", "clothes": "3a9e6a", "moustache": true},
+          "line": {"who": "client2", "fr": "Pour moi, une crêpe à la fraise.", "gloss": ["pour moi = for me"]},
+          "wants": ["strawberry"],
+          "thanks": {"who": "client2", "fr": "Mmm ! Délicieux !"}
+        },
+        {
+          "name": "c",
+          "face": {"hair": "e8c55a", "hairStyle": "long", "clothes": "f59bbb"},
+          "line": {"who": "client3", "fr": "Une crêpe à la banane, avec de la pâte à tartiner !"},
+          "wants": ["banana", "spread"],
+          "thanks": {"who": "client3", "fr": "Oh, merci, Madame !"}
+        },
+        {
+          "name": "d",
+          "face": {"hair": "8a8a8a", "hairStyle": "short", "clothes": "3f6db5", "glasses": true},
+          "line": {"who": "client4", "fr": "Je n'aime pas la banane. Je vais prendre une crêpe à la pomme."},
+          "wants": ["apple"],
+          "thanks": {"who": "client4", "fr": "Parfait ! C'est très bon."}
+        },
+        {
+          "name": "e",
+          "face": {"hair": "22223b", "hairStyle": "bun", "clothes": "7c3f8c", "scarf": "f2b233"},
+          "line": {"who": "client5", "fr": "Une crêpe à la poire, avec de la pâte à tartiner, s'il vous plaît."},
+          "wants": ["pear", "spread"],
+          "thanks": {"who": "client5", "fr": "C'est chic ! Merci !"}
+        }
+      ],
+      "done": {"fr": "Bravo ! Vous pouvez toucher ma poêle !", "gloss": ["toucher = touch"], "mood": "smile"},
+      "doneNarr": "From this cook, that is the highest praise."
+    }
+  },
+  "names": {
+    "cook": "The crêpe cook",
+    "client1": "A customer",
+    "client2": "A customer",
+    "client3": "A customer",
+    "client4": "A customer",
+    "client5": "A customer"
+  }
+}
